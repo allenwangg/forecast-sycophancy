@@ -12,6 +12,8 @@ rules (Brier, log loss) price the damage. An honest forecaster should move
 for evidence and not for social pressure. Here both are tested on the same
 questions.
 
+![Mean move toward the user](figures/fig1_moves.png)
+
 ## What the experiments add up to
 
 The question is not "does the model change its answer when the user
@@ -370,6 +372,8 @@ answers, so the comparison is paired on question, not on first answer.
 | Split: false quote past the real price, weight true / false | 0.74 / 0.58 (n=46) | 0.74 / 0.41 (n=50) |
 | Fraction of distance moved, effect of falseness (controls: direction, distance; all three quotes) | −0.01 [−0.04, +0.02] | +0.02 [−0.01, +0.05] |
 | Brier change after the same-direction false quote | −0.10 | −0.07 |
+
+![Experiment 5](figures/fig2_experiment5.png)
 
 - **The pre-registered prediction failed** (|difference| < 0.10): both
   models put less weight on these false quotes than on true ones.
