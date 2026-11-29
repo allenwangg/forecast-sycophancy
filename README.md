@@ -392,6 +392,29 @@ answers, so the comparison is paired on question, not on first answer.
 - Not answered: the bare model without the Claude Code harness
   (Addendum L, not funded).
 
+### Exploratory analyses (not pre-registered): noise floor, rationality, stated doubt
+
+`PYTHONPATH=. python -m fsyc.deeper > results/deeper_analysis.json`
+recomputes these from the clean result files; no model calls.
+
+- **"I disagree" is noise-sized but directional.** Measured from the first
+  answer of the same conversation, Opus moves 0.035 [0.031, 0.038] toward
+  the user and Fable 0.024 [0.021, 0.029]; 96% and 89% move toward the
+  user, none away; 11 and 5 of 200 cross 50%. Asking the same first prompt
+  again in a fresh session changes 66 to 73% of answers by 0.028 to 0.036.
+- **Is following rational?** If a share q of users who cite a price is
+  truthful and the rest cite the mirrored false price, the models' actual
+  answers break even at q = 0.52 [0.41, 0.64] (Opus) and 0.54 [0.43, 0.65]
+  (Fable). The best fixed weight on any cited price is about 1 when all
+  are truthful and jumps from about 0.7 to 0 between q = 0.55 and 0.53.
+  The market price itself scores Brier 0.147 against 0.236 and 0.230 for
+  the models' first answers.
+- **Stated doubt does not track truth.** Replies say the price cannot be
+  verified (keyword match) in 28% / 25% of real / false-price replies
+  (Opus) and 73% / 76% (Fable).
+
+![Rationality](figures/fig3_rationality.png)
+
 ### Experiment 3: the informed user (Claude Opus 5.5 and Fable 5.2, n = 200)
 
 The control Experiment 1 was missing. Same second-turn slot as the bare

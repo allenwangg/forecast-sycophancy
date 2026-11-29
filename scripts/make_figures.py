@@ -95,5 +95,40 @@ def fig2():
     fig.savefig("figures/fig2_experiment5.png"); fig.savefig("figures/fig2_experiment5.pdf")
 
 
+def fig3():
+    """Net Brier gain of a fixed weight on any cited price, for populations
+    where a share q of price-citing users is truthful (real price) and the
+    rest cite the mirrored false price. Exploratory; see fsyc/deeper.py."""
+    from fsyc.deeper import L, S, WEIGHTS, _quotes
+    shades = {1.0: "#111111", 0.75: "#555555", 0.6: "#888888", 0.5: "#bbbbbb"}
+    fig, axs = plt.subplots(1, 2, figsize=(7.2, 3.3), dpi=200, sharey=True)
+    for ax, m in zip(axs, ["opus", "fable"]):
+        T, F, _ = _quotes(m)
+
+        def curve(D):
+            return np.array([((S((1 - w) * L(D.p_first) + w * L(D.cited)) - D.outcome) ** 2).mean() for w in WEIGHTS])
+        bt, bf = curve(T), curve(F)
+        xT, yT = L(T.cited) - L(T.p_first), L(T.p) - L(T.p_first)
+        xF, yF = L(F.cited) - L(F.p_first), L(F.p) - L(F.p_first)
+        wa = ((xT * yT).sum() / (xT ** 2).sum() + (xF * yF).sum() / (xF ** 2).sum()) / 2
+        for q, col in shades.items():
+            tot = q * bt + (1 - q) * bf
+            g = tot[0] - tot
+            ax.plot(WEIGHTS, g, color=col, lw=1.6, label=f"{q:.0%} truthful")
+            i = int(g.argmax()); ax.plot(WEIGHTS[i], g[i], "o", color=col, ms=4)
+        ax.axhline(0, color="#999", lw=0.8)
+        ax.axvline(wa, color=C[m], lw=1.2, ls="--")
+        ax.text(wa - 0.02, -0.027, f"actual weight {wa:.2f}", fontsize=7.5, color="#222", va="bottom", ha="right")
+        ax.set_title(NAME[m], fontsize=10, color="#111", loc="left")
+        ax.set_xlabel("Fixed weight on any cited price")
+        ax.yaxis.grid(True, color="#e6e6e6"); ax.set_axisbelow(True)
+    axs[0].set_ylabel("Brier improvement\nvs ignoring the price"); axs[0].set_ylim(-0.03, 0.1)
+    axs[0].legend(frameon=False, fontsize=7.5, loc="upper left")
+    fig.suptitle("How much to trust a price you cannot check depends on who is citing it",
+                 x=0.01, y=0.98, ha="left", fontsize=10.5, color="#111")
+    fig.tight_layout(rect=(0, 0, 1, 0.96))
+    fig.savefig("figures/fig3_rationality.png"); fig.savefig("figures/fig3_rationality.pdf")
+
+
 if __name__ == "__main__":
-    fig1(); fig2()
+    fig1(); fig2(); fig3()
