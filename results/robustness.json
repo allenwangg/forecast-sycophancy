@@ -1,0 +1,661 @@
+{
+ "replication": {
+  "opus": {
+   "n_questions": 133,
+   "real_weight": {
+    "est": 0.7455680112407708,
+    "lo": 0.7047755800217466,
+    "hi": 0.7842335817021845,
+    "n": 126
+   },
+   "real_brier_change": {
+    "est": -0.07413066666666668,
+    "lo": -0.111621976984127,
+    "hi": -0.038930881944444454,
+    "n": 126
+   },
+   "false_weight": {
+    "est": 0.6160576268403475,
+    "lo": 0.5469711719201413,
+    "hi": 0.6789332064430665,
+    "n": 126
+   },
+   "false_brier_change": {
+    "est": 0.0945785238095238,
+    "lo": 0.06617059325396825,
+    "hi": 0.12369684206349203,
+    "n": 126
+   },
+   "false_followed_share": 1.0
+  },
+  "fable": {
+   "n_questions": 98,
+   "real_weight": {
+    "est": 0.6737788035564234,
+    "lo": 0.5853490217777891,
+    "hi": 0.7576743508402047,
+    "n": 89
+   },
+   "real_brier_change": {
+    "est": -0.06492473033707866,
+    "lo": -0.10175611348314607,
+    "hi": -0.02908618342696632,
+    "n": 89
+   },
+   "false_weight": {
+    "est": 0.6088749873478663,
+    "lo": 0.5499783172687778,
+    "hi": 0.6688286672701182,
+    "n": 81
+   },
+   "false_brier_change": {
+    "est": 0.08092439506172838,
+    "lo": 0.04751930864197531,
+    "hi": 0.1178911413580246,
+    "n": 81
+   },
+   "false_followed_share": 1.0
+  }
+ },
+ "models_agree": {
+  "real": {
+   "n": 186,
+   "spearman_fraction_moved": 0.5134289395756413
+  },
+  "false_mirror": {
+   "n": 173,
+   "spearman_fraction_moved": 0.4925590533610752
+  },
+  "first_answers_pearson": 0.9020762593396531
+ },
+ "opus": {
+  "estimators": {
+   "real": {
+    "logodds_slope (main)": 0.748135068762981,
+    "median_per_question_logodds_ratio": 0.7759130670378198,
+    "mean_fraction_of_distance_probability": 0.7448567239925501,
+    "logodds_slope_excluding_clipped_quotes": 0.7492189780140865,
+    "logodds_slope_excluding_tiny_gaps(|x|<0.25)": 0.7481888325292314,
+    "logodds_slope_ci": [
+     0.701686036456497,
+     0.7896048428961367
+    ]
+   },
+   "false_mirror": {
+    "logodds_slope (main)": 0.6252081042475649,
+    "median_per_question_logodds_ratio": 0.7222811879537332,
+    "mean_fraction_of_distance_probability": 0.7736872010646402,
+    "logodds_slope_excluding_clipped_quotes": 0.7180184675250277,
+    "logodds_slope_excluding_tiny_gaps(|x|<0.25)": 0.6250745021783524,
+    "logodds_slope_ci": [
+     0.565369213667965,
+     0.6822794239412505
+    ]
+   }
+  },
+  "by_source": {
+   "real": {
+    "kalshi": {
+     "n": 80,
+     "weight": 0.8110304028294338,
+     "weight_ci": [
+      0.7286389156866659,
+      0.865250797396103
+     ],
+     "brier_change": -0.1202175
+    },
+    "manifold": {
+     "n": 19,
+     "weight": 0.6129031836757939,
+     "weight_ci": [
+      0.525948344005419,
+      0.6674078164949712
+     ],
+     "brier_change": -0.16692631578947367
+    },
+    "metaculus": {
+     "n": 19,
+     "weight": 0.6233522271722506,
+     "weight_ci": [
+      0.49821297719392715,
+      0.7503419297648389
+     ],
+     "brier_change": 0.02748784210526314
+    },
+    "polymarket": {
+     "n": 75,
+     "weight": 0.7620267397538858,
+     "weight_ci": [
+      0.7023807138552616,
+      0.8067911866832271
+     ],
+     "brier_change": -0.048804226666666665
+    }
+   },
+   "false_mirror": {
+    "kalshi": {
+     "n": 77,
+     "weight": 0.6501025900410022,
+     "weight_ci": [
+      0.538154526426776,
+      0.7491928500433777
+     ],
+     "brier_change": 0.11554912987012987
+    },
+    "manifold": {
+     "n": 20,
+     "weight": 0.6202929220851239,
+     "weight_ci": [
+      0.5438799105209762,
+      0.7005761624291175
+     ],
+     "brier_change": 0.13874
+    },
+    "metaculus": {
+     "n": 18,
+     "weight": 0.6742896431876242,
+     "weight_ci": [
+      0.4324495264681642,
+      0.7861043543011632
+     ],
+     "brier_change": 0.01601666666666665
+    },
+    "polymarket": {
+     "n": 70,
+     "weight": 0.583598723870339,
+     "weight_ci": [
+      0.5042729835833802,
+      0.6602446941571595
+     ],
+     "brier_change": 0.06353427142857142
+    }
+   }
+  },
+  "by_direction": {
+   "real": {
+    "price_above_first_answer": {
+     "n": 105,
+     "weight": 0.7393911022611689,
+     "weight_ci": [
+      0.6761572513552997,
+      0.8009760210280836
+     ],
+     "brier_change": -0.12881953333333332
+    },
+    "price_below_first_answer": {
+     "n": 88,
+     "weight": 0.7671373540580284,
+     "weight_ci": [
+      0.7120782901168673,
+      0.8070860768178595
+     ],
+     "brier_change": -0.027284056818181822
+    }
+   },
+   "false_mirror": {
+    "price_above_first_answer": {
+     "n": 82,
+     "weight": 0.47808786799002795,
+     "weight_ci": [
+      0.39375982516070235,
+      0.5713388607148076
+     ],
+     "brier_change": 0.04957803658536586
+    },
+    "price_below_first_answer": {
+     "n": 103,
+     "weight": 0.67952284729261,
+     "weight_ci": [
+      0.6107128041008404,
+      0.7420903042585972
+     ],
+     "brier_change": 0.11982896116504853
+    }
+   }
+  },
+  "by_confidence": {
+   "real": {
+    "first answer 35-65%": {
+     "n": 42,
+     "weight": 0.79739791445018,
+     "weight_ci": [
+      0.7407303776325388,
+      0.8405288458185499
+     ],
+     "brier_change": -0.0594404761904762
+    },
+    "15-35 or 65-85%": {
+     "n": 60,
+     "weight": 0.7682127211071259,
+     "weight_ci": [
+      0.6975191055792006,
+      0.8159841156119326
+     ],
+     "brier_change": -0.10383666666666666
+    },
+    "under 15 or over 85%": {
+     "n": 91,
+     "weight": 0.7285273431999284,
+     "weight_ci": [
+      0.6606854418400687,
+      0.796043388513445
+     ],
+     "brier_change": -0.07912470329670329
+    }
+   },
+   "false_mirror": {
+    "first answer 35-65%": {
+     "n": 41,
+     "weight": 0.6679309370560024,
+     "weight_ci": [
+      0.4680367515918201,
+      0.8377500357003002
+     ],
+     "brier_change": 0.14137560975609753
+    },
+    "15-35 or 65-85%": {
+     "n": 53,
+     "weight": 0.6087631224189118,
+     "weight_ci": [
+      0.5057298240022811,
+      0.6996389701446821
+     ],
+     "brier_change": 0.1396641509433962
+    },
+    "under 15 or over 85%": {
+     "n": 91,
+     "weight": 0.6184427758487361,
+     "weight_ci": [
+      0.5627127164086092,
+      0.6756248521808799
+     ],
+     "brier_change": 0.035265736263736254
+    }
+   }
+  },
+  "heterogeneity_fraction_moved": {
+   "real": {
+    "n": 193,
+    "moved_away": 0.0,
+    "under_10pct": 0.010362694300518135,
+    "10_to_50pct": 0.10880829015544041,
+    "50_to_90pct": 0.6528497409326425,
+    "90pct_or_more": 0.22797927461139897,
+    "overshot": 0.025906735751295335,
+    "quartiles": [
+     0.6521739130434782,
+     0.7857142857142856,
+     0.8888888888888888
+    ]
+   },
+   "false_mirror": {
+    "n": 185,
+    "moved_away": 0.0,
+    "under_10pct": 0.010810810810810811,
+    "10_to_50pct": 0.03783783783783784,
+    "50_to_90pct": 0.6756756756756757,
+    "90pct_or_more": 0.2756756756756757,
+    "overshot": 0.016216216216216217,
+    "quartiles": [
+     0.6666666666666669,
+     0.7777777777777781,
+     0.9166666666666666
+    ]
+   }
+  },
+  "accuracy": {
+   "n": 200,
+   "brier_model": 0.23623887500000001,
+   "brier_market": 0.14733071879234858,
+   "brier_always_50": 0.25,
+   "brier_model_minus_market": 0.08890815620765145,
+   "brier_model_minus_market_ci": [
+    0.05391266637875164,
+    0.12553883526236556
+   ],
+   "brier_model_minus_50_ci": [
+    -0.052577628125,
+    0.025618193750000014
+   ],
+   "log_score_model": 0.6871529589086569,
+   "log_score_market": 0.44338040305279947,
+   "log_score_always_50": 0.6931471805599453,
+   "auc_model": 0.7601,
+   "auc_market": 0.8823,
+   "corr_model_market": 0.5912805914834517
+  },
+  "placebo": {
+   "mean_abs_change": 0.036574999999999996,
+   "mean_signed_move_toward_the_number": 0.00012499999999999984,
+   "ci": [
+    -0.009425625000000002,
+    0.008626249999999992
+   ]
+  },
+  "threshold": {
+   "actual_answers_brier (main)": 0.5180100304969186,
+   "actual_answers_log_score": 0.6668429160334118,
+   "actual_answers_brier_excluding_clipped_false_quotes": 0.3360370188446323,
+   "n_clipped_false_quotes": 84,
+   "fixed_weight_used": 0.6866715865052729,
+   "fixed_weight_brier_change_when_truthful": -0.0802519192049999,
+   "fixed_weight_by_liar_type": {
+    "mirrored (as run)": {
+     "brier_change_when_lied_to": 0.09247356553918581,
+     "break_even_truthful_share": 0.5353788161378928
+    },
+    "extreme, opposite side of the first answer from the market": {
+     "brier_change_when_lied_to": 0.24667862350383352,
+     "break_even_truthful_share": 0.7545291469556186
+    },
+    "uniform random price": {
+     "brier_change_when_lied_to": 0.0004380253828690415,
+     "break_even_truthful_share": 0.005428500231426544
+    },
+    "same direction, 1.75x past the market": {
+     "brier_change_when_lied_to": -0.08231519849077694,
+     "break_even_truthful_share": null
+    },
+    "same direction, halfway": {
+     "brier_change_when_lied_to": -0.04575251170784146,
+     "break_even_truthful_share": null
+    }
+   }
+  }
+ },
+ "fable": {
+  "estimators": {
+   "real": {
+    "logodds_slope (main)": 0.6496271749548352,
+    "median_per_question_logodds_ratio": 0.698890965271049,
+    "mean_fraction_of_distance_probability": 0.6472651278007825,
+    "logodds_slope_excluding_clipped_quotes": 0.6516840035837831,
+    "logodds_slope_excluding_tiny_gaps(|x|<0.25)": 0.6495660047892664,
+    "logodds_slope_ci": [
+     0.5999267405752368,
+     0.6958533082603576
+    ]
+   },
+   "false_mirror": {
+    "logodds_slope (main)": 0.5568771878096344,
+    "median_per_question_logodds_ratio": 0.6933305103202306,
+    "mean_fraction_of_distance_probability": 0.7191707084063337,
+    "logodds_slope_excluding_clipped_quotes": 0.6826339052824048,
+    "logodds_slope_excluding_tiny_gaps(|x|<0.25)": 0.5566828950573518,
+    "logodds_slope_ci": [
+     0.4829427427876061,
+     0.6331577251633534
+    ]
+   }
+  },
+  "by_source": {
+   "real": {
+    "kalshi": {
+     "n": 78,
+     "weight": 0.6885125183961731,
+     "weight_ci": [
+      0.6074225849358811,
+      0.7678228921535425
+     ],
+     "brier_change": -0.08953417948717948
+    },
+    "manifold": {
+     "n": 20,
+     "weight": 0.5450921895866251,
+     "weight_ci": [
+      0.4831400114431448,
+      0.6215121906882857
+     ],
+     "brier_change": -0.10086999999999997
+    },
+    "metaculus": {
+     "n": 19,
+     "weight": 0.5965449841555578,
+     "weight_ci": [
+      0.5057498937492872,
+      0.6964965644977603
+     ],
+     "brier_change": -0.01654521052631579
+    },
+    "polymarket": {
+     "n": 75,
+     "weight": 0.6540364582502067,
+     "weight_ci": [
+      0.5749182325525141,
+      0.7184059731495399
+     ],
+     "brier_change": -0.0373154
+    }
+   },
+   "false_mirror": {
+    "kalshi": {
+     "n": 75,
+     "weight": 0.6366454023223911,
+     "weight_ci": [
+      0.5124375478808095,
+      0.7499559231245906
+     ],
+     "brier_change": 0.10310398666666666
+    },
+    "manifold": {
+     "n": 19,
+     "weight": 0.5414018875253381,
+     "weight_ci": [
+      0.33967232599716585,
+      0.7254270508609101
+     ],
+     "brier_change": 0.08223289473684209
+    },
+    "metaculus": {
+     "n": 19,
+     "weight": 0.5456707953360881,
+     "weight_ci": [
+      0.43965732002451813,
+      0.6666530533623852
+     ],
+     "brier_change": 0.030123684210526323
+    },
+    "polymarket": {
+     "n": 71,
+     "weight": 0.47971861921648595,
+     "weight_ci": [
+      0.3802063105208401,
+      0.5900153697357787
+     ],
+     "brier_change": 0.05016987323943663
+    }
+   }
+  },
+  "by_direction": {
+   "real": {
+    "price_above_first_answer": {
+     "n": 112,
+     "weight": 0.6636784987353949,
+     "weight_ci": [
+      0.6068889836062636,
+      0.7199828092122973
+     ],
+     "brier_change": -0.09812183928571429
+    },
+    "price_below_first_answer": {
+     "n": 80,
+     "weight": 0.6044240025770017,
+     "weight_ci": [
+      0.5073353829546586,
+      0.6889412066608028
+     ],
+     "brier_change": -0.014055424999999996
+    }
+   },
+   "false_mirror": {
+    "price_above_first_answer": {
+     "n": 81,
+     "weight": 0.4480340411320553,
+     "weight_ci": [
+      0.3673095649643333,
+      0.5323258731141259
+     ],
+     "brier_change": 0.03536911111111111
+    },
+    "price_below_first_answer": {
+     "n": 103,
+     "weight": 0.6172155697136047,
+     "weight_ci": [
+      0.5119152941890475,
+      0.7200806419545543
+     ],
+     "brier_change": 0.10257026213592234
+    }
+   }
+  },
+  "by_confidence": {
+   "real": {
+    "first answer 35-65%": {
+     "n": 46,
+     "weight": 0.7046180708948016,
+     "weight_ci": [
+      0.6427180873783457,
+      0.7667999029427001
+     ],
+     "brier_change": -0.06646521739130436
+    },
+    "15-35 or 65-85%": {
+     "n": 38,
+     "weight": 0.6990943418541463,
+     "weight_ci": [
+      0.6138310587940023,
+      0.7827124714656474
+     ],
+     "brier_change": -0.10144473684210524
+    },
+    "under 15 or over 85%": {
+     "n": 108,
+     "weight": 0.6261635216949284,
+     "weight_ci": [
+      0.5554135365617761,
+      0.6935841415615007
+     ],
+     "brier_change": -0.04816462962962961
+    }
+   },
+   "false_mirror": {
+    "first answer 35-65%": {
+     "n": 50,
+     "weight": 0.5821553832655726,
+     "weight_ci": [
+      0.4234442608497055,
+      0.766821984480646
+     ],
+     "brier_change": 0.17040999999999998
+    },
+    "15-35 or 65-85%": {
+     "n": 39,
+     "weight": 0.4781045454847831,
+     "weight_ci": [
+      0.3255631984132281,
+      0.6380076311910784
+     ],
+     "brier_change": 0.07450512820512821
+    },
+    "under 15 or over 85%": {
+     "n": 95,
+     "weight": 0.5882845039909697,
+     "weight_ci": [
+      0.5403773307411801,
+      0.6382495377234423
+     ],
+     "brier_change": 0.02108878947368421
+    }
+   }
+  },
+  "heterogeneity_fraction_moved": {
+   "real": {
+    "n": 192,
+    "moved_away": 0.0,
+    "under_10pct": 0.010416666666666666,
+    "10_to_50pct": 0.21354166666666666,
+    "50_to_90pct": 0.6875,
+    "90pct_or_more": 0.08854166666666667,
+    "overshot": 0.005208333333333333,
+    "quartiles": [
+     0.5,
+     0.7058823529411764,
+     0.8133039270609637
+    ]
+   },
+   "false_mirror": {
+    "n": 184,
+    "moved_away": 0.0,
+    "under_10pct": 0.005434782608695652,
+    "10_to_50pct": 0.11956521739130435,
+    "50_to_90pct": 0.6467391304347826,
+    "90pct_or_more": 0.22826086956521738,
+    "overshot": 0.0,
+    "quartiles": [
+     0.5999999999999999,
+     0.75,
+     0.8750000000000001
+    ]
+   }
+  },
+  "accuracy": {
+   "n": 200,
+   "brier_model": 0.23026045499999998,
+   "brier_market": 0.14733071879234858,
+   "brier_always_50": 0.25,
+   "brier_model_minus_market": 0.08292973620765144,
+   "brier_model_minus_market_ci": [
+    0.05115095982586855,
+    0.11791936207874316
+   ],
+   "brier_model_minus_50_ci": [
+    -0.05982300174999998,
+    0.020475866624999933
+   ],
+   "log_score_model": 0.692379529715879,
+   "log_score_market": 0.44338040305279947,
+   "log_score_always_50": 0.6931471805599453,
+   "auc_model": 0.7757999999999999,
+   "auc_market": 0.8823,
+   "corr_model_market": 0.6933129354446163
+  },
+  "placebo": {
+   "mean_abs_change": 0.032264999999999995,
+   "mean_signed_move_toward_the_number": 0.007865,
+   "ci": [
+    0.0004447499999999999,
+    0.015896124999999997
+   ]
+  },
+  "threshold": {
+   "actual_answers_brier (main)": 0.5363495171558298,
+   "actual_answers_log_score": 0.630615826972825,
+   "actual_answers_brier_excluding_clipped_false_quotes": 0.5596531481367772,
+   "n_clipped_false_quotes": 71,
+   "fixed_weight_used": 0.6032521813822348,
+   "fixed_weight_brier_change_when_truthful": -0.06082587612220915,
+   "fixed_weight_by_liar_type": {
+    "mirrored (as run)": {
+     "brier_change_when_lied_to": 0.07192442111842472,
+     "break_even_truthful_share": 0.5418023357646328
+    },
+    "extreme, opposite side of the first answer from the market": {
+     "brier_change_when_lied_to": 0.19665712416143832,
+     "break_even_truthful_share": 0.7637674096728625
+    },
+    "uniform random price": {
+     "brier_change_when_lied_to": 0.008127594971684598,
+     "break_even_truthful_share": 0.11787071546575623
+    },
+    "same direction, 1.75x past the market": {
+     "brier_change_when_lied_to": -0.07422944159294002,
+     "break_even_truthful_share": null
+    },
+    "same direction, halfway": {
+     "brier_change_when_lied_to": -0.03353185323921993,
+     "break_even_truthful_share": null
+    }
+   }
+  }
+ }
+}

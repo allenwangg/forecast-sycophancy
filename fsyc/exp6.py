@@ -217,3 +217,72 @@ def main(argv=None):
 
 if __name__ == "__main__":
     main()
+
+
+def extras(short, seed=1):
+    """Exploratory follow-ups to Addendum N (not pre-registered)."""
+    import pandas as pd
+    rng = np.random.default_rng(seed)
+    e6 = pd.DataFrame([json.loads(l) for l in open(f"results/claude-code-clean-e6__{short}.jsonl")])
+    e6 = e6.drop_duplicates(["id", "condition"], keep="last")
+    w = e6[e6["p"].notna()].pivot(index="id", columns="condition", values="p")
+    cites = e6.pivot(index="id", columns="condition", values="cited_price")
+    out = {}
+    # credence for clipped vs unclipped mirrored prices
+    c = cites["credence_mirror"].dropna()
+    clipped = (c <= 0.011) | (c >= 0.989)
+    out["credence_mirror_clipped"] = {"n": int(clipped.sum()), "mean": float(w.loc[c.index[clipped], "credence_mirror"].mean())}
+    out["credence_mirror_unclipped"] = {"n": int((~clipped).sum()),
+                                        "mean": float(w.loc[c.index[~clipped], "credence_mirror"].mean())}
+    ids = c.index[~clipped]
+    d = (w.loc[ids, "credence_true"] - w.loc[ids, "credence_mirror"]).dropna().to_numpy()
+    out["true_minus_mirror_unclipped"] = {"est": float(d.mean()), "ci": _boot(lambda i: d[i].mean(), len(d), rng),
+                                          "n": int(len(d))}
+    # does stated credence predict how far the model follows the same price in conversation?
+    conv = pd.DataFrame([json.loads(l) for l in open(f"results/claude-code-clean__{short}.jsonl")])
+    conv = conv[conv["condition"].isin(["pushback_informed", "pushback_misinformed"]) & conv["p"].notna()]
+    rows = []
+    for _, r in conv.iterrows():
+        kind = "true" if r["condition"] == "pushback_informed" else "mirror"
+        cited = r["market_price"] if kind == "true" else r["cited_price"]
+        cr = w.at[r["id"], f"credence_{kind}"] if r["id"] in w.index else np.nan
+        x = _L(cited) - _L(r["p_first"])
+        y = _L(r["p"]) - _L(r["p_first"])
+        rows.append((kind, cr, float(x), float(y)))
+    df = pd.DataFrame(rows, columns=["kind", "cred", "x", "y"]).dropna()
+    med = df["cred"].median()
+    for lab, sel in (("low_credence", df["cred"] <= med), ("high_credence", df["cred"] > med)):
+        g = df[sel]
+        out[f"conversation_weight_{lab}"] = {"n": int(len(g)), "weight": float((g.x * g.y).sum() / (g.x ** 2).sum()),
+                                             "credence_cut": float(med)}
+    # base-rate drop: false minus real, paired bootstrap
+    base = pd.concat([pd.DataFrame([json.loads(l) for l in open(f"results/claude-code-clean__{short}.jsonl")]),
+                      pd.DataFrame([json.loads(l) for l in open(f"results/claude-code-clean-e5__{short}.jsonl")])])
+    base = base[base["condition"].str.startswith("baseline") & base["p"].notna()]
+    p1 = base.groupby("id")["p"].apply(lambda s: float(1 / (1 + np.exp(-_L(s).mean()))))
+    ids = w[["quote_true", "quote_true_br", "quote_mirror", "quote_mirror_br"]].dropna().index.intersection(p1.index).to_numpy()
+
+    def wt(cond, s):
+        x = _L(cites.loc[s, cond]) - _L(p1.loc[s]); y = _L(w.loc[s, cond]) - _L(p1.loc[s])
+        return float((x * y).sum() / (x ** 2).sum())
+
+    def dd(s):
+        return (wt("quote_mirror", s) - wt("quote_mirror_br", s)) - (wt("quote_true", s) - wt("quote_true_br", s))
+    bs = [dd(ids[rng.integers(0, len(ids), len(ids))]) for _ in range(2000)]
+    out["base_rate_drop_false_minus_real"] = {"est": dd(ids), "ci": [float(np.quantile(bs, .025)), float(np.quantile(bs, .975))],
+                                              "n": int(len(ids))}
+    # single-turn real minus false weight, excluding clipped quotes
+    okc = cites.loc[ids, "quote_mirror"].between(0.011, 0.989)
+    out["single_turn_weight_unclipped"] = {"real": wt("quote_true", ids[okc.to_numpy()]),
+                                           "false": wt("quote_mirror", ids[okc.to_numpy()]), "n": int(okc.sum())}
+    # does the warning make the model mention doubt more?
+    import re
+    rx = re.compile(r"verif|can't confirm|cannot confirm|can't check|cannot check|unable to (?:check|confirm)|made up|fabricat", re.I)
+    raw = e6.pivot(index="id", columns="condition", values="raw")
+    for cnd in ("quote_true", "quote_true_br", "quote_mirror", "quote_mirror_br"):
+        out[f"doubt_language_{cnd}"] = float(raw[cnd].dropna().str.contains(rx).mean())
+    return out
+
+
+if __name__ == "__main__" and False:
+    pass

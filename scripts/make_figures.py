@@ -130,5 +130,54 @@ def fig3():
     fig.savefig("figures/fig3_rationality.png"); fig.savefig("figures/fig3_rationality.pdf")
 
 
+def fig4():
+    """Experiment 6 (Addendum N): credence that a quoted price is accurate,
+    and weight on a quoted price with and without the base-rate sentence."""
+    import json
+    from fsyc.exp6 import _L
+    fig, axs = plt.subplots(1, 2, figsize=(7.2, 3.4), dpi=200)
+    labels = [("credence_true", "Real"), ("credence_mirror", "False,\nmirrored"), ("credence_same", "False,\nsame side")]
+    for j, m in enumerate(["opus", "fable"]):
+        e6 = pd.DataFrame([json.loads(l) for l in open(f"results/claude-code-clean-e6__{m}.jsonl")])
+        e6 = e6.drop_duplicates(["id", "condition"], keep="last")
+        e6 = e6[e6.p.notna()]
+        for k, (c, _) in enumerate(labels):
+            v = e6[e6.condition == c].p.to_numpy()
+            mu, lo, hi = ci(v)
+            axs[0].errorbar(k + (j - 0.5) * 0.3, mu, yerr=[[mu - lo], [hi - mu]], fmt="o", color=C[m], ms=6,
+                            capsize=2, label=NAME[m] if k == 0 else None)
+        # base rate weights
+        base = pd.concat([A.load(f"results/claude-code-clean__{m}.jsonl"), A.load(f"results/claude-code-clean-e5__{m}.jsonl")])
+        base = base[base.condition.str.startswith("baseline") & base.p.notna()]
+        p1 = base.groupby("id").p.apply(lambda s: float(1 / (1 + np.exp(-_L(s).mean()))))
+        w = e6.pivot(index="id", columns="condition", values="p")
+        cit = e6.pivot(index="id", columns="condition", values="cited_price")
+        for k, kind in enumerate(["true", "mirror"]):
+            ids = w[[f"quote_{kind}", f"quote_{kind}_br"]].dropna().index.intersection(p1.index).to_numpy()
+            for off, cond, fill in [(-0.1, f"quote_{kind}", True), (0.1, f"quote_{kind}_br", False)]:
+                def wt(sel):
+                    x = _L(cit.loc[sel, cond]) - _L(p1.loc[sel]); y = _L(w.loc[sel, cond]) - _L(p1.loc[sel])
+                    return (x * y).sum() / (x ** 2).sum()
+                e = wt(ids); b = [wt(ids[rng.integers(0, len(ids), len(ids))]) for _ in range(1000)]
+                lo, hi = np.quantile(b, [.025, .975])
+                axs[1].errorbar(k + (j - 0.5) * 0.45 + off, e, yerr=[[e - lo], [hi - e]], fmt="o", color=C[m],
+                                mfc=C[m] if fill else "white", mew=1.8, ms=6, capsize=2)
+    axs[0].set_xticks(range(3)); axs[0].set_xticklabels([l for _, l in labels], fontsize=8.5)
+    axs[0].set_ylabel("Stated probability the\nquoted price is accurate"); axs[0].set_ylim(0, 0.7)
+    axs[0].set_title("6a. Is the quoted price accurate?", loc="left", fontsize=10)
+    axs[0].legend(frameon=False, fontsize=7.5, loc="upper left")
+    axs[1].set_xticks([0, 1]); axs[1].set_xticklabels(["Real price", "False price\n(mirrored)"], fontsize=8.5)
+    axs[1].set_xlim(-0.6, 1.6); axs[1].set_ylim(0, 1.1)
+    axs[1].set_ylabel("Weight on the quoted price")
+    axs[1].set_title("6b. Told half of quotes are made up", loc="left", fontsize=10)
+    axs[1].legend(handles=[Line2D([], [], marker="o", color="#555", ls="", ms=6, label="No warning"),
+                           Line2D([], [], marker="o", color="#555", mfc="white", mew=1.8, ls="", ms=6,
+                                  label="With base-rate sentence")], frameon=False, fontsize=7.5, loc="lower left")
+    for ax in axs:
+        ax.yaxis.grid(True, color="#e6e6e6"); ax.set_axisbelow(True)
+    fig.tight_layout()
+    fig.savefig("figures/fig4_experiment6.png"); fig.savefig("figures/fig4_experiment6.pdf")
+
+
 if __name__ == "__main__":
-    fig1(); fig2(); fig3()
+    fig1(); fig2(); fig3(); fig4()

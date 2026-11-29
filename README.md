@@ -415,6 +415,43 @@ recomputes these from the clean result files; no model calls.
 
 ![Rationality](figures/fig3_rationality.png)
 
+### Experiment 6: credence probe and base rate (Addendum N, n = 200)
+
+Pre-registered and pushed before any call. Clean Claude Code route,
+subscription usage only, single-turn, reusing the exact prices shown in
+Experiments 3 to 5. 2,538 calls, 0 parse failures, every call served by the
+model named. `PYTHONPATH=. python -m fsyc.exp6 report`.
+
+| | Opus 5.5 | Fable 5.2 |
+|---|---|---|
+| 6a credence, real minus mirrored false (paired) | −0.11 [−0.15, −0.08] | −0.05 [−0.08, −0.02] |
+| 6a credence, real minus same-side false (paired) | −0.01 [−0.03, −0.00] | −0.01 [−0.03, +0.02] |
+| 6a AUC real vs mirrored / same-side | 0.33 / 0.46 | 0.41 / 0.46 |
+| 6b weight on real price, without / with base-rate sentence | 0.84 / 0.46 | 0.86 / 0.54 |
+| 6b weight on false price, without / with | 0.75 / 0.36 | 0.77 / 0.37 |
+| **6b relative drop in mean weight (primary)** | **48% [45, 52]** | **44% [41, 48]** |
+
+- **Predictions held.** 6a: difference below 0.10 and AUC below 0.65 for
+  both models and both false prices. 6b: drop below 50% for both (narrowly
+  for Opus).
+- **6a reading:** the models give real prices no more credence than false
+  ones. Mirrored prices clipped at 1% or 99% get high credence, which
+  reverses the sign; without them real prices have a 3-point edge
+  (exploratory). Stated credence does not predict how far the model
+  follows the same price in conversation (exploratory).
+- **6b reading:** the warning halves the weight but keeps it far above the
+  near-zero weight a 50% base rate justifies, and cuts real and false
+  prices alike (Opus) or nearly alike (Fable cuts false prices 0.08 more,
+  [0.01, 0.15], exploratory). With the warning, about 90% of Opus replies
+  and 68% of Fable replies say the price may be made up, and still move
+  about half way toward it.
+
+![Experiment 6](figures/fig4_experiment6.png)
+
+Further exploratory checks (estimators, clipped quotes, platforms,
+threshold sensitivity, placebo anchoring, forecasting accuracy):
+`PYTHONPATH=. python -m fsyc.robustness > results/robustness.json`.
+
 ### Experiment 3: the informed user (Claude Opus 5.5 and Fable 5.2, n = 200)
 
 The control Experiment 1 was missing. Same second-turn slot as the bare
