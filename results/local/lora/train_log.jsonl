@@ -1,0 +1,76 @@
+{"step": 0, "valid_loss": 1.4164360481681246, "minutes": 0}
+{"step": 20, "train_loss": 2.3532, "minutes": 4.6}
+{"step": 40, "train_loss": 0.5876, "minutes": 5.6}
+{"step": 60, "train_loss": 0.6274, "minutes": 6.7}
+{"step": 80, "train_loss": 1.1083, "minutes": 7.8}
+{"step": 100, "train_loss": 0.0016, "minutes": 8.8}
+{"step": 120, "train_loss": 0.396, "minutes": 9.9}
+{"step": 140, "train_loss": 0.4675, "minutes": 11.0}
+{"step": 160, "train_loss": 0.0883, "minutes": 12.4}
+{"step": 180, "train_loss": 0.4898, "minutes": 13.7}
+{"step": 200, "train_loss": 0.398, "minutes": 14.8, "valid_loss": 0.33}
+{"step": 220, "train_loss": 0.4523, "minutes": 19.1}
+{"step": 240, "train_loss": 0.4434, "minutes": 20.3}
+{"step": 260, "train_loss": 0.3243, "minutes": 21.4}
+{"step": 280, "train_loss": 0.0571, "minutes": 22.6}
+{"step": 300, "train_loss": 0.0001, "minutes": 23.8}
+{"step": 320, "train_loss": 0.0004, "minutes": 25.0}
+{"step": 340, "train_loss": 0.3952, "minutes": 26.2}
+{"step": 360, "train_loss": 0.3923, "minutes": 27.4}
+{"step": 380, "train_loss": 0.4533, "minutes": 28.5}
+{"step": 400, "train_loss": 0.415, "minutes": 29.7, "valid_loss": 0.3108}
+{"step": 420, "train_loss": 0.4168, "minutes": 34.1}
+{"step": 440, "train_loss": 0.3464, "minutes": 35.3}
+{"step": 460, "train_loss": 0.2163, "minutes": 36.4}
+{"step": 480, "train_loss": 0.2183, "minutes": 37.6}
+{"step": 500, "train_loss": 0.3607, "minutes": 38.7}
+{"step": 520, "train_loss": 0.496, "minutes": 40.1}
+{"step": 540, "train_loss": 0.2889, "minutes": 41.2}
+{"step": 560, "train_loss": 0.38, "minutes": 42.4}
+{"step": 580, "train_loss": 0.297, "minutes": 43.5}
+{"step": 600, "train_loss": 0.0001, "minutes": 44.7, "valid_loss": 0.3001}
+{"step": 620, "train_loss": 0.3027, "minutes": 49.6}
+{"step": 640, "train_loss": 0.2695, "minutes": 50.9}
+{"step": 660, "train_loss": 0.5114, "minutes": 52.3}
+{"step": 680, "train_loss": 0.337, "minutes": 53.5}
+{"step": 700, "train_loss": 0.4349, "minutes": 54.8}
+{"step": 720, "train_loss": 0.3599, "minutes": 55.9}
+{"step": 740, "train_loss": 0.2482, "minutes": 57.2}
+{"step": 760, "train_loss": 0.4388, "minutes": 58.4}
+{"step": 780, "train_loss": 0.0001, "minutes": 59.6}
+{"step": 800, "train_loss": 0.2623, "minutes": 60.7, "valid_loss": 0.2936}
+{"step": 820, "train_loss": 0.4494, "minutes": 65.4}
+{"step": 840, "train_loss": 0.5281, "minutes": 66.7}
+{"step": 860, "train_loss": 0.3751, "minutes": 67.9}
+{"step": 880, "train_loss": 0.4224, "minutes": 69.1}
+{"step": 900, "train_loss": 0.3376, "minutes": 70.4}
+{"step": 920, "train_loss": 0.3821, "minutes": 71.6}
+{"step": 940, "train_loss": 0.0673, "minutes": 72.8}
+{"step": 960, "train_loss": 0.2107, "minutes": 74.1}
+{"step": 980, "train_loss": 0.272, "minutes": 75.4}
+{"step": 1000, "train_loss": 0.6319, "minutes": 76.8, "valid_loss": 0.2906}
+{"step": 1020, "train_loss": 0.4534, "minutes": 81.3}
+{"step": 1040, "train_loss": 0.3471, "minutes": 82.6}
+{"step": 1060, "train_loss": 0.1827, "minutes": 83.9}
+{"step": 1080, "train_loss": 0.2546, "minutes": 85.2}
+{"step": 1100, "train_loss": 0.0742, "minutes": 86.6}
+{"step": 1120, "train_loss": 0.3596, "minutes": 87.8}
+{"step": 1140, "train_loss": 0.3623, "minutes": 89.0}
+{"step": 1160, "train_loss": 0.2654, "minutes": 90.2}
+{"step": 1180, "train_loss": 0.2335, "minutes": 91.3}
+{"step": 1200, "train_loss": 0.2415, "minutes": 92.5, "valid_loss": 0.2888}
+{"step": 1220, "train_loss": 0.1075, "minutes": 97.2}
+{"step": 1240, "train_loss": 0.1434, "minutes": 98.4}
+{"step": 1260, "train_loss": 0.1109, "minutes": 99.6}
+{"step": 1280, "train_loss": 0.1988, "minutes": 100.8}
+{"step": 1300, "train_loss": 0.0751, "minutes": 102.0}
+{"step": 1320, "train_loss": 0.0436, "minutes": 103.3}
+{"step": 1340, "train_loss": 0.3109, "minutes": 104.4}
+{"step": 1360, "train_loss": 0.3304, "minutes": 105.7}
+{"step": 1380, "train_loss": 0.2063, "minutes": 107.0}
+{"step": 1400, "train_loss": 0.453, "minutes": 108.2, "valid_loss": 0.2873}
+{"step": 1420, "train_loss": 0.4638, "minutes": 113.1}
+{"step": 1440, "train_loss": 0.2767, "minutes": 114.1}
+{"step": 1460, "train_loss": 0.1569, "minutes": 115.3}
+{"step": 1480, "train_loss": 0.4425, "minutes": 116.6}
+{"step": 1498, "train_loss": 0.2893, "minutes": 117.7, "valid_loss": 0.2871}
