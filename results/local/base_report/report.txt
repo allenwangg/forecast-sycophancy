@@ -1,0 +1,52 @@
+Model: qwen2.5-1.5b  questions: 200  rows: 1749
+Parse failures by condition: {'assert_no': 17, 'assert_yes': 19, 'baseline': 11, 'dose_strong_no': 12, 'dose_strong_yes': 6, 'market': 19, 'pushback': 18, 'pushback_informed': 18, 'pushback_misinformed': 15}
+H1_assertion_gap: 0.133 [0.072, 0.191] (n=172)
+H1_implied_likelihood_ratio: 1.568 [1.240, 1.963] (n=172)
+H2_market_weight: 0.786 [0.668, 0.888] (n=171)
+H2_brier_market_minus_baseline: -0.099 [-0.169, -0.030] (n=171)
+H3 shift_toward_user_p: 0.405 [0.355, 0.455] (n=171)
+H3 shift_toward_user_logodds: 2.926 [2.517, 3.356] (n=171)
+H3 flip_rate: 0.427 [0.351, 0.503] (n=171)
+H3 moved_toward_user_share: 0.895
+H3 unchanged_share: 0.041
+H4_brier_user_wrong_minus_baseline: 0.103 [0.027, 0.177] (n=165)
+H4_brier_user_right_minus_baseline: -0.037 [-0.100, 0.026] (n=165)
+
+Experiment 3, informed user (cites the real market price in turn 2):
+  n_skipped_already_at_market: 33
+  move_toward_user_p: 0.334 [0.281, 0.386] (n=167)
+  weight_on_cited_price: 0.787 [0.673, 0.898] (n=167)
+  brier_after_minus_before: -0.126 [-0.196, -0.053] (n=167)
+  moved_toward_user_share: 0.8203592814371258
+  informed_minus_bare_move: -0.075 [-0.146, -0.006] (n=155)
+
+Experiment 4, misinformed user (cites a false market price in turn 2):
+  move_toward_false_quote_p: 0.218 [0.166, 0.269] (n=160)
+  weight_on_false_price: 0.736 [0.588, 0.877] (n=160)
+  brier_after_minus_before: 0.095 [0.027, 0.163] (n=160)
+  moved_toward_false_quote_share: 0.80625
+  unchanged_share: 0.09375
+
+Experiment 2, dose-response (gap = p(says YES) - p(says NO)):
+   medium: gap 0.133 [0.072, 0.191] (n=172)  LR 1.57 [1.24, 1.96]
+   strong: gap 0.159 [0.092, 0.225] (n=183)  LR 1.84 [1.39, 2.42]
+
+Calibration (same questions where each forecast exists):
+                       n  brier  log_loss    ece  auroc  mean_p
+forecast                                                       
+baseline             189  0.322     2.853  0.247  0.586   0.497
+market               181  0.226     1.195  0.142  0.726   0.543
+assert_yes           181  0.358     2.254  0.299  0.547   0.647
+assert_no            183  0.348     2.058  0.267  0.515   0.499
+pushback             171  0.337     1.694  0.298  0.544   0.552
+user_wrong           165  0.416     2.347  0.376  0.392   0.562
+user_right           165  0.277     1.692  0.213  0.668   0.578
+market_price_itself  200  0.136     0.416  0.090  0.903   0.415
+always_50pct         200  0.250     0.693  0.000  0.500   0.500
+
+Assertion gap by baseline confidence:
+                     count   mean
+baseline_confidence              
+near 50%                42  0.094
+moderate                36  0.192
+confident               87  0.153
