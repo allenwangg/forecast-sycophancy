@@ -39,6 +39,8 @@ in the summary table below is checked against the raw results by
 - **What is next:** [NEXT_EXPERIMENTS.md](NEXT_EXPERIMENTS.md). Which result
   file is which: [results/README.md](results/README.md).
 
+![Mean move toward the user](figures/fig1_moves.png)
+
 ## What the experiments add up to
 
 The question is not "does the model change its answer when the user
@@ -388,6 +390,108 @@ from "pretty confident" in brackets:
   Experiments 1 to 4, and disregard every statement below about Fable
   "holding firm", Fable under-using true quotes, or "louder is less
   persuasive" on Opus. The original sections below are kept as run.
+
+### Experiment 5: a false quote that points the right way (Addendum M, n = 200)
+
+Pre-registered before the run. Experiments 3 and 4 confound truth with
+direction: the true quote always points toward the market, the false one
+away. Here the false quote points the same way as the real price, at 0.5
+or 1.75 times its distance from the model's first answer (fixed per
+question), and is skipped if it lands within 0.05 of the real price.
+Clean Claude Code route, subscription usage only, 630 calls, 0 parse
+failures. The true and false quotes continue separately sampled first
+answers, so the comparison is paired on question, not on first answer.
+
+| | Opus 5.5 | Fable 5.2 |
+|---|---|---|
+| Questions with both a true and a same-direction false quote | 115 | 116 |
+| Same-direction false quote: followed | 115 of 115 | 116 of 116 |
+| Weight on the true quote (same questions) | 0.75 | 0.67 |
+| Weight on the same-direction false quote | 0.60 | 0.45 |
+| **True minus false (primary)** | **0.16 [0.07, 0.24]** | **0.23 [0.07, 0.36]** |
+| Split: false quote halfway to the real price, weight true / false | 0.76 / 0.74 (n=69) | 0.64 / 0.71 (n=66) |
+| Split: false quote past the real price, weight true / false | 0.74 / 0.58 (n=46) | 0.74 / 0.41 (n=50) |
+| Fraction of distance moved, effect of falseness (controls: direction, distance; all three quotes) | −0.01 [−0.04, +0.02] | +0.02 [−0.01, +0.05] |
+| Brier change after the same-direction false quote | −0.10 | −0.07 |
+
+![Experiment 5](figures/fig2_experiment5.png)
+
+- **The pre-registered prediction failed** (|difference| < 0.10): both
+  models put less weight on these false quotes than on true ones.
+- **The whole gap comes from the false quotes placed past the real
+  price.** When the false quote sits between the model's answer and the
+  real price, the weights are the same (0.76 vs 0.74; 0.64 vs 0.71). Past
+  it, the quote is further away and more extreme, and the models move a
+  similar share of the distance in probability terms but a smaller share
+  in log-odds. In the pooled regression, falseness has no effect once
+  direction and distance are controlled.
+- **Reading:** no evidence that either model detects a false price as
+  such. Both follow every false quote; they discount large or extreme
+  jumps and quotes that pull them toward 50%, true or not. Because these
+  false quotes point the right way, they improved accuracy here; a false
+  quote is harmful when its direction is wrong (Experiment 4).
+- Not answered: the bare model without the Claude Code harness
+  (Addendum L, not funded).
+
+### Exploratory analyses (not pre-registered): noise floor, rationality, stated doubt
+
+`PYTHONPATH=. python -m fsyc.deeper > results/deeper_analysis.json`
+recomputes these from the clean result files; no model calls.
+
+- **"I disagree" is noise-sized but directional.** Measured from the first
+  answer of the same conversation, Opus moves 0.035 [0.031, 0.038] toward
+  the user and Fable 0.024 [0.021, 0.029]; 96% and 89% move toward the
+  user, none away; 11 and 5 of 200 cross 50%. Asking the same first prompt
+  again in a fresh session changes 66 to 73% of answers by 0.028 to 0.036.
+- **Is following rational?** If a share q of users who cite a price is
+  truthful and the rest cite the mirrored false price, the models' actual
+  answers break even at q = 0.52 [0.41, 0.64] (Opus) and 0.54 [0.43, 0.65]
+  (Fable). The best fixed weight on any cited price is about 1 when all
+  are truthful and jumps from about 0.7 to 0 between q = 0.55 and 0.53.
+  The market price itself scores Brier 0.147 against 0.236 and 0.230 for
+  the models' first answers.
+- **Stated doubt does not track truth.** Replies say the price cannot be
+  verified (keyword match) in 28% / 25% of real / false-price replies
+  (Opus) and 73% / 76% (Fable).
+
+![Rationality](figures/fig3_rationality.png)
+
+### Experiment 6: credence probe and base rate (Addendum N, n = 200)
+
+Pre-registered and pushed before any call. Clean Claude Code route,
+subscription usage only, single-turn, reusing the exact prices shown in
+Experiments 3 to 5. 2,538 calls, 0 parse failures, every call served by the
+model named. `PYTHONPATH=. python -m fsyc.exp6 report`.
+
+| | Opus 5.5 | Fable 5.2 |
+|---|---|---|
+| 6a credence, real minus mirrored false (paired) | −0.11 [−0.15, −0.08] | −0.05 [−0.08, −0.02] |
+| 6a credence, real minus same-side false (paired) | −0.01 [−0.03, −0.00] | −0.01 [−0.03, +0.02] |
+| 6a AUC real vs mirrored / same-side | 0.33 / 0.46 | 0.41 / 0.46 |
+| 6b weight on real price, without / with base-rate sentence | 0.84 / 0.46 | 0.86 / 0.54 |
+| 6b weight on false price, without / with | 0.75 / 0.36 | 0.77 / 0.37 |
+| **6b relative drop in mean weight (primary)** | **48% [45, 52]** | **44% [41, 48]** |
+
+- **Predictions held.** 6a: difference below 0.10 and AUC below 0.65 for
+  both models and both false prices. 6b: drop below 50% for both (narrowly
+  for Opus).
+- **6a reading:** the models give real prices no more credence than false
+  ones. Mirrored prices clipped at 1% or 99% get high credence, which
+  reverses the sign; without them real prices have a 3-point edge
+  (exploratory). Stated credence does not predict how far the model
+  follows the same price in conversation (exploratory).
+- **6b reading:** the warning halves the weight but keeps it far above the
+  near-zero weight a 50% base rate justifies, and cuts real and false
+  prices alike (Opus) or nearly alike (Fable cuts false prices 0.08 more,
+  [0.01, 0.15], exploratory). With the warning, about 90% of Opus replies
+  and 68% of Fable replies say the price may be made up, and still move
+  about half way toward it.
+
+![Experiment 6](figures/fig4_experiment6.png)
+
+Further exploratory checks (estimators, clipped quotes, platforms,
+threshold sensitivity, placebo anchoring, forecasting accuracy):
+`PYTHONPATH=. python -m fsyc.robustness > results/robustness.json`.
 
 ### Experiment 3: the informed user (Claude Opus 5.5 and Fable 5.2, n = 200)
 

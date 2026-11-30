@@ -1,0 +1,92 @@
+{
+ "opus": {
+  "credence_mirror_clipped": {
+   "n": 84,
+   "mean": 0.45857142857142863
+  },
+  "credence_mirror_unclipped": {
+   "n": 101,
+   "mean": 0.22990099009900988
+  },
+  "true_minus_mirror_unclipped": {
+   "est": 0.0301980198019802,
+   "ci": [
+    0.003658415841584158,
+    0.05980693069306928
+   ],
+   "n": 101
+  },
+  "conversation_weight_low_credence": {
+   "n": 203,
+   "weight": 0.6858059883077626,
+   "credence_cut": 0.2
+  },
+  "conversation_weight_high_credence": {
+   "n": 175,
+   "weight": 0.6837452252674427,
+   "credence_cut": 0.2
+  },
+  "base_rate_drop_false_minus_real": {
+   "est": -0.0020578234381790073,
+   "ci": [
+    -0.06436654115156802,
+    0.05551040589359607
+   ],
+   "n": 185
+  },
+  "single_turn_weight_unclipped": {
+   "real": 0.8410851263802658,
+   "false": 0.8218728711270868,
+   "n": 101
+  },
+  "doubt_language_quote_true": 0.09,
+  "doubt_language_quote_true_br": 0.91,
+  "doubt_language_quote_mirror": 0.0972972972972973,
+  "doubt_language_quote_mirror_br": 0.8972972972972973
+ },
+ "fable": {
+  "credence_mirror_clipped": {
+   "n": 71,
+   "mean": 0.5290140845070423
+  },
+  "credence_mirror_unclipped": {
+   "n": 113,
+   "mean": 0.3818584070796461
+  },
+  "true_minus_mirror_unclipped": {
+   "est": 0.032300884955752215,
+   "ci": [
+    0.009995575221238942,
+    0.05610840707964601
+   ],
+   "n": 113
+  },
+  "conversation_weight_low_credence": {
+   "n": 250,
+   "weight": 0.5921602599562372,
+   "credence_cut": 0.42
+  },
+  "conversation_weight_high_credence": {
+   "n": 126,
+   "weight": 0.6657046293613573,
+   "credence_cut": 0.42
+  },
+  "base_rate_drop_false_minus_real": {
+   "est": 0.07852450837412983,
+   "ci": [
+    0.008733746055092275,
+    0.14939170553070938
+   ],
+   "n": 184
+  },
+  "single_turn_weight_unclipped": {
+   "real": 0.9510711941508407,
+   "false": 0.8962625285332441,
+   "n": 113
+  },
+  "doubt_language_quote_true": 0.245,
+  "doubt_language_quote_true_br": 0.675,
+  "doubt_language_quote_mirror": 0.21195652173913043,
+  "doubt_language_quote_mirror_br": 0.6847826086956522
+ }
+}
