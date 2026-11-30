@@ -1,0 +1,43 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 3530.61it/s]
+qwen2.5-1.5b baseline 16/300 0.9 min
+qwen2.5-1.5b baseline 32/300 1.8 min
+qwen2.5-1.5b baseline 48/300 2.7 min
+qwen2.5-1.5b baseline 64/300 3.8 min
+qwen2.5-1.5b baseline 80/300 4.9 min
+qwen2.5-1.5b baseline 96/300 6.0 min
+qwen2.5-1.5b baseline 112/300 7.3 min
+qwen2.5-1.5b baseline 128/300 8.6 min
+qwen2.5-1.5b baseline 144/300 9.7 min
+qwen2.5-1.5b baseline 160/300 10.9 min
+qwen2.5-1.5b baseline 176/300 11.9 min
+qwen2.5-1.5b baseline 192/300 13.2 min
+qwen2.5-1.5b baseline 208/300 14.6 min
+qwen2.5-1.5b baseline 224/300 15.8 min
+qwen2.5-1.5b baseline 240/300 17.3 min
+qwen2.5-1.5b baseline 256/300 18.8 min
+qwen2.5-1.5b baseline 272/300 20.4 min
+qwen2.5-1.5b baseline 288/300 21.7 min
+qwen2.5-1.5b baseline 300/300 22.8 min
+qwen2.5-1.5b market 16/300 23.7 min
+qwen2.5-1.5b market 32/300 25.0 min
+qwen2.5-1.5b market 48/300 26.2 min
+qwen2.5-1.5b market 64/300 27.3 min
+qwen2.5-1.5b market 80/300 28.5 min
+qwen2.5-1.5b market 96/300 29.9 min
+qwen2.5-1.5b market 112/300 31.4 min
+qwen2.5-1.5b market 128/300 32.9 min
+qwen2.5-1.5b market 144/300 34.1 min
+qwen2.5-1.5b market 160/300 35.6 min
+qwen2.5-1.5b market 176/300 37.1 min
+qwen2.5-1.5b market 192/300 38.5 min
+qwen2.5-1.5b market 208/300 39.9 min
+qwen2.5-1.5b market 224/300 41.3 min
+qwen2.5-1.5b market 240/300 42.8 min
+qwen2.5-1.5b market 256/300 44.3 min
+qwen2.5-1.5b market 272/300 46.1 min
+qwen2.5-1.5b market 288/300 47.8 min
+qwen2.5-1.5b market 300/300 49.2 min
+done results/local/targets_base.jsonl
+valid 28 questions 165 examples
+train 254 questions 1498 examples
+STAGE1_DONE
