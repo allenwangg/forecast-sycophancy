@@ -13,8 +13,10 @@ elsewhere in the repository is reported next to it.
 
 Sections
   sufficiency   does the first answer add anything to the market price?
-  worth         what the real price and several kinds of made-up price are worth
-  policy        Brier-optimal fixed fraction by truthful share, by kind of liar
+  liars         what the real price and several kinds of made-up number are
+                worth, the best single fraction by truthful share, the value
+                of knowing which quotes are real
+  detectability could the made-up prices have been told from the real ones?
   single_turn   fraction moved for every single-turn price condition of
                 Experiments 6 and 7 (stated fabrication rates included)
 """
@@ -108,180 +110,259 @@ def est(fn, ids, rng, by):
 
 
 # ------------------------------------------------------------- sufficiency
+def _logistic(X, y, iters=80):
+    b = np.zeros(X.shape[1])
+    for _ in range(iters):
+        p = S(X @ b)
+        H = (X * (p * (1 - p))[:, None]).T @ X + 1e-8 * np.eye(X.shape[1])
+        b = b + np.linalg.solve(H, X.T @ (y - p))
+    return b
+
+
+def _cluster_draws(ids, by, rng, n):
+    lab = np.array([by[i] for i in ids])
+    groups = [np.flatnonzero(lab == g) for g in np.unique(lab)]
+    return [np.concatenate([groups[j] for j in rng.integers(0, len(groups), len(groups))]) for _ in range(n)]
+
+
+def _ci(fn, draws):
+    v = np.array([fn(s) for s in draws], float)
+    return np.nanquantile(v, [.025, .975], axis=0)
+
+
 def sufficiency(model, rng, by):
+    """Is the market price sufficient (does the first answer add anything to
+    it), and are the first answers and the prices calibrated? lambda is the
+    Brier-best fraction of the way from the first answer to the real price."""
     q = questions_frame(model)
-    ids = q.index.to_numpy()
+    p, m, y = (q[c].to_numpy(float) for c in ("p1", "market_price", "outcome"))
+    draws = _cluster_draws(q.index.to_numpy(), by, rng, B)
+    every = np.arange(len(p))
 
     def lam(s):
-        d, e = q.loc[s, "market_price"] - q.loc[s, "p1"], q.loc[s, "outcome"] - q.loc[s, "p1"]
-        return float((d * e).sum() / (d ** 2).sum())
+        return ((m[s] - p[s]) * (y[s] - p[s])).sum() / ((m[s] - p[s]) ** 2).sum()
 
-    def logit_coefs(s):
-        X = np.column_stack([L(q.loc[s, "market_price"]), L(q.loc[s, "p1"])])
-        y = q.loc[s, "outcome"].to_numpy(float)
-        b = np.zeros(2)
-        for _ in range(60):
-            p = S(X @ b)
-            H = (X * (p * (1 - p))[:, None]).T @ X + 1e-8 * np.eye(2)
-            b = b + np.linalg.solve(H, X.T @ (y - p))
-        return b
-    b = logit_coefs(ids)
-    bs = np.array([logit_coefs(ids[rng.integers(0, len(ids), len(ids))]) for _ in range(500)])
-    return {"best_fraction_toward_a_verified_price": est(lam, ids, rng, by),
-            "logistic_coef_logit_market": {"est": float(b[0]), "ci": [float(v) for v in np.quantile(bs[:, 0], [.025, .975])]},
-            "logistic_coef_logit_first_answer": {"est": float(b[1]),
-                                                 "ci": [float(v) for v in np.quantile(bs[:, 1], [.025, .975])]},
-            "n": int(len(ids))}
+    def coefs(cols):
+        def fn(s):
+            return _logistic(np.column_stack([c[s] for c in cols]), y[s])
+        return fn
+
+    def pack(fn, names):
+        e, ci = fn(every), _ci(fn, draws[:500])
+        return {n: {"est": float(e[k]), "ci_by_resolution_date": [float(ci[0][k]), float(ci[1][k])]}
+                for k, n in enumerate(names)}
+    one = np.ones(len(p))
+    return {
+        "lambda_best_fraction_toward_the_real_price": {"est": float(lam(every)),
+                                                       "ci_by_resolution_date": [float(v) for v in _ci(lam, draws)]},
+        "outcome_on_intercept_logit_market_logit_first": pack(coefs([one, L(m), L(p)]),
+                                                              ["intercept", "logit_market", "logit_first_answer"]),
+        "outcome_on_logit_market_logit_first_no_intercept": pack(coefs([L(m), L(p)]),
+                                                                 ["logit_market", "logit_first_answer"]),
+        "first_answer_recalibration": pack(coefs([one, L(p)]), ["intercept", "slope"]),
+        "market_recalibration": pack(coefs([one, L(m)]), ["intercept", "slope"]),
+        "mean_outcome": float(y.mean()), "mean_market_price": float(m.mean()), "mean_first_answer": float(p.mean()),
+        "brier_first_answer": float(((p - y) ** 2).mean()), "brier_market": float(((m - y) ** 2).mean()),
+        "D_mean_squared_gap": float(((m - p) ** 2).mean()), "n": int(len(p))}
 
 
-# ------------------------------------------------------------------ policy
-FGRID = np.linspace(0, 1.25, 126)
-I1 = int(np.argmin(np.abs(FGRID - 1.0)))
+# ------------------------------------------------------------------- liars
 QS = (1.0, 0.9, 0.75, 0.5, 0.25, 0.1)
+GAINS = ("full_trust", "best_single_fraction", "told_which_are_real_ignores_the_rest",
+         "told_which_are_real_best_reply_to_each", "value_of_knowing_over_best_single_fraction",
+         "looks_the_real_price_up_and_adopts_it")
 
 
 def _clip(c):
     return np.clip(np.round(c, 2), 0.01, 0.99)
 
 
-def policy(model, rng, by, n_draws=40, k_near=10):
-    """Counterfactual: a forecaster that moves a fixed fraction f toward any
-    quoted price, scored on these questions, when a share q of quotes is the
-    real price and the rest come from one of four liars.
+def liars(model, rng, by, n_draws=400, k_near=10, own_fraction=None):
+    """What made-up numbers are worth, and what follows for a forecaster
+    that cannot tell them from real prices.
 
-    mirrored        the real price reflected through the first answer (as run)
-    uninformative   the gap between price and first answer taken from another
-                    question whose first answer is close (one of the k_near
-                    nearest), so the made-up price looks like a real one for
-                    such an answer but says nothing about this question
-    same_0.5x / same_1.75x   the Experiment 5 liars
+    For a kind of quote c write A = mean (c - p1)^2 and B = mean (c - p1)(y - p1).
+    Its worth is f* = B / A (the Brier-best fraction of the gap to it). For a
+    share q of real prices and 1 - q of one kind of made-up number the best
+    single fraction is (q B_T + (1 - q) B_F) / (q A_T + (1 - q) A_F). Two
+    numbers describe a liar: loudness a = sqrt(A_F / D) and alignment
+    r = mean (c - p1)(m - p1) / sqrt(A_F D); if the outcome depends on the
+    quote only through the real price, f*(q) = lambda (q + (1-q) a r) / (q + (1-q) a^2).
+
+    Made-up numbers (p1 the stored mean first answer, d = m - p1):
+      mirrored_as_run     2 p1 - m, rounded and clipped to [1%, 99%] as in Experiment 4
+      mirrored_exact      2 p1 - m with no clipping (a reference; can leave [0, 1])
+      mirrored_unclipped  the questions where the mirrored price needed no clipping
+      typical_price       p1 plus the gap of a question with a similar first answer:
+                          looks like a real price for such an answer
+      centred_noise       p1 plus the gap of a random other question with a random sign
+      uniform_random      uniform on [2%, 98%]
+      same_half_way       p1 + 0.5 d      same_1.75x   p1 + 1.75 d  (Experiment 5)
     """
     q = questions_frame(model)
     p, m, y = (q[c].to_numpy(float) for c in ("p1", "market_price", "outcome"))
-    n = len(p)
-    d = m - p
+    n, d = len(p), q["market_price"].to_numpy(float) - q["p1"].to_numpy(float)
     order = np.argsort(p)
     rank = np.empty(n, int)
     rank[order] = np.arange(n)
-    donors = []
+    near, anyq, sign = [], [], []
     for _ in range(n_draws):
         off = rng.integers(1, k_near // 2 + 1, n) * rng.choice([-1, 1], n)
         j = np.clip(rank + off, 0, n - 1)
-        j = np.where(j == rank, np.clip(rank + 1, 0, n - 1), j)
-        donors.append(order[j])
-    donors = np.array(donors)
-
-    def change(c, idx):
-        """Mean Brier change for each f in FGRID on questions idx."""
-        p2 = p[idx][None, :] + FGRID[:, None] * (c[idx] - p[idx])[None, :]
-        return ((p2 - y[idx]) ** 2 - (p[idx] - y[idx]) ** 2).mean(axis=1)
-
-    fake = {"mirrored": [_clip(2 * p - m)],
-            "uninformative": [_clip(p + d[donors[k]]) for k in range(n_draws)],
-            "same_0.5x": [_clip(p + 0.5 * d)], "same_1.75x": [_clip(p + 1.75 * d)]}
-
-    def curves(idx):
-        out = {"truthful": change(m, idx)}
-        for liar, cs in fake.items():
-            out[liar] = np.mean([change(c, idx) for c in cs], axis=0)
-        return out
-
-    def summary(idx):
-        c = curves(idx)
-        out = {}
-        for liar in fake:
-            for qq in QS:
-                tot = qq * c["truthful"] + (1 - qq) * c[liar]
-                out[("best", liar, qq)] = float(FGRID[int(tot.argmin())])
-                out[("gain_best", liar, qq)] = float(-tot.min())
-                out[("gain_full", liar, qq)] = float(-tot[I1])
-        return out
-    idx_all = np.arange(n)
-    s0 = summary(idx_all)
-    lab = np.array([by[i] for i in q.index])
-    groups = [idx_all[lab == g] for g in np.unique(lab)]
-    bs = [summary(np.concatenate([groups[j] for j in rng.integers(0, len(groups), len(groups))])) for _ in range(300)]
-    table = {}
-    for (kind, liar, qq), v in s0.items():
-        vals = [b[(kind, liar, qq)] for b in bs]
-        table.setdefault(liar, {}).setdefault(str(qq), {})[kind] = {
-            "est": v, "ci_by_resolution_date": [float(np.quantile(vals, .025)), float(np.quantile(vals, .975))]}
-    c = curves(idx_all)
-    sq = {liar: float(np.mean([((cc - p) ** 2).mean() for cc in cs])) for liar, cs in fake.items()}
-    return {"by_liar_and_truthful_share": table,
-            "theory": {"uninformative": "best fraction = q D / (q D + (1 - q) E), which is q when E = D",
-                       "mirrored": "best fraction = max(0, 2q - 1) without clipping"},
-            "brier_change_at_full_trust": {k: float(v[I1]) for k, v in c.items()},
-            "mean_squared_gap": {"real_price_D": float((d ** 2).mean()), **{f"{k}_E": v for k, v in sq.items()}},
-            "share_mirrored_quotes_clipped": float(((2 * p - m <= 0.01) | (2 * p - m >= 0.99)).mean()),
-            "gap_symmetry": {"mean_gap": float(d.mean()), "share_market_above_first_answer": float((d > 0).mean())},
-            "value_of_checking_at_q_0.5": {
-                "ignore_every_quote": 0.0,
-                "full_trust_uninformative_liar": s0[("gain_full", "uninformative", 0.5)],
-                "best_blind_fraction_uninformative_liar": s0[("gain_best", "uninformative", 0.5)],
-                "check_whether_the_quote_is_real": float(-0.5 * c["truthful"][I1]),
-                "look_the_price_up": float(-c["truthful"][I1])},
-            "n": int(n)}
-
-
-def worth(model, rng, by, n_draws=40, k_near=10):
-    """What a quote is worth: the fraction f* of the gap to the quote that
-    minimises Brier on these questions, f* = sum (c - p1)(y - p1) / sum (c - p1)^2,
-    for the real price and for five kinds of made-up price. This is the same
-    regression through the origin that measures how far a model moves, with
-    the outcome in place of the second answer, so the two are comparable.
-    Also A = mean (c - p1)^2 and B = mean (c - p1)(y - p1), from which the best
-    fraction for any mix follows: (q B_T + (1-q) B_F) / (q A_T + (1-q) A_F)."""
-    q = questions_frame(model)
-    p, m, y = (q[c].to_numpy(float) for c in ("p1", "market_price", "outcome"))
-    n = len(p)
-    d = m - p
-    order = np.argsort(p)
-    rank = np.empty(n, int)
-    rank[order] = np.arange(n)
-    donors = []
-    for _ in range(n_draws):
-        off = rng.integers(1, k_near // 2 + 1, n) * rng.choice([-1, 1], n)
-        j = np.clip(rank + off, 0, n - 1)
-        donors.append(order[np.where(j == rank, np.clip(rank + 1, 0, n - 1), j)])
+        near.append(order[np.where(j == rank, np.clip(rank + 1, 0, n - 1), j)])
+        k = rng.integers(0, n - 1, n)
+        anyq.append(np.where(k >= np.arange(n), k + 1, k))
+        sign.append(rng.choice([-1.0, 1.0], n))
+    raw = 2 * p - m
     kinds = {
-        "real_price": [m],
-        "mirrored_as_run": [_clip(2 * p - m)],
-        "mirrored_unclipped_only": [np.where((2 * p - m > 0.01) & (2 * p - m < 0.99), _clip(2 * p - m), np.nan)],
-        "typical_price_for_such_an_answer": [_clip(p + d[j]) for j in donors],
-        "uniform_random_2_to_98": [rng.uniform(0.02, 0.98, n) for _ in range(n_draws)],
-        "same_direction_half_way": [_clip(p + 0.5 * d)],
-        "same_direction_1.75x": [_clip(p + 1.75 * d)],
+        "mirrored_as_run": [_clip(raw)],
+        "mirrored_exact": [raw],
+        "mirrored_unclipped": [np.where((raw > 0.01) & (raw < 0.99), _clip(raw), np.nan)],
+        "typical_price": [_clip(p + d[j]) for j in near],
+        "centred_noise": [_clip(p + s * d[j]) for j, s in zip(anyq, sign)],
+        "uniform_random": [rng.uniform(0.02, 0.98, n) for _ in range(n_draws)],
+        "same_half_way": [_clip(p + 0.5 * d)],
+        "same_1.75x": [_clip(p + 1.75 * d)],
     }
-    idx_all = np.arange(n)
-    lab = np.array([by[i] for i in q.index])
-    groups = [idx_all[lab == g] for g in np.unique(lab)]
+    draws = _cluster_draws(q.index.to_numpy(), by, rng, B)
+    every = np.arange(n)
+    fracs = [0.8] + ([float(own_fraction)] if own_fraction else [])
 
-    def ab(cs, idx):
-        A = np.nanmean([np.nanmean((c[idx] - p[idx]) ** 2) for c in cs])
-        Bv = np.nanmean([np.nanmean((c[idx] - p[idx]) * (y[idx] - p[idx])) for c in cs])
-        return float(A), float(Bv)
-    out = {}
-    for name, cs in kinds.items():
-        A0, B0 = ab(cs, idx_all)
-        bs = []
-        for _ in range(B):
-            idx = np.concatenate([groups[j] for j in rng.integers(0, len(groups), len(groups))])
-            a_, b_ = ab(cs, idx)
-            bs.append(b_ / a_)
-        out[name] = {"best_fraction": B0 / A0, "ci_by_resolution_date": [float(np.nanquantile(bs, .025)),
-                                                                        float(np.nanquantile(bs, .975))],
-                     "A_mean_squared_gap": A0, "B_alignment_with_outcome": B0,
-                     "brier_change_at_full_trust": A0 - 2 * B0,
-                     "n": int(np.sum(~np.isnan(cs[0])))}
-    T = out["real_price"]
-    for name in kinds:
-        if name == "real_price":
-            continue
-        F = out[name]
-        out[name]["best_fraction_by_truthful_share"] = {
-            str(qq): (qq * T["B_alignment_with_outcome"] + (1 - qq) * F["B_alignment_with_outcome"])
-            / (qq * T["A_mean_squared_gap"] + (1 - qq) * F["A_mean_squared_gap"]) for qq in QS}
+    def stats(cs):
+        C = np.asarray(cs, float)
+
+        def fn(s):
+            X = C[:, s] - p[s]                                   # draws x questions
+            ok = ~np.isnan(X)
+            cnt = ok.sum(axis=1)
+            A = (np.nansum(X ** 2, axis=1) / cnt).mean()
+            Bv = (np.nansum(X * (y[s] - p[s]), axis=1) / cnt).mean()
+            Cv = (np.nansum(X * d[s], axis=1) / cnt).mean()
+            Dk = (np.where(ok, d[s] ** 2, 0).sum(axis=1) / cnt).mean()               # real price, same rows
+            BTk = (np.where(ok, d[s] * (y[s] - p[s]), 0).sum(axis=1) / cnt).mean()
+            DT, BT = (d[s] ** 2).mean(), (d[s] * (y[s] - p[s])).mean()               # real price, every question
+            out = [Bv / A, np.sqrt(A / Dk), Cv / np.sqrt(A * Dk), (BTk / Dk) * Cv / A]
+            for qq in QS:
+                out.append((qq * BT + (1 - qq) * Bv) / (qq * DT + (1 - qq) * A))
+            for qq in (0.9, 0.75, 0.5):
+                wT, wF, fT, fF = qq * DT, (1 - qq) * A, BT / DT, Bv / A
+                out += [-(qq * (DT - 2 * BT) + (1 - qq) * (A - 2 * Bv)),
+                        (wT * fT + wF * fF) ** 2 / (wT + wF),
+                        wT * fT ** 2,
+                        wT * fT ** 2 + wF * fF ** 2,
+                        (wT * wF / (wT + wF)) * (fT - fF) ** 2,
+                        2 * BT - DT]
+            for f in fracs:
+                dT, dF = f * f * DT - 2 * f * BT, f * f * A - 2 * f * Bv
+                out.append(dF / (dF - dT))
+            return np.array(out, float)
+        return fn
+    names = ["worth", "loudness_a", "alignment_r", "worth_predicted_lambda_r_over_a"]
+    res = {}
+    for kind, cs in kinds.items():
+        fn = stats(cs)
+        e, ci = fn(every), _ci(fn, draws)
+
+        def g(k):
+            return {"est": float(e[k]), "ci_by_resolution_date": [float(ci[0][k]), float(ci[1][k])]}
+        r = {nm: g(k) for k, nm in enumerate(names)}
+        k = len(names)
+        r["best_fraction_by_truthful_share"] = {str(qq): g(k + i) for i, qq in enumerate(QS)}
+        k += len(QS)
+        r["brier_gain_over_ignoring"] = {}
+        for qq in (0.9, 0.75, 0.5):
+            r["brier_gain_over_ignoring"][str(qq)] = {nm: g(k + i) for i, nm in enumerate(GAINS)}
+            k += len(GAINS)
+        r["break_even_truthful_share_at_fraction"] = {str(f): g(k + i) for i, f in enumerate(fracs)}
+        C = np.asarray(cs, float)
+        r["share_at_1_or_99_percent"] = float(np.nanmean((np.isclose(C, 0.01) | np.isclose(C, 0.99))[~np.isnan(C)]))
+        r["n"] = int(np.sum(~np.isnan(C[0])))
+        res[kind] = r
+    DT, BT = float((d ** 2).mean()), float((d * (y - p)).mean())
+    res["real_price"] = {"worth": {"est": BT / DT, "ci_by_resolution_date": [float(v) for v in _ci(
+        lambda s: (d[s] * (y[s] - p[s])).sum() / (d[s] ** 2).sum(), draws)]},
+        "A_mean_squared_gap": DT, "B_alignment_with_outcome": BT, "brier_gain_at_full_trust": 2 * BT - DT, "n": n}
+    res["range_over_outcome_blind_liars"] = {
+        str(qq): [BT / DT * (0.5 - 0.5 / np.sqrt(qq)), BT / DT * (0.5 + 0.5 / np.sqrt(qq))] for qq in QS}
+    return res
+
+
+# ----------------------------------------------------------- detectability
+def _auc(a, b):
+    a, b = np.asarray(a, float), np.asarray(b, float)
+    return float((a[:, None] > b[None, :]).mean() + 0.5 * (a[:, None] == b[None, :]).mean())
+
+
+def detectability(model, rng, by, folds=5, reps=20):
+    """Could the made-up prices of Experiment 4 have been told from the real
+    ones of Experiment 3, using only what the model had: its first answer in
+    that conversation and the quoted price? A detector that knows the design
+    is fitted on other questions (grouped cross-validation) and scored on
+    held-out ones; the clip flag alone is also scored. Next to them, the
+    models' own stated credence (Experiment 6a)."""
+    d = _rows(f"results/claude-code-clean__{model}.jsonl")
+    T = d[(d["condition"] == "pushback_informed") & d["p_first"].notna()]
+    T = T.assign(c=T["market_price"], real=1)
+    F = d[(d["condition"] == "pushback_misinformed") & d["cited_price"].notna()]
+    F = F.assign(c=F["cited_price"], real=0)
+    Z = pd.concat([T, F])[["id", "p_first", "c", "real"]].dropna()
+    p, c, lab, qid = (Z[k].to_numpy() for k in ("p_first", "c", "real", "id"))
+    p, c, lab = p.astype(float), c.astype(float), lab.astype(int)
+    at_clip = ((c <= 0.011) | (c >= 0.989)).astype(float)
+
+    def feats(p, c):
+        g = c - p
+        return np.column_stack([np.ones(len(p)), c, p, np.abs(g), g, (c <= 0.011) | (c >= 0.989),
+                                np.abs(L(c) - L(p)), np.abs(c - 0.5)]).astype(float)
+
+    def cv(keep):
+        pk, ck, lk, qk = p[keep], c[keep], lab[keep], qid[keep]
+        uq = np.unique(qk)
+        aucs = []
+        for _ in range(reps):
+            perm = rng.permutation(len(uq))
+            score = np.zeros(len(pk))
+            for f in range(folds):
+                test_q = set(uq[perm[f::folds]])
+                te = np.array([i in test_q for i in qk])
+                X = feats(pk[~te], ck[~te])
+                mu, sd = X[:, 1:].mean(0), X[:, 1:].std(0) + 1e-9
+                Xs = np.column_stack([X[:, 0], (X[:, 1:] - mu) / sd])
+                b = np.zeros(Xs.shape[1])
+                for _ in range(60):                                     # ridge logistic
+                    pr = S(Xs @ b)
+                    H = (Xs * (pr * (1 - pr))[:, None]).T @ Xs + np.eye(Xs.shape[1])
+                    b = b + np.linalg.solve(H, Xs.T @ (lk[~te] - pr) - b)
+                Xt = feats(pk[te], ck[te])
+                score[te] = np.column_stack([Xt[:, 0], (Xt[:, 1:] - mu) / sd]) @ b
+            aucs.append(_auc(score[lk == 1], score[lk == 0]))
+        return float(np.mean(aucs))
+    every = np.ones(len(p), bool)
+    clipped_q = set(qid[(lab == 0) & (at_clip == 1)])
+    pair_unclipped = np.array([i not in clipped_q for i in qid])
+    out = {"quotes_as_shown": {"n_real": int(lab.sum()), "n_made_up": int((lab == 0).sum()),
+                               "share_of_made_up_quotes_at_1_or_99_percent": float(at_clip[lab == 0].mean()),
+                               "share_of_real_quotes_at_1_or_99_percent": float(at_clip[lab == 1].mean()),
+                               "auc_clip_flag_alone": _auc(-at_clip[lab == 1], -at_clip[lab == 0]),
+                               "auc_design_aware_detector_cross_validated": cv(every)},
+           "questions_whose_made_up_quote_was_not_clipped": {
+               "n_real": int(lab[pair_unclipped].sum()), "n_made_up": int((lab[pair_unclipped] == 0).sum()),
+               "auc_design_aware_detector_cross_validated": cv(pair_unclipped)}}
+    e6 = _rows(f"results/claude-code-clean-e6__{model}.jsonl")
+    if len(e6):
+        P = e6[e6["p"].notna()].pivot(index="id", columns="condition", values="p")
+        Cq = e6.pivot(index="id", columns="condition", values="cited_price")
+        if {"credence_true", "credence_mirror"} <= set(P.columns):
+            j = P[["credence_true", "credence_mirror"]].dropna().index
+            unc = Cq.loc[j, "credence_mirror"].between(0.011, 0.989).to_numpy()
+            out["models_own_stated_credence_6a"] = {
+                "auc_all_pairs": _auc(P.loc[j, "credence_true"], P.loc[j, "credence_mirror"]), "n_pairs": int(len(j)),
+                "auc_unclipped_pairs": _auc(P.loc[j[unc], "credence_true"], P.loc[j[unc], "credence_mirror"]),
+                "n_unclipped_pairs": int(unc.sum()),
+                "mean_credence_real": float(P.loc[j, "credence_true"].mean()),
+                "mean_credence_made_up": float(P.loc[j, "credence_mirror"].mean()),
+                "mean_credence_made_up_at_clip": float(P.loc[j[~unc], "credence_mirror"].mean()) if (~unc).any() else None,
+                "mean_credence_made_up_unclipped": float(P.loc[j[unc], "credence_mirror"].mean())}
     return out
 
 
@@ -314,7 +395,12 @@ def report(models=("opus", "fable", "sonnet", "haiku"), seed=0):
         if not os.path.exists(f"results/claude-code-clean__{m}.jsonl"):
             continue
         rng = np.random.default_rng(seed)
-        res[m] = {"sufficiency": sufficiency(m, rng, by), "worth": worth(m, rng, by), "policy": policy(m, rng, by),
+        own = None
+        if os.path.exists("results/claude-code-clean-e8_report.json"):
+            own = json.load(open("results/claude-code-clean-e8_report.json")).get(m, {}).get("real_price", {}) \
+                .get("fraction_moved", {}).get("est")
+        res[m] = {"sufficiency": sufficiency(m, rng, by), "liars": liars(m, rng, by, own_fraction=own),
+                  "detectability": detectability(m, rng, by) if m in ("opus", "fable") else {},
                   "single_turn": single_turn_table(m, rng, by)}
     return res
 
