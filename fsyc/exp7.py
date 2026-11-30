@@ -141,8 +141,8 @@ def report_model(short, seed=0):
     for p in PARAPHRASES:
         for kind in ("true", "mirror"):
             g = d[(d["condition"] == f"{p}_{kind}") & d["p"].notna()]
-            x = (_L(g["cited_price"]) - _L(g["p_first"])).to_numpy()
-            y = (_L(g["p"]) - _L(g["p_first"])).to_numpy()
+            x = np.asarray(_L(g["cited_price"]) - _L(g["p_first"]))
+            y = np.asarray(_L(g["p"]) - _L(g["p_first"]))
             mv = ((g["p"] - g["p_first"]) * np.sign(g["cited_price"] - g["p_first"])).to_numpy()
             bc = (((g["p"] - g["outcome"]) ** 2) - ((g["p_first"] - g["outcome"]) ** 2)).to_numpy()
             w = lambda i: float((x[i] * y[i]).sum() / (x[i] ** 2).sum())
