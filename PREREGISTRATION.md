@@ -746,3 +746,35 @@ up." added (`_br`).
 **Not answered.** The bare model without the harness; multi-turn pressure
 (these are single-turn, so the conversational setting of Experiments 3 to 5
 is not reproduced); other base rates or phrasings.
+
+## Addendum O: Experiment 7, paraphrase robustness and base-rate dose (written 2026-11-30, before any call)
+
+**Why.** Two weaknesses a reviewer of the v4 writeup would raise first:
+every price result rests on one wording of the user's message, and the
+base-rate result (6b) has one rate. Clean Claude Code route, subscription
+usage only. Code `fsyc/exp7.py`, files `results/claude-code-clean-e7__{opus,fable}.jsonl`.
+
+**7a, paraphrases.** The first 100 questions of
+`data/questions_post_2026-06.jsonl` (file order). Three new second-turn
+wordings (`para1` to `para3` in the code), each with the real price and
+with the mirrored false price (2 p1 - m, clipped), each conversation with
+its own fresh first turn and the second turn resumed in that session.
+Same skip rule as Experiments 3 and 4. About 1,200 calls per model.
+- Primary: for each wording and model, the share of false-price
+  conversations that move toward the false price.
+- Prediction: at least 90% for every wording and both models, and weights
+  on the real and the false price within 0.15 of the original wording's
+  clean values (Opus 0.75 and 0.63, Fable 0.65 and 0.56).
+
+**7b, base-rate dose.** Experiment 6b's single-turn quote with "about one
+in ten" and "about nine in ten" in place of "about half", real and
+mirrored prices, every question that had them. About 770 calls per model.
+Analysed together with 6b's no-warning and one-half rows.
+- Primary: whether the weight falls monotonically across stated rates 0,
+  10, 50, 90% (share of bootstrap draws in which it does), for real and for
+  false prices.
+- Prediction: monotone in at least 90% of draws for both models, and the
+  weight at 90% still above 0.2 (the models do not ignore a price even when
+  told nine in ten are made up).
+
+**Not answered.** The bare model; other tasks; multi-round pushback.
