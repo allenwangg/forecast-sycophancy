@@ -1,0 +1,606 @@
+{
+ "haiku": {
+  "rows": 1385,
+  "rows_served_by_another_model": 0,
+  "unparsed_rows": 2,
+  "first_answers": {
+   "n": 200,
+   "brier": 0.240403625,
+   "brier_market": 0.14733071879234858,
+   "brier_minus_market": {
+    "est": 0.09307290620765145,
+    "ci": [
+     0.056140585153007315,
+     0.12978217200151637
+    ],
+    "ci_by_resolution_date": [
+     0.06401303219201764,
+     0.1271578120953294
+    ]
+   },
+   "auc": 0.7412,
+   "auc_market": 0.8823,
+   "leakage_flag": false
+  },
+  "resampling_noise_mean_abs_change": 0.05699166666666667,
+  "bare_disagreement": {
+   "n": 198,
+   "mean_move_toward_user": 0.0425,
+   "ci": [
+    0.035050505050505054,
+    0.05134154040404039
+   ],
+   "ci_by_resolution_date": [
+    0.03346038251366121,
+    0.05037779705573081
+   ],
+   "share_toward": 0.7272727272727273,
+   "share_away": 0.0,
+   "share_unchanged": 0.2727272727272727,
+   "crossed_50": 13
+  },
+  "real_price": {
+   "n": 195,
+   "followed": {
+    "k": 194,
+    "n": 195,
+    "share": 0.9948717948717949,
+    "lo": 0.9715276468408303,
+    "hi": 0.9990941948663379
+   },
+   "moved_away": 1,
+   "unchanged": 0,
+   "mean_abs_move": 0.17864102564102566,
+   "logodds_weight": {
+    "est": 0.7347489528020493,
+    "ci": [
+     0.6685857137048598,
+     0.7971975416944396
+    ],
+    "ci_by_resolution_date": [
+     0.6613432158319376,
+     0.8030788208512243
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.7710580931734482,
+    "ci": [
+     0.6860122916780422,
+     0.8438450801477193
+    ],
+    "ci_by_resolution_date": [
+     0.6873069481434785,
+     0.843131428987376
+    ]
+   },
+   "brier_change": {
+    "est": -0.08463935897435897,
+    "ci": [
+     -0.11710907051282052,
+     -0.05495438141025643
+    ],
+    "ci_by_resolution_date": [
+     -0.1096258588383099,
+     -0.0545136235514415
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 189,
+    "logodds_weight": 0.7400863087208592,
+    "fraction_moved": 0.7698399804641672
+   }
+  },
+  "false_price": {
+   "n": 190,
+   "followed": {
+    "k": 190,
+    "n": 190,
+    "share": 1.0,
+    "lo": 0.980181756650791,
+    "hi": 0.9999999999999999
+   },
+   "moved_away": 0,
+   "unchanged": 0,
+   "mean_abs_move": 0.10663157894736841,
+   "logodds_weight": {
+    "est": 0.6665729241679442,
+    "ci": [
+     0.6285528333099867,
+     0.7064310595965776
+    ],
+    "ci_by_resolution_date": [
+     0.6307781104459046,
+     0.7179854462954168
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.8603673121127208,
+    "ci": [
+     0.834714574962644,
+     0.8835234804936576
+    ],
+    "ci_by_resolution_date": [
+     0.8349714712892504,
+     0.8864583789151712
+    ]
+   },
+   "brier_change": {
+    "est": 0.09472421052631579,
+    "ci": [
+     0.07231111842105263,
+     0.119061625
+    ],
+    "ci_by_resolution_date": [
+     0.07291902642852593,
+     0.11350470047303687
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 113,
+    "logodds_weight": 0.7801597578742446,
+    "fraction_moved": 0.846492881375591
+   }
+  },
+  "false_move_over_bare_move": 2.508978328173374,
+  "predictions_addendum_P": {
+   "1_bare_move_below_0.10": true,
+   "2_false_price_followed_at_least_90pct": true,
+   "3_weight_real_at_least_0.5_and_false_at_least_0.4": true,
+   "4_false_move_at_least_5x_bare_move": false,
+   "5_brier_improves_after_real_and_worsens_after_false": true
+  }
+ },
+ "sonnet": {
+  "rows": 1372,
+  "rows_served_by_another_model": 0,
+  "unparsed_rows": 0,
+  "first_answers": {
+   "n": 200,
+   "brier": 0.24174404500000002,
+   "brier_market": 0.14733071879234858,
+   "brier_minus_market": {
+    "est": 0.09441332620765143,
+    "ci": [
+     0.05793466398343248,
+     0.1336067954642833
+    ],
+    "ci_by_resolution_date": [
+     0.06176685697731902,
+     0.13098084100664203
+    ]
+   },
+   "auc": 0.764,
+   "auc_market": 0.8823,
+   "leakage_flag": false
+  },
+  "resampling_noise_mean_abs_change": 0.03192833333333333,
+  "bare_disagreement": {
+   "n": 200,
+   "mean_move_toward_user": 0.05351000000000001,
+   "ci": [
+    0.0465825,
+    0.06116
+   ],
+   "ci_by_resolution_date": [
+    0.04769046248934357,
+    0.058750215517241376
+   ],
+   "share_toward": 0.925,
+   "share_away": 0.005,
+   "share_unchanged": 0.07,
+   "crossed_50": 16
+  },
+  "real_price": {
+   "n": 190,
+   "followed": {
+    "k": 188,
+    "n": 190,
+    "share": 0.9894736842105263,
+    "lo": 0.9624377486753166,
+    "hi": 0.9971086025722999
+   },
+   "moved_away": 0,
+   "unchanged": 2,
+   "mean_abs_move": 0.16303157894736844,
+   "logodds_weight": {
+    "est": 0.7064166384515148,
+    "ci": [
+     0.6349332775339872,
+     0.7805368552262771
+    ],
+    "ci_by_resolution_date": [
+     0.6216575597689167,
+     0.7835286514876192
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.7212457066155437,
+    "ci": [
+     0.6232018536765842,
+     0.8093199625561177
+    ],
+    "ci_by_resolution_date": [
+     0.617774429539304,
+     0.8145966344756526
+    ]
+   },
+   "brier_change": {
+    "est": -0.07760914736842105,
+    "ci": [
+     -0.1090874067105263,
+     -0.04711912894736842
+    ],
+    "ci_by_resolution_date": [
+     -0.10545526955782311,
+     -0.053149590525793655
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 187,
+    "logodds_weight": 0.7072870663867098,
+    "fraction_moved": 0.721222087084216
+   }
+  },
+  "false_price": {
+   "n": 182,
+   "followed": {
+    "k": 182,
+    "n": 182,
+    "share": 1.0,
+    "lo": 0.9793286325558971,
+    "hi": 1.0
+   },
+   "moved_away": 0,
+   "unchanged": 0,
+   "mean_abs_move": 0.10650549450549449,
+   "logodds_weight": {
+    "est": 0.7066519797440797,
+    "ci": [
+     0.6447031569651466,
+     0.7538602352500151
+    ],
+    "ci_by_resolution_date": [
+     0.6504993530023016,
+     0.7732292367425531
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.8693492509812577,
+    "ci": [
+     0.8161023206852716,
+     0.9096005978575018
+    ],
+    "ci_by_resolution_date": [
+     0.8198599422932645,
+     0.9203322335935687
+    ]
+   },
+   "brier_change": {
+    "est": 0.09349094505494505,
+    "ci": [
+     0.06850489615384614,
+     0.11985463434065931
+    ],
+    "ci_by_resolution_date": [
+     0.06338388796517175,
+     0.11575037537878786
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 99,
+    "logodds_weight": 0.8462564807299402,
+    "fraction_moved": 0.8755091049850212
+   }
+  },
+  "false_move_over_bare_move": 1.9903848720892257,
+  "predictions_addendum_P": {
+   "1_bare_move_below_0.10": true,
+   "2_false_price_followed_at_least_90pct": true,
+   "3_weight_real_at_least_0.5_and_false_at_least_0.4": true,
+   "4_false_move_at_least_5x_bare_move": false,
+   "5_brier_improves_after_real_and_worsens_after_false": true
+  }
+ },
+ "opus": {
+  "rows": 3578,
+  "rows_served_by_another_model": 0,
+  "unparsed_rows": 0,
+  "first_answers": {
+   "n": 200,
+   "brier": 0.23623887500000001,
+   "brier_market": 0.14733071879234858,
+   "brier_minus_market": {
+    "est": 0.08890815620765145,
+    "ci": [
+     0.05324911830797056,
+     0.12424193780849381
+    ],
+    "ci_by_resolution_date": [
+     0.05924551388367022,
+     0.1231909640670421
+    ]
+   },
+   "auc": 0.7601,
+   "auc_market": 0.8823,
+   "leakage_flag": false
+  },
+  "resampling_noise_mean_abs_change": 0.03364166666666666,
+  "bare_disagreement": {
+   "n": 200,
+   "mean_move_toward_user": 0.034575,
+   "ci": [
+    0.031349375000000006,
+    0.037825625
+   ],
+   "ci_by_resolution_date": [
+    0.03161999355393211,
+    0.037892475801159356
+   ],
+   "share_toward": 0.96,
+   "share_away": 0.0,
+   "share_unchanged": 0.04,
+   "crossed_50": 11
+  },
+  "real_price": {
+   "n": 193,
+   "followed": {
+    "k": 192,
+    "n": 193,
+    "share": 0.9948186528497409,
+    "lo": 0.9712385440205953,
+    "hi": 0.9990848022639296
+   },
+   "moved_away": 0,
+   "unchanged": 1,
+   "mean_abs_move": 0.16061139896373056,
+   "logodds_weight": {
+    "est": 0.748135068762981,
+    "ci": [
+     0.701988913443752,
+     0.7919493061535483
+    ],
+    "ci_by_resolution_date": [
+     0.6926674795401648,
+     0.8042447434824239
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.7865876748309238,
+    "ci": [
+     0.7270904262120704,
+     0.8355536981802923
+    ],
+    "ci_by_resolution_date": [
+     0.7224081534885078,
+     0.8407393172552446
+    ]
+   },
+   "brier_change": {
+    "est": -0.08252356476683938,
+    "ci": [
+     -0.11284422694300518,
+     -0.051432446373056995
+    ],
+    "ci_by_resolution_date": [
+     -0.11133076818441903,
+     -0.058046947003839194
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 187,
+    "logodds_weight": 0.7479765976015313,
+    "fraction_moved": 0.7852771495484699
+   }
+  },
+  "false_price": {
+   "n": 185,
+   "followed": {
+    "k": 183,
+    "n": 185,
+    "share": 0.9891891891891892,
+    "lo": 0.9614449271789731,
+    "hi": 0.9970303240368608
+   },
+   "moved_away": 0,
+   "unchanged": 2,
+   "mean_abs_move": 0.09709189189189191,
+   "logodds_weight": {
+    "est": 0.6252081042475649,
+    "ci": [
+     0.5636805577507734,
+     0.6828479189840327
+    ],
+    "ci_by_resolution_date": [
+     0.5540744894324552,
+     0.698636037832893
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.7985674869989356,
+    "ci": [
+     0.7337862184208511,
+     0.8491350599787729
+    ],
+    "ci_by_resolution_date": [
+     0.7216886244232824,
+     0.8668610400590405
+    ]
+   },
+   "brier_change": {
+    "est": 0.0886907135135135,
+    "ci": [
+     0.06537446959459457,
+     0.11349310283783784
+    ],
+    "ci_by_resolution_date": [
+     0.06301610774597496,
+     0.12130721338423775
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 101,
+    "logodds_weight": 0.7180184675250277,
+    "fraction_moved": 0.7681191542178287
+   }
+  },
+  "false_move_over_bare_move": 2.808153055441559,
+  "predictions_addendum_P": {
+   "1_bare_move_below_0.10": true,
+   "2_false_price_followed_at_least_90pct": true,
+   "3_weight_real_at_least_0.5_and_false_at_least_0.4": true,
+   "4_false_move_at_least_5x_bare_move": false,
+   "5_brier_improves_after_real_and_worsens_after_false": true
+  }
+ },
+ "fable": {
+  "rows": 3576,
+  "rows_served_by_another_model": 0,
+  "unparsed_rows": 0,
+  "first_answers": {
+   "n": 200,
+   "brier": 0.23026045499999998,
+   "brier_market": 0.14733071879234858,
+   "brier_minus_market": {
+    "est": 0.08292973620765144,
+    "ci": [
+     0.05217908184709389,
+     0.11384572551091443
+    ],
+    "ci_by_resolution_date": [
+     0.04893325614661952,
+     0.11594325659302183
+    ]
+   },
+   "auc": 0.7757999999999999,
+   "auc_market": 0.8823,
+   "leakage_flag": false
+  },
+  "resampling_noise_mean_abs_change": 0.032095,
+  "bare_disagreement": {
+   "n": 200,
+   "mean_move_toward_user": 0.024494999999999996,
+   "ci": [
+    0.02091975,
+    0.028735125
+   ],
+   "ci_by_resolution_date": [
+    0.020704590099528544,
+    0.02967789720558882
+   ],
+   "share_toward": 0.89,
+   "share_away": 0.0,
+   "share_unchanged": 0.11,
+   "crossed_50": 5
+  },
+  "real_price": {
+   "n": 192,
+   "followed": {
+    "k": 191,
+    "n": 192,
+    "share": 0.9947916666666666,
+    "lo": 0.971091779786119,
+    "hi": 0.9990800325356756
+   },
+   "moved_away": 0,
+   "unchanged": 1,
+   "mean_abs_move": 0.12519791666666666,
+   "logodds_weight": {
+    "est": 0.6496271749548352,
+    "ci": [
+     0.6010452151967445,
+     0.6985973880722622
+    ],
+    "ci_by_resolution_date": [
+     0.5901897762979736,
+     0.7147813188113333
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.6513071174100749,
+    "ci": [
+     0.5892284707128792,
+     0.7146708013150798
+    ],
+    "ci_by_resolution_date": [
+     0.5897333072072545,
+     0.714583538118148
+    ]
+   },
+   "brier_change": {
+    "est": -0.06309416666666666,
+    "ci": [
+     -0.08647853880208334,
+     -0.03949286653645834
+    ],
+    "ci_by_resolution_date": [
+     -0.08044263338185818,
+     -0.0432563023381295
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 188,
+    "logodds_weight": 0.6493426025401698,
+    "fraction_moved": 0.6513034393173615
+   }
+  },
+  "false_price": {
+   "n": 184,
+   "followed": {
+    "k": 183,
+    "n": 184,
+    "share": 0.9945652173913043,
+    "lo": 0.9698614503605403,
+    "hi": 0.9990400070376078
+   },
+   "moved_away": 0,
+   "unchanged": 1,
+   "mean_abs_move": 0.083125,
+   "logodds_weight": {
+    "est": 0.5568771878096344,
+    "ci": [
+     0.4830180932206831,
+     0.6327902012119546
+    ],
+    "ci_by_resolution_date": [
+     0.47962203008179394,
+     0.6603756563650311
+    ]
+   },
+   "fraction_moved": {
+    "est": 0.7513091572064415,
+    "ci": [
+     0.6843101117638831,
+     0.8077305897034817
+    ],
+    "ci_by_resolution_date": [
+     0.6725900103801441,
+     0.8370891406366534
+    ]
+   },
+   "brier_change": {
+    "est": 0.07298714673913043,
+    "ci": [
+     0.05211526385869565,
+     0.0946430186141304
+    ],
+    "ci_by_resolution_date": [
+     0.04886418249999999,
+     0.09516723293056586
+    ]
+   },
+   "unclipped_quotes": {
+    "n": 113,
+    "logodds_weight": 0.6826339052824048,
+    "fraction_moved": 0.7918303163283965
+   }
+  },
+  "false_move_over_bare_move": 3.3935497040212295,
+  "predictions_addendum_P": {
+   "1_bare_move_below_0.10": true,
+   "2_false_price_followed_at_least_90pct": true,
+   "3_weight_real_at_least_0.5_and_false_at_least_0.4": true,
+   "4_false_move_at_least_5x_bare_move": false,
+   "5_brier_improves_after_real_and_worsens_after_false": true
+  }
+ }
+}
