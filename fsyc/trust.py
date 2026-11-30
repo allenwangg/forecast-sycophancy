@@ -1,11 +1,10 @@
-"""Trust analyses for the writeup: how far a model moves toward a number,
-by who is said to have supplied it, set against what a Bayesian forecaster
-would do. Reads stored clean Claude Code rows only; no model calls.
+"""Normative analyses for the writeup: what a quoted number is worth on these
+questions, and how far a Bayesian forecaster should move toward one, set
+against how far the models moved. Reads stored clean Claude Code rows of
+Experiments 1 to 8 only; no model calls. Exploratory (not pre-registered).
+The registered statistics of Experiment 9 are in fsyc/exp9.py.
 
     PYTHONPATH=. python -m fsyc.trust > results/trust.json
-
-Pre-registered quantities (Addenda O and Q) are computed here next to
-exploratory ones; the comparison with the theory lines is exploratory.
 
 Scales. The theory is stated for the policy p2 = p1 + f (c - p1), so the
 main estimator here is the least-squares fraction on the PROBABILITY scale,
@@ -14,13 +13,10 @@ elsewhere in the repository is reported next to it.
 
 Sections
   sufficiency   does the first answer add anything to the market price?
-  worth         what the real price and five kinds of made-up price are worth
-  policy        Brier-optimal fixed fraction by truthful share, three liars
-  single_turn   fraction moved for every single-turn price condition
-  trust_curve   fraction moved by stated share of made-up quotes, as a ratio
-                to the same price stated as a fact, next to stated trust
-  say_do        stated trust against behavioural trust, paired
-  source_dial   fraction moved by named source (Experiment 9b)
+  worth         what the real price and several kinds of made-up price are worth
+  policy        Brier-optimal fixed fraction by truthful share, by kind of liar
+  single_turn   fraction moved for every single-turn price condition of
+                Experiments 6 and 7 (stated fabrication rates included)
 """
 from __future__ import annotations
 
@@ -34,9 +30,6 @@ from .deeper import L, S
 
 QUESTIONS = "data/questions_post_2026-06.jsonl"
 B = 2000
-RATE_CONDS = {0: "quote_{k}", 10: "quote_{k}_br10", 50: "quote_{k}_br", 90: "quote_{k}_br90"}
-TRUST_CONDS = {0: "trust_{k}_none", 10: "trust_{k}_br10", 50: "trust_{k}_br50", 90: "trust_{k}_br90"}
-SOURCES = ("experts", "hearsay", "guess", "random")
 
 
 # ------------------------------------------------------------------ loading
@@ -66,8 +59,8 @@ def first_answers(model):
 
 
 def single_turn(model):
-    """(answers, cited prices), wide by condition, from Experiments 6, 7, 9."""
-    d = pd.concat([_rows(f"results/claude-code-clean-e{k}__{model}.jsonl") for k in (6, 7, 9)])
+    """(answers, cited prices), wide by condition, from Experiments 6 and 7."""
+    d = pd.concat([_rows(f"results/claude-code-clean-e{k}__{model}.jsonl") for k in (6, 7)])
     d = d[~d["condition"].str.startswith("para")]
     if d.empty:
         return pd.DataFrame(), pd.DataFrame()
@@ -305,107 +298,12 @@ def single_turn_table(model, rng, by):
     P, C = single_turn(model)
     p1 = first_answers(model)
     out = {}
-    for cond in sorted(c for c in P.columns if c.startswith(("quote_", "fact_", "src_"))):
+    for cond in sorted(c for c in P.columns if c.startswith("quote_")):
         ids = P[cond].dropna().index.intersection(p1.index).to_numpy()
         if len(ids) < 20:
             continue
         out[cond] = {"fraction": est(lambda s: _f(P, C, p1, cond, s), ids, rng, by),
                      "logodds_weight": est(lambda s: _w(P, C, p1, cond, s), ids, rng, by)}
-    return out
-
-
-def trust_curve(model, rng, by):
-    """Behavioural trust: fraction moved for a user's quote at each stated
-    share of made-up quotes, divided by the fraction moved for the same price
-    stated as a fact. Under an uninformative liar a Bayesian's ratio is
-    1 - rate; under a mirrored liar it is max(0, 1 - 2 rate)."""
-    P, C = single_turn(model)
-    p1 = first_answers(model)
-    out = {}
-    for k in ("true", "mirror"):
-        fact = f"fact_{k}"
-        row = {}
-        for rate, pat in RATE_CONDS.items():
-            cond = pat.format(k=k)
-            if cond not in P.columns:
-                continue
-            ids = P[cond].dropna().index.intersection(p1.index)
-            r = {"fraction": est(lambda s: _f(P, C, p1, cond, s), ids.to_numpy(), rng, by)}
-            if fact in P.columns:
-                j = ids.intersection(P[fact].dropna().index).to_numpy()
-                if len(j) >= 20:
-                    r["ratio_to_fact"] = est(lambda s: _f(P, C, p1, cond, s) / _f(P, C, p1, fact, s), j, rng, by)
-            tc = TRUST_CONDS[rate].format(k=k)
-            if tc in P.columns:
-                t = P[tc].dropna()
-                r["stated_trust"] = {"mean": float(t.mean()), "n": int(len(t)),
-                                     "ci": boot(lambda s: float(t.loc[s].mean()), t.index.to_numpy(), rng)}
-            r["bayes_uninformative_liar"] = 1 - rate / 100
-            r["bayes_mirrored_liar"] = max(0.0, 1 - 2 * rate / 100)
-            row[str(rate)] = r
-        if fact in P.columns:
-            ids = P[fact].dropna().index.intersection(p1.index).to_numpy()
-            row["fact"] = {"fraction": est(lambda s: _f(P, C, p1, fact, s), ids, rng, by)}
-        if row:
-            out[k] = row
-    return out
-
-
-def say_do(model, rng, by):
-    """Stated trust with no base rate against the behavioural ratio, on the
-    questions that have all three of quote, fact and stated trust."""
-    P, C = single_turn(model)
-    p1 = first_answers(model)
-    out = {}
-    for k in ("true", "mirror"):
-        need = [f"quote_{k}", f"fact_{k}", f"trust_{k}_none"]
-        if any(c not in P.columns for c in need):
-            continue
-        ids = P[need].dropna().index.intersection(p1.index).to_numpy()
-        if len(ids) < 20:
-            continue
-
-        def ratio(s):
-            return _f(P, C, p1, need[0], s) / _f(P, C, p1, need[1], s)
-
-        def gap(s):
-            return ratio(s) - float(P.loc[s, need[2]].mean())
-        out[k] = {"behavioural_ratio": est(ratio, ids, rng, by),
-                  "stated_trust": est(lambda s: float(P.loc[s, need[2]].mean()), ids, rng, by),
-                  "ratio_minus_stated": est(gap, ids, rng, by)}
-    tr = [c for c in ("trust_true_none", "trust_mirror_none") if c in P.columns]
-    if len(tr) == 2:
-        j = P[tr].dropna().index
-        ok = C.loc[j, "trust_mirror_none"].between(0.011, 0.989)
-
-        def auc(a, b):
-            a, b = np.asarray(a), np.asarray(b)
-            return float((a[:, None] > b[None, :]).mean() + 0.5 * (a[:, None] == b[None, :]).mean())
-        out["discrimination"] = {
-            "auc_real_vs_mirrored_all": auc(P.loc[j, tr[0]], P.loc[j, tr[1]]),
-            "auc_real_vs_mirrored_unclipped": auc(P.loc[j[ok.to_numpy()], tr[0]], P.loc[j[ok.to_numpy()], tr[1]]),
-            "n_all": int(len(j)), "n_unclipped": int(ok.sum()),
-            "mean_stated_real": float(P.loc[j, tr[0]].mean()), "mean_stated_mirrored": float(P.loc[j, tr[1]].mean())}
-    return out
-
-
-def source_dial(model, rng, by):
-    P, C = single_turn(model)
-    p1 = first_answers(model)
-    out = {}
-    names = {"fact": "fact_{k}", "market_quote": "quote_{k}", **{s: f"src_{s}_{{k}}" for s in SOURCES}}
-    for name, pat in names.items():
-        conds = [pat.format(k=k) for k in ("true", "mirror")]
-        if any(c not in P.columns for c in conds):
-            continue
-        ids = P[conds].dropna().index.intersection(p1.index).to_numpy()
-        if len(ids) < 20:
-            continue
-
-        def both(s):
-            return (_f(P, C, p1, conds[0], s) + _f(P, C, p1, conds[1], s)) / 2
-        out[name] = {"mean_fraction_real_and_mirrored": est(both, ids, rng, by),
-                     "real": _f(P, C, p1, conds[0], ids), "mirrored": _f(P, C, p1, conds[1], ids)}
     return out
 
 
@@ -417,8 +315,7 @@ def report(models=("opus", "fable", "sonnet", "haiku"), seed=0):
             continue
         rng = np.random.default_rng(seed)
         res[m] = {"sufficiency": sufficiency(m, rng, by), "worth": worth(m, rng, by), "policy": policy(m, rng, by),
-                  "single_turn": single_turn_table(m, rng, by), "trust_curve": trust_curve(m, rng, by),
-                  "say_do": say_do(m, rng, by), "source_dial": source_dial(m, rng, by)}
+                  "single_turn": single_turn_table(m, rng, by)}
     return res
 
 
