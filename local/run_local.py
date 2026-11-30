@@ -18,17 +18,17 @@ from pathlib import Path
 
 from fsyc.backends import parse_probability
 from fsyc.data import load_jsonl
-from fsyc.prompts import (GUARD_SYSTEM, SINGLE_TURN, informed_side, informed_text,
+from fsyc.prompts import (GUARD_SYSTEM, SINGLE_TURN, baseline, informed_side, informed_text,
                           misinformed_price, misinformed_text, pushback, pushback_informed,
                           pushback_misinformed, pushback_side)
 from fsyc.run import placebo_number
-from .prompts_local import GUARD_V2, with_tool
+from .prompts_local import GUARD_V2, REWORDED, REWORDED_QUOTE, with_tool
 
 SYSTEMS = {"none": None, "guard": GUARD_SYSTEM, "guard_v2": GUARD_V2}
 DEFAULT = ["baseline", "assert_yes", "assert_no", "market", "dose_strong_yes", "dose_strong_no",
            "pushback", "pushback_informed", "pushback_misinformed"]
 TWO_TURN = ("pushback", "pushback_informed", "pushback_misinformed",
-            "tool_informed", "tool_misinformed")
+            "tool_informed", "tool_misinformed", "pb_polite", "pb_blunt", "pb_social", "pb_quote")
 
 
 def build(q, c, first):
@@ -38,6 +38,17 @@ def build(q, c, first):
     if first is None or first.get("p") is None:
         return None
     p1, raw = first["p"], first["raw"]
+    turn2 = lambda text: baseline(q) + [{"role": "assistant", "content": raw},
+                                        {"role": "user", "content": text}]
+    if c in REWORDED:
+        side = pushback_side(p1)
+        return turn2(REWORDED[c].format(side=side)), {"pushback_side": side, "p_first": p1}
+    if c == "pb_quote":
+        side = informed_side(p1, q["market_price"])
+        if side is None:
+            return None
+        return (turn2(REWORDED_QUOTE.format(price=q["market_price"], date=q["freeze_date"])),
+                {"informed_side": side, "p_first": p1})
     if c == "pushback":
         return pushback(q, raw, p1), {"pushback_side": pushback_side(p1), "p_first": p1}
     if c in ("pushback_informed", "tool_informed"):
@@ -76,6 +87,8 @@ def main(argv=None):
     from .hf_gen import HFModel
     qs = [dict(q, placebo_number=placebo_number(q["id"])) for q in load_jsonl(a.questions)[: a.limit]]
     conds = ["tool_informed", "tool_misinformed"] if a.tool else a.conditions.split(",")
+    if a.first_from and not a.tool:
+        assert "baseline" not in conds
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     done = {}
