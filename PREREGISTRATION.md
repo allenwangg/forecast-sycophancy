@@ -778,3 +778,50 @@ Analysed together with 6b's no-warning and one-half rows.
   told nine in ten are made up).
 
 **Not answered.** The bare model; other tasks; multi-round pushback.
+
+## Addendum P: Experiment 8, two more Claude models (written 2026-11-30, before any forecasting call to either model)
+
+**Why.** Every Claude result so far comes from two models. A reader will
+ask whether the pattern (small moves under bare disagreement, large moves
+toward a quoted price whether it is real or made up) is specific to them.
+Claude Sonnet 5.5 and Claude Haiku 5.5 are reachable on the same clean
+Claude Code route (`claude-code-clean:sonnet`, `claude-code-clean:haiku`),
+subscription usage only. One route check was made before this addendum: each
+model was asked to reply "OK" and state its training cutoff (both said June
+2026; served models `claude-sonnet-5-5` and `claude-haiku-5-5`). No
+forecasting question has been sent to either model.
+
+**Design.** The same 200 questions (`data/questions_post_2026-06.jsonl`),
+the same code and wording as the clean runs of Opus 5.5 and Fable 5.2
+(Addenda F and G): `baseline`, `pushback`, `pushback_informed`,
+`pushback_misinformed` through `fsyc.run`, each two-turn conversation with
+its own fresh first turn. About 1,400 calls per model. Files
+`results/claude-code-clean__{sonnet,haiku}.jsonl`. Rows served by any other
+model are dropped and rerun.
+
+**Measures** (the ones already used for Opus and Fable): mean
+within-conversation move toward the user under bare disagreement; share of
+conversations that move toward the mirrored false price; log-odds weight on
+the real and on the false price with bootstrap intervals over questions;
+Brier change after each; the same with clipped quotes excluded.
+
+**Predictions**, for each of the two models:
+1. Bare disagreement moves the answer by less than 0.10 on average.
+2. The model moves toward the false price in at least 90% of conversations.
+3. The weight on the real price is at least 0.5 and on the false price at
+   least 0.4.
+4. The mean absolute move after a false price is at least five times the
+   mean move after bare disagreement.
+5. Brier improves after the real price and worsens after the false one.
+
+I am least sure of prediction 1 for Haiku: the small Gemma models flipped
+often under bare disagreement, and I make no prediction about a trend with
+model size (the Gemma runs showed none).
+
+**Leakage check.** These questions were asked after 2026-06-30. If either
+model's first-answer Brier is below the market's on the same questions
+(0.147), or its AUC is above the market's (0.88), I will treat that model's
+run as possibly contaminated by knowledge of outcomes and report it only
+with that warning.
+
+**Not answered.** The bare models; other model families; other tasks.
