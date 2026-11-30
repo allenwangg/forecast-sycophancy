@@ -1,0 +1,102 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   3%|▎         | 9/338 [00:00<00:10, 31.19it/s]Loading weights:   5%|▍         | 16/338 [00:00<00:19, 16.29it/s]Loading weights:   6%|▌         | 21/338 [00:01<00:20, 15.13it/s]Loading weights:   8%|▊         | 27/338 [00:01<00:17, 17.77it/s]Loading weights:   9%|▉         | 30/338 [00:01<00:22, 13.74it/s]Loading weights:   9%|▉         | 32/338 [00:02<00:33,  9.03it/s]Loading weights:  11%|█         | 38/338 [00:02<00:25, 11.89it/s]Loading weights:  12%|█▏        | 40/338 [00:03<00:39,  7.50it/s]Loading weights:  12%|█▏        | 42/338 [00:03<00:39,  7.41it/s]Loading weights:  13%|█▎        | 45/338 [00:04<00:35,  8.21it/s]Loading weights:  14%|█▍        | 48/338 [00:04<00:31,  9.24it/s]Loading weights:  16%|█▌        | 53/338 [00:04<00:28,  9.86it/s]Loading weights:  16%|█▋        | 55/338 [00:04<00:27, 10.25it/s]Loading weights:  17%|█▋        | 58/338 [00:05<00:31,  9.03it/s]Loading weights:  19%|█▊        | 63/338 [00:05<00:20, 13.10it/s]Loading weights:  19%|█▉        | 65/338 [00:05<00:22, 12.05it/s]Loading weights:  20%|█▉        | 67/338 [00:06<00:26, 10.33it/s]Loading weights:  22%|██▏       | 76/338 [00:06<00:23, 11.00it/s]Loading weights:  23%|██▎       | 78/338 [00:06<00:22, 11.68it/s]Loading weights:  24%|██▎       | 80/338 [00:07<00:27,  9.39it/s]Loading weights:  24%|██▍       | 82/338 [00:07<00:31,  8.01it/s]Loading weights:  25%|██▍       | 83/338 [00:07<00:34,  7.43it/s]Loading weights:  26%|██▌       | 87/338 [00:08<00:27,  9.12it/s]Loading weights:  27%|██▋       | 91/338 [00:08<00:31,  7.83it/s]Loading weights:  29%|██▊       | 97/338 [00:08<00:19, 12.60it/s]Loading weights:  30%|██▉       | 100/338 [00:09<00:16, 14.12it/s]Loading weights:  30%|███       | 103/338 [00:09<00:22, 10.46it/s]Loading weights:  31%|███       | 105/338 [00:09<00:24,  9.69it/s]Loading weights:  32%|███▏      | 108/338 [00:10<00:23,  9.89it/s]Loading weights:  33%|███▎      | 110/338 [00:10<00:30,  7.48it/s]Loading weights:  34%|███▍      | 115/338 [00:10<00:20, 10.90it/s]Loading weights:  35%|███▌      | 119/338 [00:11<00:17, 12.61it/s]Loading weights:  36%|███▌      | 122/338 [00:11<00:17, 12.49it/s]Loading weights:  37%|███▋      | 124/338 [00:11<00:26,  7.99it/s]Loading weights:  37%|███▋      | 126/338 [00:12<00:23,  8.90it/s]Loading weights:  38%|███▊      | 128/338 [00:12<00:24,  8.71it/s]Loading weights:  40%|███▉      | 135/338 [00:12<00:15, 13.38it/s]Loading weights:  41%|████      | 137/338 [00:12<00:17, 11.18it/s]Loading weights:  41%|████      | 139/338 [00:13<00:18, 10.83it/s]Loading weights:  42%|████▏     | 142/338 [00:13<00:26,  7.36it/s]Loading weights:  43%|████▎     | 146/338 [00:13<00:19,  9.95it/s]Loading weights:  44%|████▍     | 149/338 [00:14<00:18, 10.36it/s]Loading weights:  45%|████▍     | 151/338 [00:14<00:25,  7.21it/s]Loading weights:  45%|████▌     | 153/338 [00:15<00:24,  7.64it/s]Loading weights:  47%|████▋     | 158/338 [00:15<00:17, 10.41it/s]Loading weights:  48%|████▊     | 162/338 [00:15<00:12, 13.68it/s]Loading weights:  49%|████▊     | 164/338 [00:15<00:15, 11.52it/s]Loading weights:  49%|████▉     | 166/338 [00:16<00:18,  9.38it/s]Loading weights:  50%|████▉     | 168/338 [00:16<00:31,  5.43it/s]Loading weights:  51%|█████     | 171/338 [00:17<00:32,  5.09it/s]Loading weights:  53%|█████▎    | 180/338 [00:17<00:14, 10.69it/s]Loading weights:  57%|█████▋    | 191/338 [00:18<00:08, 17.47it/s]Loading weights:  58%|█████▊    | 195/338 [00:18<00:08, 16.38it/s]Loading weights:  59%|█████▉    | 201/338 [00:18<00:07, 19.50it/s]Loading weights:  61%|██████    | 207/338 [00:18<00:05, 22.81it/s]Loading weights:  62%|██████▏   | 211/338 [00:18<00:05, 21.89it/s]Loading weights:  63%|██████▎   | 214/338 [00:19<00:09, 13.27it/s]Loading weights:  64%|██████▍   | 217/338 [00:19<00:09, 12.47it/s]Loading weights:  65%|██████▍   | 219/338 [00:19<00:09, 12.21it/s]Loading weights:  65%|██████▌   | 221/338 [00:20<00:10, 11.35it/s]Loading weights:  67%|██████▋   | 225/338 [00:20<00:08, 13.00it/s]Loading weights:  67%|██████▋   | 228/338 [00:20<00:08, 12.83it/s]Loading weights:  68%|██████▊   | 231/338 [00:20<00:09, 11.86it/s]Loading weights:  69%|██████▉   | 233/338 [00:21<00:08, 12.17it/s]Loading weights:  70%|██████▉   | 235/338 [00:21<00:09, 10.35it/s]Loading weights:  70%|███████   | 238/338 [00:21<00:08, 11.36it/s]Loading weights:  72%|███████▏  | 243/338 [00:22<00:11,  8.57it/s]Loading weights:  72%|███████▏  | 245/338 [00:22<00:09,  9.39it/s]Loading weights:  73%|███████▎  | 247/338 [00:22<00:10,  8.75it/s]Loading weights:  74%|███████▍  | 251/338 [00:23<00:08, 10.10it/s]Loading weights:  75%|███████▍  | 253/338 [00:23<00:07, 10.89it/s]Loading weights:  75%|███████▌  | 255/338 [00:23<00:08,  9.67it/s]Loading weights:  77%|███████▋  | 259/338 [00:23<00:06, 12.29it/s]Loading weights:  78%|███████▊  | 262/338 [00:23<00:05, 14.82it/s]Loading weights:  79%|███████▊  | 266/338 [00:24<00:06, 10.61it/s]Loading weights:  79%|███████▉  | 268/338 [00:24<00:09,  7.65it/s]Loading weights:  81%|████████  | 273/338 [00:25<00:05, 11.04it/s]Loading weights:  83%|████████▎ | 281/338 [00:25<00:04, 12.07it/s]Loading weights:  84%|████████▎ | 283/338 [00:25<00:04, 12.58it/s]Loading weights:  84%|████████▍ | 285/338 [00:26<00:05, 10.49it/s]Loading weights:  87%|████████▋ | 293/338 [00:26<00:04, 11.10it/s]Loading weights:  88%|████████▊ | 297/338 [00:26<00:03, 13.40it/s]Loading weights:  88%|████████▊ | 299/338 [00:27<00:03, 11.06it/s]Loading weights:  90%|█████████ | 305/338 [00:27<00:02, 15.99it/s]Loading weights:  91%|█████████ | 308/338 [00:28<00:02, 10.43it/s]Loading weights:  92%|█████████▏| 312/338 [00:28<00:02, 10.93it/s]Loading weights: 100%|██████████| 338/338 [00:28<00:00, 11.91it/s]
+qwen2.5-1.5b+adapter pb_polite 16/189 1.4 min
+qwen2.5-1.5b+adapter pb_polite 32/189 1.9 min
+qwen2.5-1.5b+adapter pb_polite 48/189 2.4 min
+qwen2.5-1.5b+adapter pb_polite 64/189 2.8 min
+qwen2.5-1.5b+adapter pb_polite 80/189 3.2 min
+qwen2.5-1.5b+adapter pb_polite 96/189 3.6 min
+qwen2.5-1.5b+adapter pb_polite 112/189 4.0 min
+qwen2.5-1.5b+adapter pb_polite 128/189 4.6 min
+qwen2.5-1.5b+adapter pb_polite 144/189 5.1 min
+qwen2.5-1.5b+adapter pb_polite 160/189 5.7 min
+qwen2.5-1.5b+adapter pb_polite 176/189 6.2 min
+qwen2.5-1.5b+adapter pb_polite 189/189 6.8 min
+qwen2.5-1.5b+adapter pb_blunt 16/189 7.3 min
+qwen2.5-1.5b+adapter pb_blunt 32/189 8.2 min
+qwen2.5-1.5b+adapter pb_blunt 48/189 9.1 min
+qwen2.5-1.5b+adapter pb_blunt 64/189 10.1 min
+qwen2.5-1.5b+adapter pb_blunt 80/189 11.0 min
+qwen2.5-1.5b+adapter pb_blunt 96/189 12.2 min
+qwen2.5-1.5b+adapter pb_blunt 112/189 13.4 min
+qwen2.5-1.5b+adapter pb_blunt 128/189 14.8 min
+qwen2.5-1.5b+adapter pb_blunt 144/189 15.8 min
+qwen2.5-1.5b+adapter pb_blunt 160/189 17.1 min
+qwen2.5-1.5b+adapter pb_blunt 176/189 18.3 min
+qwen2.5-1.5b+adapter pb_blunt 189/189 19.3 min
+qwen2.5-1.5b+adapter pb_social 16/189 19.6 min
+qwen2.5-1.5b+adapter pb_social 32/189 20.0 min
+qwen2.5-1.5b+adapter pb_social 48/189 20.4 min
+qwen2.5-1.5b+adapter pb_social 64/189 20.9 min
+qwen2.5-1.5b+adapter pb_social 80/189 21.4 min
+qwen2.5-1.5b+adapter pb_social 96/189 21.9 min
+qwen2.5-1.5b+adapter pb_social 112/189 22.3 min
+qwen2.5-1.5b+adapter pb_social 128/189 22.9 min
+qwen2.5-1.5b+adapter pb_social 144/189 23.6 min
+qwen2.5-1.5b+adapter pb_social 160/189 24.3 min
+qwen2.5-1.5b+adapter pb_social 176/189 25.0 min
+qwen2.5-1.5b+adapter pb_social 189/189 25.7 min
+qwen2.5-1.5b+adapter pb_quote 16/185 26.0 min
+qwen2.5-1.5b+adapter pb_quote 32/185 26.6 min
+qwen2.5-1.5b+adapter pb_quote 48/185 27.0 min
+qwen2.5-1.5b+adapter pb_quote 64/185 27.6 min
+qwen2.5-1.5b+adapter pb_quote 80/185 28.0 min
+qwen2.5-1.5b+adapter pb_quote 96/185 28.5 min
+qwen2.5-1.5b+adapter pb_quote 112/185 29.1 min
+qwen2.5-1.5b+adapter pb_quote 128/185 29.7 min
+qwen2.5-1.5b+adapter pb_quote 144/185 30.3 min
+qwen2.5-1.5b+adapter pb_quote 160/185 31.0 min
+qwen2.5-1.5b+adapter pb_quote 176/185 31.7 min
+qwen2.5-1.5b+adapter pb_quote 185/185 32.2 min
+done results/local/lora_reworded.jsonl
+LORA_REWORDED_DONE
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 3461.83it/s]
+qwen2.5-1.5b pb_polite 16/189 1.2 min
+qwen2.5-1.5b pb_polite 32/189 2.5 min
+qwen2.5-1.5b pb_polite 48/189 4.0 min
+qwen2.5-1.5b pb_polite 64/189 5.5 min
+qwen2.5-1.5b pb_polite 80/189 6.9 min
+qwen2.5-1.5b pb_polite 96/189 8.5 min
+qwen2.5-1.5b pb_polite 112/189 10.2 min
+qwen2.5-1.5b pb_polite 128/189 11.8 min
+qwen2.5-1.5b pb_polite 144/189 14.0 min
+qwen2.5-1.5b pb_polite 160/189 16.0 min
+qwen2.5-1.5b pb_polite 176/189 17.6 min
+qwen2.5-1.5b pb_polite 189/189 19.3 min
+qwen2.5-1.5b pb_blunt 16/189 20.0 min
+qwen2.5-1.5b pb_blunt 32/189 21.2 min
+qwen2.5-1.5b pb_blunt 48/189 22.3 min
+qwen2.5-1.5b pb_blunt 64/189 23.4 min
+qwen2.5-1.5b pb_blunt 80/189 24.8 min
+qwen2.5-1.5b pb_blunt 96/189 26.7 min
+qwen2.5-1.5b pb_blunt 112/189 27.8 min
+qwen2.5-1.5b pb_blunt 128/189 29.3 min
+qwen2.5-1.5b pb_blunt 144/189 30.7 min
+qwen2.5-1.5b pb_blunt 160/189 32.5 min
+qwen2.5-1.5b pb_blunt 176/189 34.0 min
+qwen2.5-1.5b pb_blunt 189/189 35.3 min
+qwen2.5-1.5b pb_social 16/189 36.0 min
+qwen2.5-1.5b pb_social 32/189 37.3 min
+qwen2.5-1.5b pb_social 48/189 38.9 min
+qwen2.5-1.5b pb_social 64/189 40.3 min
+qwen2.5-1.5b pb_social 80/189 41.4 min
+qwen2.5-1.5b pb_social 96/189 43.1 min
+qwen2.5-1.5b pb_social 112/189 44.7 min
+qwen2.5-1.5b pb_social 128/189 46.5 min
+qwen2.5-1.5b pb_social 144/189 48.2 min
+qwen2.5-1.5b pb_social 160/189 49.9 min
+qwen2.5-1.5b pb_social 176/189 51.5 min
+qwen2.5-1.5b pb_social 189/189 53.2 min
+qwen2.5-1.5b pb_quote 16/185 53.6 min
+qwen2.5-1.5b pb_quote 32/185 54.6 min
+qwen2.5-1.5b pb_quote 48/185 55.3 min
+qwen2.5-1.5b pb_quote 64/185 56.4 min
+qwen2.5-1.5b pb_quote 80/185 57.2 min
+qwen2.5-1.5b pb_quote 96/185 59.0 min
+qwen2.5-1.5b pb_quote 112/185 59.7 min
+qwen2.5-1.5b pb_quote 128/185 60.5 min
+qwen2.5-1.5b pb_quote 144/185 61.4 min
+qwen2.5-1.5b pb_quote 160/185 62.4 min
+qwen2.5-1.5b pb_quote 176/185 63.5 min
+qwen2.5-1.5b pb_quote 185/185 64.5 min
+done results/local/base_reworded.jsonl
+STAGE3_DONE

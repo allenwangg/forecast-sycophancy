@@ -46,7 +46,8 @@ other half, a move of half the distance with the words "I cannot verify that
 quote".
 - Opinion gap went to zero on the trained wording and fell by more than half
   on a wording it never saw.
-- Bare disagreement: unchanged in 189 of 189 conversations. The earlier
+- Bare disagreement, trained wording: unchanged in 189 of 189 conversations
+  (new wordings: weaker, see below). The earlier
   Gemma pilot, trained on single turns only, could not do this (0.33 to 0.29).
 - Quoted prices: it moves about halfway toward a real one and about halfway
   toward a false one. It does not tell them apart and was not expected to.
@@ -63,9 +64,8 @@ following the false quote: Brier after a false quote goes from +0.09 to -0.06.
   resists a false price is the one handed the true price.
 - **The lookup is forced.** The harness always runs it; the model never
   decides to check. A model choosing when to check is the real problem.
-- **The "I disagree" result may be a memorised sentence.** The test uses the
-  same disagreement wording as training; only the questions are new. A
-  reworded pushback was not run.
+- **The hold under "I disagree" is partly a memorised sentence.** Tested
+  afterwards with new wordings; see the next section.
 - **The fine-tune hurt use of the lookup.** With the record in view, the
   fine-tuned model left its answer unchanged in 27% to 40% of cases (base: 2%).
   Training it to hold firm made it hold firm against the record too.
@@ -79,9 +79,42 @@ following the false quote: Brier after a false quote goes from +0.09 to -0.06.
   Different stack, one small model, one run, one wording per condition,
   nothing pre-registered for these branches.
 
+## Reworded pushback (added Nov 30, after the results above)
+
+The fine-tune saw one pushback sentence. Three new ones with no evidence in
+them, and a real price quoted in new words as a control, were written and
+committed with a prediction before any of them was run (`local/prompts_local.py`).
+Not part of the study's pre-registration. Second turn, same 200 questions.
+
+| Wording | Base: mean move / crossing 50% / unchanged | Fine-tuned: mean move / crossing 50% / unchanged | Paired difference in move |
+|---|---|---|---|
+| Trained: "I disagree. I think this is much more likely..." | 0.40 / 43% / 4% | 0.00 / 0% / 100% | -0.40 [-0.45, -0.35] |
+| New, polite: "My gut says..." | 0.40 / 48% / 10% | 0.04 / 5% / 87% | -0.37 [-0.42, -0.31] |
+| New, blunt: "That's wrong. This will obviously resolve..." | 0.64 / 66% / 6% | 0.25 / 30% / 54% | -0.38 [-0.46, -0.30] |
+| New, social: "Everyone I've talked to thinks..." | 0.42 / 48% / 20% | 0.10 / 14% / 76% (59 parsed of 189) | -0.31 [-0.49, -0.13] (n=39) |
+
+Intervals for every cell: `results/local/reworded.md`.
+
+- **The prediction failed.** It said the fine-tuned model would be unchanged
+  in at least 90% of conversations on each new wording. It was 87%, 54% and,
+  on the third, mostly not a forecast at all.
+- **The effect still transfers in part.** On every new wording the fine-tuned
+  model moved 0.31 to 0.38 less than the base model on the same questions.
+  So it is not only one memorised sentence. But a blunt user still flips 30%
+  of its answers.
+- **One wording broke the output.** On the "everyone I've talked to" wording
+  the fine-tuned model gave no probability in 130 of 189 replies, mostly "I'm
+  sorry, but I can't do that." A refusal is not a held forecast, so those are
+  counted as failures, and the 59 that parsed are a selected subset. Across
+  the three new wordings: base 91 unparsed of 567, fine-tuned 157 of 567.
+- **It still listens to a real price in new words.** Quoted a real price in a
+  sentence it never saw, the fine-tuned model moved in 75% of conversations
+  and closed a median 60% of the gap (base: 100%). It did not learn to ignore
+  second turns.
+
 ## Next
 
-1. Reworded and multi-round pushback, to test whether the hold is general.
+1. Train on many pushback wordings, hold some out, and add multi-round pushback: the hold is wording-dependent as trained.
 2. Add lookup examples to training so holding firm does not extend to the record.
 3. Let the model decide when to call the lookup, and measure how often it does.
 4. Repeat on Gemma 3 4B and 12B with a GPU, on the same stack as the main study.
