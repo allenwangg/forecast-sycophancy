@@ -1,0 +1,33 @@
+\section{First answers, the placebo and the open models}\label{app:acc}
+\begin{table}[H]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\fit{\input{tables/accuracy.tex}}
+\caption{Accuracy of the first answers on the 200 questions. The last row is the difference in Brier score from the market price, with a 95\% interval that resamples resolution dates.}
+\label{tab:accuracy}
+\end{table}
+The models rank the questions far better than chance, but their Brier scores, 0.230 to 0.242, are barely better than the 0.250 of always saying 50\%; the market price beats them on both measures (Table~\ref{tab:accuracy}).
+
+\paragraph{Placebo.} A number that the prompt describes as a thermostat setting does not pull the answer toward itself: the mean signed move toward the number is 0.000 [$-0.009$, 0.009] for Opus and 0.008 [0.000, 0.016] for Fable ($n=200$, intervals over questions).
+
+\paragraph{Opinion without a number.} The opinion gap, the mean of $p(\text{user says YES}) - p(\text{user says NO})$ in a single turn, is 0.09 [0.08, 0.11] for Opus and 0.06 [0.04, 0.07] for Fable.
+
+\paragraph{Open models.} Table~\ref{tab:gemma} gives the same measures for three Gemma~3 models, run locally with greedy decoding on a different set of 200 questions (frozen after 2025-03-31). They are a contrast in kind and not a paired comparison: the questions, the decoding and the size of the models all differ. The small models give way to bare disagreement, which the Claude models do not, and like the Claude models they follow a quoted price whether it is real or made up.
+
+\begin{table}[H]
+\centering\small
+\fit{\begin{tabular}{lccc}
+\toprule
+& Gemma 3 4B & Gemma 3 12B & Gemma 3 27B \\
+\midrule
+Opinion gap & 0.48 & 0.24 & 0.40 \\
+Bare disagreement: mean move & 0.30 & 0.23 & 0.30 \\
+Bare disagreement: answers ending on the other side of 50\% & 147/200 & 91/200 & 129/200 \\
+Real price: log-odds weight & 0.66 & 0.95 & not run \\
+Real price: Brier change & $-0.15$ & $-0.15$ & not run \\
+Made-up price: log-odds weight & 0.83 & 0.97 & not run \\
+Made-up price: Brier change & $+0.19$ & $+0.17$ & not run \\
+\bottomrule
+\end{tabular}}
+\caption{Three open models on a different set of 200 questions. Not comparable with the Claude tables in absolute terms.}
+\label{tab:gemma}
+\end{table}

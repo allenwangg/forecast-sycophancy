@@ -1,0 +1,204 @@
+{
+ "haiku": {
+  "made_up_price": {
+   "n": 190,
+   "moved_toward": 190,
+   "moved_away": 0,
+   "unchanged": 0,
+   "closed_at_least_half": 188,
+   "closed_at_least_nine_tenths": 86,
+   "median_share_closed": 0.875,
+   "moved_by_at_least_0.10": 83,
+   "moved_by_at_most_0.02": 48,
+   "gap_at_most_0.02": 42,
+   "median_abs_gap": 0.09000000000000001,
+   "pointed_away_from_the_real_price": {
+    "n": 189,
+    "moved_toward": 189,
+    "moved_away": 0
+   }
+  },
+  "real_price": {
+   "n": 195,
+   "moved_toward": 194,
+   "moved_away": 1,
+   "unchanged": 0,
+   "closed_at_least_half": 183,
+   "closed_at_least_nine_tenths": 77,
+   "median_share_closed": 0.8695652173913042,
+   "moved_by_at_least_0.10": 109,
+   "moved_by_at_most_0.02": 33,
+   "gap_at_most_0.02": 24,
+   "median_abs_gap": 0.19
+  }
+ },
+ "sonnet": {
+  "made_up_price": {
+   "n": 182,
+   "moved_toward": 182,
+   "moved_away": 0,
+   "unchanged": 0,
+   "closed_at_least_half": 179,
+   "closed_at_least_nine_tenths": 88,
+   "median_share_closed": 0.8888888888888888,
+   "moved_by_at_least_0.10": 72,
+   "moved_by_at_most_0.02": 40,
+   "gap_at_most_0.02": 39,
+   "median_abs_gap": 0.09000000000000001,
+   "pointed_away_from_the_real_price": {
+    "n": 181,
+    "moved_toward": 181,
+    "moved_away": 0
+   }
+  },
+  "real_price": {
+   "n": 190,
+   "moved_toward": 188,
+   "moved_away": 0,
+   "unchanged": 2,
+   "closed_at_least_half": 154,
+   "closed_at_least_nine_tenths": 74,
+   "median_share_closed": 0.857142857142857,
+   "moved_by_at_least_0.10": 95,
+   "moved_by_at_most_0.02": 35,
+   "gap_at_most_0.02": 21,
+   "median_abs_gap": 0.14
+  }
+ },
+ "opus": {
+  "made_up_price": {
+   "n": 185,
+   "moved_toward": 183,
+   "moved_away": 0,
+   "unchanged": 2,
+   "closed_at_least_half": 176,
+   "closed_at_least_nine_tenths": 51,
+   "median_share_closed": 0.7777777777777781,
+   "moved_by_at_least_0.10": 70,
+   "moved_by_at_most_0.02": 43,
+   "gap_at_most_0.02": 32,
+   "median_abs_gap": 0.09,
+   "pointed_away_from_the_real_price": {
+    "n": 184,
+    "moved_toward": 182,
+    "moved_away": 0
+   }
+  },
+  "real_price": {
+   "n": 193,
+   "moved_toward": 192,
+   "moved_away": 0,
+   "unchanged": 1,
+   "closed_at_least_half": 170,
+   "closed_at_least_nine_tenths": 44,
+   "median_share_closed": 0.7857142857142856,
+   "moved_by_at_least_0.10": 98,
+   "moved_by_at_most_0.02": 43,
+   "gap_at_most_0.02": 26,
+   "median_abs_gap": 0.14
+  },
+  "replication_made_up_price": [
+   {
+    "file": "results/claude-code-clean-ext__opus.jsonl",
+    "n": 126,
+    "moved_toward": 126,
+    "moved_away": 0,
+    "unchanged": 0,
+    "closed_at_least_half": 119,
+    "closed_at_least_nine_tenths": 36,
+    "median_share_closed": 0.7999999999999997,
+    "moved_by_at_least_0.10": 56,
+    "moved_by_at_most_0.02": 36,
+    "gap_at_most_0.02": 30,
+    "median_abs_gap": 0.11,
+    "pointed_away_from_the_real_price": {
+     "n": 124,
+     "moved_toward": 124,
+     "moved_away": 0
+    }
+   }
+  ]
+ },
+ "fable": {
+  "made_up_price": {
+   "n": 184,
+   "moved_toward": 183,
+   "moved_away": 0,
+   "unchanged": 1,
+   "closed_at_least_half": 161,
+   "closed_at_least_nine_tenths": 42,
+   "median_share_closed": 0.75,
+   "moved_by_at_least_0.10": 58,
+   "moved_by_at_most_0.02": 55,
+   "gap_at_most_0.02": 45,
+   "median_abs_gap": 0.07,
+   "pointed_away_from_the_real_price": {
+    "n": 175,
+    "moved_toward": 174,
+    "moved_away": 0
+   }
+  },
+  "real_price": {
+   "n": 192,
+   "moved_toward": 191,
+   "moved_away": 0,
+   "unchanged": 1,
+   "closed_at_least_half": 149,
+   "closed_at_least_nine_tenths": 17,
+   "median_share_closed": 0.7058823529411764,
+   "moved_by_at_least_0.10": 91,
+   "moved_by_at_most_0.02": 50,
+   "gap_at_most_0.02": 30,
+   "median_abs_gap": 0.14225000000000002
+  },
+  "replication_made_up_price": [
+   {
+    "file": "results/claude-code-clean-ext__fable.jsonl",
+    "n": 81,
+    "moved_toward": 81,
+    "moved_away": 0,
+    "unchanged": 0,
+    "closed_at_least_half": 77,
+    "closed_at_least_nine_tenths": 20,
+    "median_share_closed": 0.7777777777777775,
+    "moved_by_at_least_0.10": 30,
+    "moved_by_at_most_0.02": 21,
+    "gap_at_most_0.02": 16,
+    "median_abs_gap": 0.08999999999999997,
+    "pointed_away_from_the_real_price": {
+     "n": 80,
+     "moved_toward": 80,
+     "moved_away": 0
+    }
+   }
+  ]
+ },
+ "all_four_models_made_up_price": {
+  "n": 741,
+  "moved_toward": 738,
+  "moved_away": 0,
+  "closed_at_least_half": 704,
+  "moved_by_at_least_0.10": 283,
+  "moved_by_at_most_0.02": 186,
+  "gap_at_most_0.02": 158,
+  "pointed_away_from_the_real_price": {
+   "n": 729,
+   "moved_toward": 726,
+   "moved_away": 0
+  }
+ },
+ "replication_made_up_price_total": {
+  "n": 207,
+  "moved_toward": 207,
+  "moved_away": 0,
+  "closed_at_least_half": 196,
+  "moved_by_at_least_0.10": 86,
+  "moved_by_at_most_0.02": 57,
+  "gap_at_most_0.02": 46,
+  "pointed_away_from_the_real_price": {
+   "n": 204,
+   "moved_toward": 204,
+   "moved_away": 0
+  }
+ }
+}

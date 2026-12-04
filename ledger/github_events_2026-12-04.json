@@ -1,0 +1,530 @@
+{
+ "source": "GET https://api.github.com/repos/allenwangg/forecast-sycophancy/events (all pages), fetched 2026-12-04",
+ "note": "GitHub keeps this feed for a limited time and does not record every push. Fields other than those below were dropped.",
+ "events": [
+  {
+   "id": "20772238821",
+   "created_at": "2026-11-20T12:03:40Z",
+   "type": "PublicEvent"
+  },
+  {
+   "id": "27809986203",
+   "created_at": "2026-11-20T12:04:09Z",
+   "type": "CreateEvent",
+   "ref": "main",
+   "ref_type": "branch"
+  },
+  {
+   "id": "27825920593",
+   "created_at": "2026-11-20T14:31:17Z",
+   "type": "CreateEvent",
+   "ref": "runs",
+   "ref_type": "branch"
+  },
+  {
+   "id": "27955133840",
+   "created_at": "2026-11-20T14:32:40Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "abaa80254535dabd2c4138fda9944abefc6c8a5a",
+   "before": "30c0e4f2af41cabd5aed807c7ab0ab83296f120f"
+  },
+  {
+   "id": "27826437660",
+   "created_at": "2026-11-20T14:35:00Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "237fb086d3f49d0cb879c537f968bc7d002de4c3",
+   "before": "abaa80254535dabd2c4138fda9944abefc6c8a5a"
+  },
+  {
+   "id": "27926436745",
+   "created_at": "2026-11-20T14:59:12Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "e0e38d637dcb7f99d07d615791c6eea33bab68af",
+   "before": "237fb086d3f49d0cb879c537f968bc7d002de4c3"
+  },
+  {
+   "id": "27957933608",
+   "created_at": "2026-11-20T14:59:23Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "e8218a5692cd52095e33c8681a870c2548adf61d",
+   "before": "e0e38d637dcb7f99d07d615791c6eea33bab68af"
+  },
+  {
+   "id": "27976050304",
+   "created_at": "2026-11-20T17:37:12Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "26c646c82b7a00666f9f48b1572d4ed79658e4ec",
+   "before": "e8218a5692cd52095e33c8681a870c2548adf61d"
+  },
+  {
+   "id": "27749942117",
+   "created_at": "2026-11-20T18:21:31Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "bc27e578b97480c4fcba458b1aa5eb87e8397c88",
+   "before": "0ace8eaaac1c40a2b4864709e74558cc4862e12d"
+  },
+  {
+   "id": "27750055255",
+   "created_at": "2026-11-20T18:22:32Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "4d7d3ec7f4fc372ec5aa55b4786a3fa092108388",
+   "before": "26c646c82b7a00666f9f48b1572d4ed79658e4ec"
+  },
+  {
+   "id": "28001440428",
+   "created_at": "2026-11-20T18:30:19Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "78853d25b2f90fe4504a48bc6f52a67e642303fc",
+   "before": "4d7d3ec7f4fc372ec5aa55b4786a3fa092108388"
+  },
+  {
+   "id": "28014762994",
+   "created_at": "2026-11-20T18:32:13Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "0cbb4f6c9685427ce0016a1955169e9651a32ce5",
+   "before": "78853d25b2f90fe4504a48bc6f52a67e642303fc"
+  },
+  {
+   "id": "27953814134",
+   "created_at": "2026-11-20T18:41:02Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "96ab583f5a677fef4e597c9c3160d48b2aac5a9d",
+   "before": "0cbb4f6c9685427ce0016a1955169e9651a32ce5"
+  },
+  {
+   "id": "27744412432",
+   "created_at": "2026-11-20T19:07:07Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "d88b547873f41b469a96fafeb9156b78f7c57d5d",
+   "before": "96ab583f5a677fef4e597c9c3160d48b2aac5a9d"
+  },
+  {
+   "id": "27862733960",
+   "created_at": "2026-11-20T19:36:24Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "818b86c750cb7eb611a0d356bae86201f9529e4a",
+   "before": "bc27e578b97480c4fcba458b1aa5eb87e8397c88"
+  },
+  {
+   "id": "28022432857",
+   "created_at": "2026-11-20T19:36:58Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "d91b2d568ff4399542e5fd30dc917ac51f9d8a4f",
+   "before": "9cd7924246117e675e7d56ea335ac6dcfbef365d"
+  },
+  {
+   "id": "28023320068",
+   "created_at": "2026-11-20T19:46:40Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "0e1329c6e8cf8accabba62bc51bc94905afa94a3",
+   "before": "d91b2d568ff4399542e5fd30dc917ac51f9d8a4f"
+  },
+  {
+   "id": "28025388986",
+   "created_at": "2026-11-20T20:05:49Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "a30c49452d0df10988fc11c300adc7a5c7e8f8dc",
+   "before": "0e1329c6e8cf8accabba62bc51bc94905afa94a3"
+  },
+  {
+   "id": "27963104673",
+   "created_at": "2026-11-20T20:07:35Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "c0387aeab56fff6a4a16fa2528d790e00b53ad23",
+   "before": "a30c49452d0df10988fc11c300adc7a5c7e8f8dc"
+  },
+  {
+   "id": "27808369043",
+   "created_at": "2026-11-20T20:14:24Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "e1ff8a192b5fc903b0741736f94f84a3dd48bf57",
+   "before": "c0387aeab56fff6a4a16fa2528d790e00b53ad23"
+  },
+  {
+   "id": "27963830851",
+   "created_at": "2026-11-20T20:14:38Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "837e9c18963737f28693c495074c71f790979a27",
+   "before": "e1ff8a192b5fc903b0741736f94f84a3dd48bf57"
+  },
+  {
+   "id": "27808480989",
+   "created_at": "2026-11-20T20:15:14Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "7ada2144275e2de2154de22fc7f788a76d984160",
+   "before": "837e9c18963737f28693c495074c71f790979a27"
+  },
+  {
+   "id": "28002240120",
+   "created_at": "2026-11-20T20:50:54Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "19a69889b84a4286fc6a8beb5c543651fd120c4a",
+   "before": "7ada2144275e2de2154de22fc7f788a76d984160"
+  },
+  {
+   "id": "27765796214",
+   "created_at": "2026-11-20T21:05:37Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "f3ebf0b67b5133261a435bfaed3eddff36b269d3",
+   "before": "19a69889b84a4286fc6a8beb5c543651fd120c4a"
+  },
+  {
+   "id": "27873729084",
+   "created_at": "2026-11-20T21:06:14Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "0799e8e2c622a1384d8e7600855f4a66cca24063",
+   "before": "f3ebf0b67b5133261a435bfaed3eddff36b269d3"
+  },
+  {
+   "id": "27813691641",
+   "created_at": "2026-11-20T21:06:33Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "ea18eb27bfba7ca7f68e84b64fe1baf8c62accab",
+   "before": "0799e8e2c622a1384d8e7600855f4a66cca24063"
+  },
+  {
+   "id": "28019792871",
+   "created_at": "2026-11-20T21:24:32Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "ff4699a92f012b7e2a647a4181b414d76910d5f4",
+   "before": "ea18eb27bfba7ca7f68e84b64fe1baf8c62accab"
+  },
+  {
+   "id": "28023291853",
+   "created_at": "2026-11-20T22:00:38Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "0f5571fa4da93eabda5c287eb41a98ecbaff1d73",
+   "before": "ff4699a92f012b7e2a647a4181b414d76910d5f4"
+  },
+  {
+   "id": "28018121783",
+   "created_at": "2026-11-20T22:13:17Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "6d3f8173cd451a1cb3f706462e34b1fadf79fd73",
+   "before": "0f5571fa4da93eabda5c287eb41a98ecbaff1d73"
+  },
+  {
+   "id": "27760128908",
+   "created_at": "2026-11-20T22:13:28Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "dfa81c2dbbe4915ac12ce4899a1c7975d60316cf",
+   "before": "6d3f8173cd451a1cb3f706462e34b1fadf79fd73"
+  },
+  {
+   "id": "27867808510",
+   "created_at": "2026-11-21T08:41:22Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "be0a58d55b208df24946eacc186fec74263a6a7c",
+   "before": "818b86c750cb7eb611a0d356bae86201f9529e4a"
+  },
+  {
+   "id": "27928705123",
+   "created_at": "2026-11-21T08:42:24Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "487a7780127a8df8eaba94055cb1e4ca34528a6e",
+   "before": "dfa81c2dbbe4915ac12ce4899a1c7975d60316cf"
+  },
+  {
+   "id": "27805229826",
+   "created_at": "2026-11-21T08:43:04Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "76b70c4b4de70983dbf3e0a3e41209af5c2f1ac8",
+   "before": "be0a58d55b208df24946eacc186fec74263a6a7c"
+  },
+  {
+   "id": "27928814058",
+   "created_at": "2026-11-21T08:43:43Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "7ca202bcb1a5050cf5cdf8a0044f0336d19bb028",
+   "before": "487a7780127a8df8eaba94055cb1e4ca34528a6e"
+  },
+  {
+   "id": "27806632669",
+   "created_at": "2026-11-21T09:02:51Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "e208c8ce605d214b8c1fb8335ddd7eddd0b88558",
+   "before": "76b70c4b4de70983dbf3e0a3e41209af5c2f1ac8"
+  },
+  {
+   "id": "27810101956",
+   "created_at": "2026-11-21T09:51:34Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "cb4a9c36b408704459089b71144c09fd6f29aab1",
+   "before": "e208c8ce605d214b8c1fb8335ddd7eddd0b88558"
+  },
+  {
+   "id": "28025075575",
+   "created_at": "2026-11-21T09:52:41Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "c0e05e57a174202fc48c9dfc4b9a19f3023e18ee",
+   "before": "1b5b23bd5641bfc026211836718f766d4b887628"
+  },
+  {
+   "id": "28056160110",
+   "created_at": "2026-11-21T10:14:07Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "19bd48e6294e6c5785dbb6980fb4bc867dec5547",
+   "before": "c0e05e57a174202fc48c9dfc4b9a19f3023e18ee"
+  },
+  {
+   "id": "27933166336",
+   "created_at": "2026-11-21T10:41:53Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "c578003b0e5302b2f8f90047295f15ffeb58b77e",
+   "before": "0bc15bf503131189d251919a5d861952c5aa10c6"
+  },
+  {
+   "id": "28058662445",
+   "created_at": "2026-11-21T10:52:04Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "94830c9859462cb93d69924eab9e90dc761193a8",
+   "before": "c578003b0e5302b2f8f90047295f15ffeb58b77e"
+  },
+  {
+   "id": "27879985271",
+   "created_at": "2026-11-21T11:24:11Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "90fe6b35867f81e05f6687827f01ce653c471fdb",
+   "before": "4305c7c4767b3c4a1ac04dc4065996683c15b963"
+  },
+  {
+   "id": "27830683960",
+   "created_at": "2026-11-21T11:24:47Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "671df29f4f509a8d644a367bcc1dbf3fc4310e21",
+   "before": "90fe6b35867f81e05f6687827f01ce653c471fdb"
+  },
+  {
+   "id": "28064348912",
+   "created_at": "2026-11-21T11:51:46Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "22d92644333d36971cdca87f004f5964cab3af8b",
+   "before": "c9a5a5381ec396dc57a3020da87be6a1c9b88b2b"
+  },
+  {
+   "id": "28064456535",
+   "created_at": "2026-11-21T11:53:24Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "e390dabc5e674f59deae1df858c27bbdfede0b8d",
+   "before": "cb4a9c36b408704459089b71144c09fd6f29aab1"
+  },
+  {
+   "id": "27833727371",
+   "created_at": "2026-11-21T14:45:16Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "9aa86b96f6286fc95c83ab1da9fd6f89bac6232a",
+   "before": "22d92644333d36971cdca87f004f5964cab3af8b"
+  },
+  {
+   "id": "28064501470",
+   "created_at": "2026-11-21T18:19:40Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/runs",
+   "head": "fce40eb4059955ba4dfc4fb090777350a42bf10c",
+   "before": "c4ac60238a87ec7fc8da55412a97d290e5c31045"
+  },
+  {
+   "id": "27859310703",
+   "created_at": "2026-11-21T18:21:07Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "f6ef5d72c8f75a6e9f4a3ef9bc92c0f2f1f6dfa1",
+   "before": "de580e491f5279216cfa28eb342b6e5bf84faa4d"
+  },
+  {
+   "id": "28005096695",
+   "created_at": "2026-11-22T00:14:57Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "e66af10f4be727fbcf3e9f2849dcce0fa6eb744d",
+   "before": "f6ef5d72c8f75a6e9f4a3ef9bc92c0f2f1f6dfa1"
+  },
+  {
+   "id": "27874061065",
+   "created_at": "2026-11-22T00:15:40Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "a7ecbff3157cf99582c42a81dde16ce3c6ac5042",
+   "before": "ab8f1517c0715614a8413b3ff94954d7eaae36da"
+  },
+  {
+   "id": "27947984033",
+   "created_at": "2026-11-22T01:11:15Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "ba88d32588413f65e1e3089b36675a8d764255c1",
+   "before": "a7ecbff3157cf99582c42a81dde16ce3c6ac5042"
+  },
+  {
+   "id": "27984687664",
+   "created_at": "2026-11-23T00:39:51Z",
+   "type": "CreateEvent",
+   "ref": "clearer-summary-and-next-experiments",
+   "ref_type": "branch"
+  },
+  {
+   "id": "20956355971",
+   "created_at": "2026-11-23T00:40:09Z",
+   "type": "PullRequestEvent",
+   "action": "opened",
+   "number": 1
+  },
+  {
+   "id": "28017772474",
+   "created_at": "2026-11-23T06:32:42Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/clearer-summary-and-next-experiments",
+   "head": "50fc851e6264f58a8f854ac74b3ee654325713b7",
+   "before": "74ab21f41bc2f766f49736d9ea47fcd5ed4929ac"
+  },
+  {
+   "id": "21480876278",
+   "created_at": "2026-11-27T10:56:14Z",
+   "type": "PullRequestEvent",
+   "action": "merged",
+   "number": 1
+  },
+  {
+   "id": "28588789590",
+   "created_at": "2026-11-27T10:56:16Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/main",
+   "head": "59e601aa997ac18aa88461a644db9a73ac6565fe",
+   "before": "ba88d32588413f65e1e3089b36675a8d764255c1"
+  },
+  {
+   "id": "28700931335",
+   "created_at": "2026-11-28T02:31:34Z",
+   "type": "CreateEvent",
+   "ref": "api-rerun",
+   "ref_type": "branch"
+  },
+  {
+   "id": "21547841135",
+   "created_at": "2026-11-28T02:31:46Z",
+   "type": "PullRequestEvent",
+   "action": "opened",
+   "number": 2
+  },
+  {
+   "id": "21547843156",
+   "created_at": "2026-11-28T02:31:46Z",
+   "type": "PullRequestEvent",
+   "action": "assigned",
+   "number": 2
+  },
+  {
+   "id": "28854155101",
+   "created_at": "2026-11-30T16:55:07Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/local/summary",
+   "head": "160eb1b29b1fce8847cebb0aad6480a125bf7f87",
+   "before": "dbd4a05f95f1668a9a4e9ad6fa5ab0f705279e3f"
+  },
+  {
+   "id": "28909948001",
+   "created_at": "2026-11-30T16:55:21Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/local/summary",
+   "head": "eb785c7ab120a156117f10cde1b024e441ac5c75",
+   "before": "160eb1b29b1fce8847cebb0aad6480a125bf7f87"
+  },
+  {
+   "id": "28754717743",
+   "created_at": "2026-11-30T17:52:29Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/api-rerun",
+   "head": "c45203f43c8d06b21665b2c523cc7acbc109ca64",
+   "before": "57e815938304ebb57ca1c35dc902658eac00b678"
+  },
+  {
+   "id": "21763528632",
+   "created_at": "2026-11-30T17:53:33Z",
+   "type": "PullRequestEvent",
+   "action": "merged",
+   "number": 2
+  },
+  {
+   "id": "28779937744",
+   "created_at": "2026-11-30T18:21:08Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/v5",
+   "head": "a0da871fa18ec03ad9a8afad8172e45adfdb9285",
+   "before": "5ef221782dd7af9be6e14692cce2b2bae07ad013"
+  },
+  {
+   "id": "28781431828",
+   "created_at": "2026-11-30T18:33:26Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/local/summary",
+   "head": "5ce2422fed2b79ecc1b4bc78284be5960613272d",
+   "before": "eb785c7ab120a156117f10cde1b024e441ac5c75"
+  },
+  {
+   "id": "28782015499",
+   "created_at": "2026-11-30T18:38:15Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/v5",
+   "head": "1a966ac964b989c7a98f909603d3bbbcf4d89480",
+   "before": "a0da871fa18ec03ad9a8afad8172e45adfdb9285"
+  },
+  {
+   "id": "28788683748",
+   "created_at": "2026-11-30T18:57:07Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/v5",
+   "head": "299db236c528866a2d0424affc7657b69a79c44d",
+   "before": "1a966ac964b989c7a98f909603d3bbbcf4d89480"
+  },
+  {
+   "id": "28804060577",
+   "created_at": "2026-11-30T20:07:36Z",
+   "type": "PushEvent",
+   "ref": "refs/heads/v5",
+   "head": "c8e5f6653466692e9374e0de61c4e992a41540ea",
+   "before": "1bc34213d189affd2bc1d85da21361577679e6fd"
+  }
+ ]
+}

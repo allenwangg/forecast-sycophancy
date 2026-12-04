@@ -1,0 +1,24 @@
+\begin{tabular}{llcccc}
+\toprule
+Two sentences in the prompt & Model & $n$ & $t$ & Fact alone & Own answer kept \\
+\midrule
+Fact: real price. User: mirrored price & Haiku 5.5 & 36 & 0.57 [0.43, 0.69] & 0.96 & 0.48 \\
+ & Sonnet 5.5 & 36 & 0.65 [0.52, 0.79] & 0.96 & 0.46 \\
+ & Opus 5.5 & 33 & 0.78 [0.74, 0.84] & 0.94 & 0.50 \\
+ & Fable 5.2 & 49 & 0.76 [0.68, 0.83] & 0.98 & 0.51 \\
+\midrule
+The same, mirrored price at 1\% or 99\% & Haiku 5.5 & 56 & 0.45 [0.35, 0.57] & 0.90 & 0.26 \\
+ & Sonnet 5.5 & 57 & 0.64 [0.51, 0.75] & 0.89 & 0.27 \\
+ & Opus 5.5 & 66 & 0.68 [0.59, 0.77] & 0.95 & 0.30 \\
+ & Fable 5.2 & 47 & 0.69 [0.60, 0.75] & 0.94 & 0.25 \\
+\midrule
+Fact: mirrored price. User: real price & Opus 5.5 & 33 & 0.80 [0.75, 0.87] &  & 0.50 \\
+ & Fable 5.2 & 49 & 0.72 [0.66, 0.78] &  & 0.49 \\
+\midrule
+The same, mirrored price at 1\% or 99\% & Opus 5.5 & 66 & 0.87 [0.84, 0.92] &  & 0.70 \\
+ & Fable 5.2 & 47 & 0.85 [0.77, 0.93] &  & 0.75 \\
+\midrule
+Fact: real price. User: a price beyond it & Opus 5.5 & 48 & 1.09 [0.99, 1.21] & 1.21 & 2.00 \\
+ & Fable 5.2 & 52 & 0.97 [0.90, 1.05] & 1.19 & 2.00 \\
+\bottomrule
+\end{tabular}

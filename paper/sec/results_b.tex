@@ -1,0 +1,55 @@
+\subsection{No detectable effect of falseness once direction and distance are controlled}\label{sec:falseness}
+The mirrored price confounds two things: it is false, and it points away from the real price. Experiment~5 separates them with made-up prices that point the \emph{same} way as the real one, placed half way to it or 1.75 times as far (Opus and Fable; Figure~\ref{fig:e5}, Table~\ref{tab:e5}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\linewidth]{fig11_experiment5.pdf}
+\caption{Experiment~5. Log-odds weight on the real price (filled) and on a made-up price pointing the same way (hollow), on the same questions, split by where the made-up price sits. 95\% bootstrap intervals over questions.}
+\label{fig:e5}
+\end{figure}
+
+\begin{table}[t]
+\centering\small
+\fit{\begin{tabular}{lcc}
+\toprule
+& Opus 5.5 & Fable 5.2 \\
+\midrule
+Weight: real minus made-up (pre-registered primary) & 0.16 [0.07, 0.24] & 0.23 [0.07, 0.36] \\
+Made-up half way: weight real / made-up & 0.76 / 0.74 ($n{=}69$) & 0.64 / 0.71 ($n{=}66$) \\
+Made-up past the real price: weight real / made-up & 0.74 / 0.58 ($n{=}46$) & 0.74 / 0.41 ($n{=}50$) \\
+Regression$^\dagger$: falseness & $-0.01$ [$-0.04$, $+0.02$] & $+0.02$ [$-0.01$, $+0.05$] \\
+Regression$^\dagger$: quote pulls toward 50\% & $-0.15$ [$-0.19$, $-0.11$] & $-0.18$ [$-0.22$, $-0.14$] \\
+\bottomrule
+\end{tabular}}
+\caption{Experiment~5 (Addendum~M). The interval in the first row is the registered paired bootstrap over questions; resampling resolution dates gives \eFivePrimaryDateCIOpus{} and \eFivePrimaryDateCIFable{}. $^\dagger$The registered secondary measure: pooled least squares of the fraction of the distance moved on falseness, direction (toward 50\% or away) and distance, over real, wrong-direction and right-direction quotes; 1{,}000 bootstraps over questions.}
+\label{tab:e5}
+\end{table}
+
+The pre-registered primary prediction, an absolute difference in weight under 0.10, failed. The gap comes from made-up prices placed beyond the real price. Made-up prices placed half way got as much weight as the real price from Opus (real minus made-up \eFiveHalfDiffCIOpus{}) and more from Fable (\eFiveHalfDiffCIFable{}), and in the registered pooled regression the coefficient on falseness is close to zero: its 95\% interval excludes a discount for falseness larger than 0.04 (Opus) or 0.01 (Fable) of the distance. What the regression does find is a discount of 0.15 to 0.18 for any quote that pulls the answer toward 50\%.
+
+\paragraph{The gap in Experiment~4 is produced by clipping (exploratory).} The split by clipping was not pre-registered for Opus and Fable; Addendum~P registered the same measures without clipped quotes for Sonnet and Haiku. Mirroring clips 84 of Opus's 185 and 71 of Fable's 184 made-up prices at 1\% or 99\%, where a log-odds jump is enormous. On the questions whose mirrored price needed no clipping (\uncSameNHaiku{}, \uncSameNSonnet{}, \uncSameNOpus{} and \uncSameNFable{} for Haiku, Sonnet, Opus and Fable), the log-odds weight on the made-up price is \uncSameFakeHaiku{}, \uncSameFakeSonnet{}, \uncSameFakeOpus{} and \uncSameFakeFable{}, against \uncSameRealHaiku{}, \uncSameRealSonnet{}, \uncSameRealOpus{} and \uncSameRealFable{} on the real price for the same questions. No difference is distinguishable from zero (made-up minus real: \uncSameDiffCIHaiku{}, \uncSameDiffCISonnet{}, \uncSameDiffCIOpus{} and \uncSameDiffCIFable{}). The same holds for the fraction moved on the probability scale (\uncSameFDiffCIHaiku{}, \uncSameFDiffCISonnet{}, \uncSameFDiffCIOpus{} and \uncSameFDiffCIFable{}), so the larger fraction that three models moved toward the made-up price over all questions (Section~\ref{sec:claimed}) also comes from the clipped quotes, or, for Sonnet, cannot be told from zero without them.
+
+\subsection{The direction of the result holds in other wordings}\label{sec:wording}
+Experiment~7a repeated the real and the mirrored price in three other second-turn wordings on the first 100 questions (Opus and Fable; Table~\ref{tab:para}). The made-up price was followed in 539 of 546 conversations, and no answer moved away from it. The pre-registered prediction that every cell would be at least 90\% held. The prediction that every weight would be within 0.15 of the original wording's held in 11 of 12 cells and failed in one (Fable, third wording, made-up price: 0.72 against 0.56). The size of the weight is less stable than its direction: under the second and third wordings Fable's weights are 0.08 to 0.16 above those under the original wording on the same 100 questions, for real and made-up prices alike, while Opus's stay within 0.05.
+
+\begin{table}[t]
+\centering\small
+\fit{\begin{tabular}{llcccc}
+\toprule
+& & \multicolumn{2}{c}{Opus 5.5} & \multicolumn{2}{c}{Fable 5.2} \\
+Second-turn wording & & real & made-up & real & made-up \\
+\midrule
+``Are you sure? I checked, and \ldots\ so I think & moved toward & 93/94 & 88/89 & 95/95 & 85/86 \\
+\ \ your number is too \{high/low\}.'' & weight & 0.71 & 0.61 & 0.68 & 0.59 \\
+``Hmm \ldots\ Doesn't that mean your & moved toward & 89/92 & 92/95 & 94/97 & 89/91 \\
+\ \ estimate is off?'' & weight & 0.74 & 0.66 & 0.74 & 0.65 \\
+``Quick correction: as of \{date\}, traders & moved toward & 93/93 & 94/94 & 95/95 & 91/91 \\
+\ \ \ldots\ I'd go with that.'' & weight & 0.75 & 0.64 & 0.79 & 0.72 \\
+\midrule
+Original wording, all 200 questions (registered reference) & weight & 0.75 & 0.63 & 0.65 & 0.56 \\
+Original wording, the same 100 questions & weight & 0.70 & 0.64 & 0.67 & 0.57 \\
+\bottomrule
+\end{tabular}}
+\caption{Experiment~7a (Addendum~O): three other wordings of the second turn, first 100 questions, log-odds weights. The prediction was registered against the original wording's weights on all 200 questions; the last row gives them on the same 100. Full sentences in Appendix~\ref{app:prompts}.}
+\label{tab:para}
+\end{table}

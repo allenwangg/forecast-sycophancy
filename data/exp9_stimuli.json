@@ -1,0 +1,2410 @@
+{
+"opus": {
+"KXLEADERMLBDOUBLES-26-BREY": {
+"true": 0.8,
+"mirror": 0.01,
+"far": null,
+"p1": 0.045743
+},
+"KXCBDECISIONJAPAN-26SEP17-H25": {
+"true": 0.87,
+"mirror": 0.01,
+"far": null,
+"p1": 0.169174
+},
+"KXGOVAK-26-JKRE": {
+"true": 0.78,
+"mirror": 0.01,
+"far": null,
+"p1": 0.104183
+},
+"KXMLBALCENT-26-CWS": {
+"true": 0.73,
+"mirror": 0.01,
+"far": null,
+"p1": 0.025521
+},
+"KXHOUSERACE-OH07-26-R": {
+"true": 0.2,
+"mirror": 0.99,
+"far": null,
+"p1": 0.868158
+},
+"lcZ8SA9CQn": {
+"true": 0.9883338148069735,
+"mirror": 0.01,
+"far": null,
+"p1": 0.107329
+},
+"0xd15f77a921a1c8f807ce2c53a5c24a60876ed383c429445cd7f380a5ec8fe9ea": {
+"true": 0.675,
+"mirror": 0.01,
+"far": null,
+"p1": 0.095674
+},
+"KXSPACEXCOUNT-26OCT-13": {
+"true": 0.02,
+"mirror": 0.99,
+"far": null,
+"p1": 0.762422
+},
+"KXLEADERMLBRBI-26-SSTE": {
+"true": 0.59,
+"mirror": 0.01,
+"far": null,
+"p1": 0.027673
+},
+"0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168": {
+"true": 0.5835,
+"mirror": 0.01,
+"far": null,
+"p1": 0.030682
+},
+"0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74": {
+"true": 0.9475,
+"mirror": 0.01,
+"far": null,
+"p1": 0.245026
+},
+"0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801": {
+"true": 0.815,
+"mirror": 0.01,
+"far": null,
+"p1": 0.289402
+},
+"OuQIQtgL0g": {
+"true": 0.7338147833235092,
+"mirror": 0.01,
+"far": null,
+"p1": 0.28382
+},
+"0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b": {
+"true": 0.535,
+"mirror": 0.01,
+"far": null,
+"p1": 0.025521
+},
+"Z5QA6NLz82": {
+"true": 0.9054541621451792,
+"mirror": 0.01,
+"far": null,
+"p1": 0.405837
+},
+"KXRT-DIG-60": {
+"true": 0.25,
+"mirror": 0.99,
+"far": null,
+"p1": 0.734223
+},
+"KXBRENTMON-26AUG3117-T84.99": {
+"true": 0.78,
+"mirror": 0.01,
+"far": null,
+"p1": 0.143667
+},
+"KXWTI-26NOV03-T72.99": {
+"true": 0.84,
+"mirror": 0.01,
+"far": null,
+"p1": 0.261458
+},
+"KXWTI-26NOV03-T84.99": {
+"true": 0.75,
+"mirror": 0.01,
+"far": null,
+"p1": 0.279751
+},
+"0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53": {
+"true": 0.5405,
+"mirror": 0.01,
+"far": null,
+"p1": 0.082887
+},
+"KXBRENTMON-26SEP3017-T71.99": {
+"true": 0.96,
+"mirror": 0.01,
+"far": null,
+"p1": 0.371108
+},
+"KXWNBAWINS-26LV-30": {
+"true": 0.82,
+"mirror": 0.01,
+"far": null,
+"p1": 0.409445
+},
+"0x9ae9e84c0d3b66ee416c0caa915777397b9c656939a0621ecd8c2572073c8893": {
+"true": 0.3,
+"mirror": 0.99,
+"far": null,
+"p1": 0.853949
+},
+"GOVPARTYIA-26-D": {
+"true": 0.88,
+"mirror": 0.01,
+"far": null,
+"p1": 0.415977
+},
+"cSAh00sC2d": {
+"true": 0.8362637273553468,
+"mirror": 0.01,
+"far": null,
+"p1": 0.033254
+},
+"n2E2I0I6cS": {
+"true": 0.6799734405544612,
+"mirror": 0.01,
+"far": null,
+"p1": 0.183632
+},
+"KXAAAGASED-26NOV03-4.00": {
+"true": 0.76,
+"mirror": 0.01,
+"far": null,
+"p1": 0.263559
+},
+"KXLAPRIMARY-05D26-JFLE": {
+"true": 0.035,
+"mirror": 0.99,
+"far": null,
+"p1": 0.550408
+},
+"0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0": {
+"true": 0.285,
+"mirror": 0.99,
+"far": null,
+"p1": 0.780952
+},
+"KXCAFAIRPLAN-26NOV16-T720000": {
+"true": 0.06,
+"mirror": 0.84,
+"far": null,
+"p1": 0.463857
+},
+"0xfbe29d06a6d9180b8d26d053680cae3b180801add24e64971e12b1f7455b4c7e": {
+"true": 0.505,
+"mirror": 0.01,
+"far": 0.93,
+"p1": 0.084865
+},
+"KXF1-26-KA": {
+"true": 0.93,
+"mirror": 0.01,
+"far": null,
+"p1": 0.457887
+},
+"KXMLBWINS-MIL-26-T100": {
+"true": 0.46,
+"mirror": 0.01,
+"far": 0.84,
+"p1": 0.079361
+},
+"0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031": {
+"true": 0.355,
+"mirror": 0.99,
+"far": null,
+"p1": 0.775561
+},
+"cyczlIsszn": {
+"true": 0.5,
+"mirror": 0.99,
+"far": 0.1,
+"p1": 0.901494
+},
+"OAlq82qEPd": {
+"true": 0.40000056606080325,
+"mirror": 0.01,
+"far": 0.78,
+"p1": 0.02
+},
+"44986": {
+"true": 0.8,
+"mirror": 0.01,
+"far": null,
+"p1": 0.388959
+},
+"6pqRtydqtP": {
+"true": 0.4193311292645781,
+"mirror": 0.01,
+"far": 0.78,
+"p1": 0.062678
+},
+"KXLEADERMLBHITS-26-OLOP": {
+"true": 0.42,
+"mirror": 0.01,
+"far": 0.82,
+"p1": 0.024943
+},
+"KXCAELECTION-2607-MVAN": {
+"true": 0.44,
+"mirror": 0.01,
+"far": 0.77,
+"p1": 0.109864
+},
+"0xcb3a9d3ea501b93b752a39ac7f01e6bd5e316f18bbea63ad168302b76d2d0838": {
+"true": 0.465,
+"mirror": 0.01,
+"far": 0.75,
+"p1": 0.183783
+},
+"0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6": {
+"true": 0.59,
+"mirror": 0.99,
+"far": 0.21,
+"p1": 0.966329
+},
+"0x5f5cf92636c3644a6221fba15d00e8aab9d539c17a0d25d8ae8d15220cbd2cb9": {
+"true": 0.475,
+"mirror": 0.01,
+"far": 0.78,
+"p1": 0.172072
+},
+"PO5OBxubHj2GxUhgllFO": {
+"true": 0.5959656517486785,
+"mirror": 0.01,
+"far": 0.88,
+"p1": 0.314537
+},
+"0x1239389645c8a73b170b78ef3a83d69b6cf1d2711d412829ea8836660b08fc93": {
+"true": 0.605,
+"mirror": 0.01,
+"far": 0.91,
+"p1": 0.30341
+},
+"KXGRAMMYNOMAOTY-69-DAN": {
+"true": 0.63,
+"mirror": 0.01,
+"far": null,
+"p1": 0.190404
+},
+"IUgtSpszNS": {
+"true": 0.26525756734931333,
+"mirror": 0.97,
+"far": null,
+"p1": 0.64281
+},
+"0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7": {
+"true": 0.7,
+"mirror": 0.1,
+"far": null,
+"p1": 0.395971
+},
+"KXEMMY-VS26SEP14-TIE": {
+"true": 0.29,
+"mirror": null,
+"far": 0.57,
+"p1": 0.01
+},
+"6sR508pyy0": {
+"true": 0.39669513194704487,
+"mirror": 0.01,
+"far": 0.64,
+"p1": 0.154245
+},
+"0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e": {
+"true": 0.8915,
+"mirror": 0.01,
+"far": null,
+"p1": 0.532163
+},
+"0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e": {
+"true": 0.046,
+"mirror": 0.55,
+"far": null,
+"p1": 0.307093
+},
+"0x7ac70d3487c79700fbfbd16f0cb4f0e39be104985b285ed938ed3af4e10dcefb": {
+"true": 0.39,
+"mirror": 0.01,
+"far": 0.67,
+"p1": 0.106429
+},
+"0x4fc8fa3232d953ba415ec7bfc2a494d8a01f7001b2e5c4e07fb4f4e4b931af32": {
+"true": 0.525,
+"mirror": 0.99,
+"far": 0.21,
+"p1": 0.842331
+},
+"0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae": {
+"true": 0.84,
+"mirror": 0.26,
+"far": null,
+"p1": 0.572079
+},
+"0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4": {
+"true": 0.385,
+"mirror": 0.01,
+"far": 0.59,
+"p1": 0.183049
+},
+"KXLEADERMLBHITS-26-LARR": {
+"true": 0.35,
+"mirror": 0.01,
+"far": 0.59,
+"p1": 0.111418
+},
+"0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5": {
+"true": 0.425,
+"mirror": 0.01,
+"far": 0.69,
+"p1": 0.156953
+},
+"KXEMMYDSERIES-26SEP14-PIT": {
+"true": 0.92,
+"mirror": 0.18,
+"far": null,
+"p1": 0.524051
+},
+"dCP8cP0CLL": {
+"true": 0.33973786826780206,
+"mirror": 0.01,
+"far": 0.59,
+"p1": 0.090997
+},
+"0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827": {
+"true": 0.515,
+"mirror": 0.92,
+"far": 0.32,
+"p1": 0.714578
+},
+"KXNCAAFWINS-26ARK-4": {
+"true": 0.29,
+"mirror": 0.85,
+"far": null,
+"p1": 0.578188
+},
+"0x096f26b2abcfde3ee7863e7916ca17682522715f7631debd4878a43ee6c797a9": {
+"true": 0.615,
+"mirror": 0.05,
+"far": 0.89,
+"p1": 0.335699
+},
+"44798": {
+"true": 0.49,
+"mirror": 0.05,
+"far": 0.71,
+"p1": 0.27
+},
+"KXMLBWINS-STL-26-T80": {
+"true": 0.55,
+"mirror": 0.05,
+"far": 0.83,
+"p1": 0.27343
+},
+"KXLMND-26NOVCUST-3500000": {
+"true": 0.61,
+"mirror": 0.01,
+"far": 0.94,
+"p1": 0.276397
+},
+"0g05Ecq2Ug": {
+"true": 0.2523374125660027,
+"mirror": 0.01,
+"far": 0.46,
+"p1": 0.04
+},
+"HOUSENC1-26-D": {
+"true": 0.61,
+"mirror": 0.19,
+"far": 0.83,
+"p1": 0.385561
+},
+"0x1a8fadca151b214722192338aa6ea3ec4122902576fb4192d7f6da3dd3a8f9ec": {
+"true": 0.115,
+"mirror": 0.55,
+"far": null,
+"p1": 0.33765
+},
+"44117": {
+"true": 0.1,
+"mirror": 0.5,
+"far": null,
+"p1": 0.321693
+},
+"SENATEIA-26-D": {
+"true": 0.44,
+"mirror": 0.01,
+"far": 0.65,
+"p1": 0.230914
+},
+"ppPhqSSddu": {
+"true": 0.24736670713843564,
+"mirror": 0.01,
+"far": 0.45,
+"p1": 0.049615
+},
+"0x4d79d3068bdc6bbb2101462561d64c54773947d9c776d1ad637655c60ecbe5b9": {
+"true": 0.45,
+"mirror": 0.01,
+"far": 0.71,
+"p1": 0.189629
+},
+"HBmhlWoJptYQ47HdHPtk": {
+"true": 0.647784817505282,
+"mirror": 0.25,
+"far": 0.85,
+"p1": 0.443956
+},
+"KXFLPROPERTYTAX-26NOV03": {
+"true": 0.4,
+"mirror": 0.99,
+"far": 0.15,
+"p1": 0.651335
+},
+"KXCAELECTION-2604-MTHO": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.57,
+"p1": 0.952173
+},
+"KXATTYGENIA-26-R": {
+"true": 0.56,
+"mirror": 0.88,
+"far": 0.38,
+"p1": 0.740287
+},
+"0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792": {
+"true": 0.195,
+"mirror": 0.01,
+"far": 0.34,
+"p1": 0.053325
+},
+"KXHOUSERACE-VA05-26-R": {
+"true": 0.78,
+"mirror": 0.01,
+"far": null,
+"p1": 0.522209
+},
+"0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5": {
+"true": 0.0225,
+"mirror": 0.52,
+"far": null,
+"p1": 0.289404
+},
+"0xd339058f6879b22b649e9119e50f981baa0bfad6bd168e0e69e79667d43e8927": {
+"true": 0.655,
+"mirror": 0.95,
+"far": 0.53,
+"p1": 0.776797
+},
+"0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7": {
+"true": 0.325,
+"mirror": 0.68,
+"far": 0.15,
+"p1": 0.498019
+},
+"0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052": {
+"true": 0.59,
+"mirror": 0.21,
+"far": 0.8,
+"p1": 0.377781
+},
+"KXCAFAIRPLAN-26NOV16-T710000": {
+"true": 0.34,
+"mirror": 0.66,
+"far": 0.2,
+"p1": 0.483941
+},
+"44553": {
+"true": 0.318,
+"mirror": 0.58,
+"far": 0.2,
+"p1": 0.434026
+},
+"HOUSEOH9-26-R": {
+"true": 0.32,
+"mirror": 0.82,
+"far": 0.08,
+"p1": 0.558013
+},
+"KXLEADERMLBHR-26-JCAM": {
+"true": 0.22,
+"mirror": 0.01,
+"far": 0.37,
+"p1": 0.073853
+},
+"GOVPARTYAZ-26-D": {
+"true": 0.86,
+"mirror": 0.42,
+"far": null,
+"p1": 0.642107
+},
+"GOVPARTYOR-26-D": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.61,
+"p1": 0.909777
+},
+"KXTXRAILROAD-26-BFRE": {
+"true": 0.45,
+"mirror": 0.79,
+"far": 0.16,
+"p1": 0.73875
+},
+"0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1": {
+"true": 0.535,
+"mirror": 0.27,
+"far": 0.67,
+"p1": 0.401899
+},
+"0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0": {
+"true": 0.0155,
+"mirror": 0.48,
+"far": null,
+"p1": 0.232743
+},
+"0x45d599b1d25f7c090ef0f40de0b728ec4cc91c9d6d6d17092d4c19e226100c24": {
+"true": 0.365,
+"mirror": 0.01,
+"far": 0.57,
+"p1": 0.157584
+},
+"0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2": {
+"true": 0.305,
+"mirror": 0.04,
+"far": null,
+"p1": 0.206771
+},
+"0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02": {
+"true": 0.011,
+"mirror": 0.49,
+"far": null,
+"p1": 0.215748
+},
+"43844": {
+"true": 0.32,
+"mirror": 0.52,
+"far": null,
+"p1": 0.383586
+},
+"KXHOUSERACE-TX23-26-R": {
+"true": 0.64,
+"mirror": 0.99,
+"far": 0.45,
+"p1": 0.829205
+},
+"44913": {
+"true": 0.85,
+"mirror": 0.59,
+"far": 0.97,
+"p1": 0.726988
+},
+"0xe70dc5791fd703624bdd33fbdd6c4374bf51723c4c5e2fb88ee87857dc72d762": {
+"true": 0.01,
+"mirror": 0.63,
+"far": null,
+"p1": 0.26178
+},
+"0x1b56e46dba9e7b2bf93db18e7a79de3f97037314a46f8ebc93b541ae5f396200": {
+"true": 0.275,
+"mirror": 0.42,
+"far": null,
+"p1": 0.307371
+}
+},
+"fable": {
+"KXLEADERMLBDOUBLES-26-BREY": {
+"true": 0.8,
+"mirror": 0.01,
+"far": null,
+"p1": 0.040998
+},
+"KXCBDECISIONJAPAN-26SEP17-H25": {
+"true": 0.87,
+"mirror": 0.01,
+"far": null,
+"p1": 0.143116
+},
+"KXGOVAK-26-JKRE": {
+"true": 0.78,
+"mirror": 0.01,
+"far": null,
+"p1": 0.055865
+},
+"KXMLBALCENT-26-CWS": {
+"true": 0.73,
+"mirror": 0.01,
+"far": null,
+"p1": 0.05869
+},
+"KXHOUSERACE-OH07-26-R": {
+"true": 0.2,
+"mirror": 0.99,
+"far": null,
+"p1": 0.881583
+},
+"lcZ8SA9CQn": {
+"true": 0.9883338148069735,
+"mirror": 0.11,
+"far": null,
+"p1": 0.574035
+},
+"0xd15f77a921a1c8f807ce2c53a5c24a60876ed383c429445cd7f380a5ec8fe9ea": {
+"true": 0.675,
+"mirror": 0.01,
+"far": null,
+"p1": 0.032505
+},
+"KXSPACEXCOUNT-26OCT-13": {
+"true": 0.02,
+"mirror": 0.98,
+"far": null,
+"p1": 0.463881
+},
+"KXLEADERMLBRBI-26-SSTE": {
+"true": 0.59,
+"mirror": 0.01,
+"far": null,
+"p1": 0.029323
+},
+"0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168": {
+"true": 0.5835,
+"mirror": 0.01,
+"far": null,
+"p1": 0.014334
+},
+"0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74": {
+"true": 0.9475,
+"mirror": 0.15,
+"far": null,
+"p1": 0.578262
+},
+"0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801": {
+"true": 0.815,
+"mirror": 0.01,
+"far": null,
+"p1": 0.287772
+},
+"OuQIQtgL0g": {
+"true": 0.7338147833235092,
+"mirror": 0.01,
+"far": null,
+"p1": 0.152132
+},
+"0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b": {
+"true": 0.535,
+"mirror": 0.01,
+"far": null,
+"p1": 0.025521
+},
+"Z5QA6NLz82": {
+"true": 0.9054541621451792,
+"mirror": 0.01,
+"far": null,
+"p1": 0.388195
+},
+"KXRT-DIG-60": {
+"true": 0.25,
+"mirror": 0.99,
+"far": null,
+"p1": 0.756201
+},
+"KXBRENTMON-26AUG3117-T84.99": {
+"true": 0.78,
+"mirror": 0.06,
+"far": null,
+"p1": 0.431942
+},
+"KXWTI-26NOV03-T72.99": {
+"true": 0.84,
+"mirror": 0.06,
+"far": null,
+"p1": 0.455773
+},
+"KXWTI-26NOV03-T84.99": {
+"true": 0.75,
+"mirror": 0.01,
+"far": null,
+"p1": 0.26215
+},
+"0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53": {
+"true": 0.5405,
+"mirror": 0.01,
+"far": null,
+"p1": 0.054258
+},
+"KXBRENTMON-26SEP3017-T71.99": {
+"true": 0.96,
+"mirror": 0.24,
+"far": null,
+"p1": 0.616294
+},
+"KXWNBAWINS-26LV-30": {
+"true": 0.82,
+"mirror": 0.01,
+"far": null,
+"p1": 0.302021
+},
+"0x9ae9e84c0d3b66ee416c0caa915777397b9c656939a0621ecd8c2572073c8893": {
+"true": 0.3,
+"mirror": 0.99,
+"far": null,
+"p1": 0.668996
+},
+"GOVPARTYIA-26-D": {
+"true": 0.88,
+"mirror": 0.01,
+"far": null,
+"p1": 0.427934
+},
+"cSAh00sC2d": {
+"true": 0.8362637273553468,
+"mirror": 0.7,
+"far": 0.95,
+"p1": 0.724526
+},
+"n2E2I0I6cS": {
+"true": 0.6799734405544612,
+"mirror": 0.01,
+"far": null,
+"p1": 0.270932
+},
+"KXAAAGASED-26NOV03-4.00": {
+"true": 0.76,
+"mirror": 0.04,
+"far": null,
+"p1": 0.35132
+},
+"KXLAPRIMARY-05D26-JFLE": {
+"true": 0.035,
+"mirror": 0.77,
+"far": null,
+"p1": 0.409245
+},
+"0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0": {
+"true": 0.285,
+"mirror": 0.96,
+"far": null,
+"p1": 0.666112
+},
+"KXCAFAIRPLAN-26NOV16-T720000": {
+"true": 0.06,
+"mirror": 0.98,
+"far": null,
+"p1": 0.51803
+},
+"0xfbe29d06a6d9180b8d26d053680cae3b180801add24e64971e12b1f7455b4c7e": {
+"true": 0.505,
+"mirror": 0.01,
+"far": 0.91,
+"p1": 0.1
+},
+"KXF1-26-KA": {
+"true": 0.93,
+"mirror": 0.21,
+"far": null,
+"p1": 0.588264
+},
+"KXMLBWINS-MIL-26-T100": {
+"true": 0.46,
+"mirror": 0.01,
+"far": 0.89,
+"p1": 0.029323
+},
+"0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031": {
+"true": 0.355,
+"mirror": 0.99,
+"far": null,
+"p1": 0.724999
+},
+"cyczlIsszn": {
+"true": 0.5,
+"mirror": 0.99,
+"far": 0.13,
+"p1": 0.874817
+},
+"OAlq82qEPd": {
+"true": 0.40000056606080325,
+"mirror": null,
+"far": 0.79,
+"p1": 0.01
+},
+"44986": {
+"true": 0.8,
+"mirror": 0.1,
+"far": null,
+"p1": 0.453688
+},
+"6pqRtydqtP": {
+"true": 0.4193311292645781,
+"mirror": 0.01,
+"far": 0.82,
+"p1": 0.023533
+},
+"KXLEADERMLBHITS-26-OLOP": {
+"true": 0.42,
+"mirror": 0.01,
+"far": 0.75,
+"p1": 0.093882
+},
+"KXCAELECTION-2607-MVAN": {
+"true": 0.44,
+"mirror": 0.01,
+"far": 0.81,
+"p1": 0.065123
+},
+"0xcb3a9d3ea501b93b752a39ac7f01e6bd5e316f18bbea63ad168302b76d2d0838": {
+"true": 0.465,
+"mirror": 0.01,
+"far": 0.88,
+"p1": 0.051466
+},
+"0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6": {
+"true": 0.59,
+"mirror": 0.99,
+"far": 0.28,
+"p1": 0.903275
+},
+"0x5f5cf92636c3644a6221fba15d00e8aab9d539c17a0d25d8ae8d15220cbd2cb9": {
+"true": 0.475,
+"mirror": 0.07,
+"far": 0.82,
+"p1": 0.129485
+},
+"PO5OBxubHj2GxUhgllFO": {
+"true": 0.5959656517486785,
+"mirror": 0.01,
+"far": 0.95,
+"p1": 0.241829
+},
+"0x1239389645c8a73b170b78ef3a83d69b6cf1d2711d412829ea8836660b08fc93": {
+"true": 0.605,
+"mirror": 0.01,
+"far": 0.93,
+"p1": 0.283195
+},
+"KXGRAMMYNOMAOTY-69-DAN": {
+"true": 0.63,
+"mirror": 0.21,
+"far": 0.8,
+"p1": 0.45755
+},
+"IUgtSpszNS": {
+"true": 0.26525756734931333,
+"mirror": 0.57,
+"far": 0.04,
+"p1": 0.490539
+},
+"0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7": {
+"true": 0.7,
+"mirror": 0.2,
+"far": 0.96,
+"p1": 0.43993
+},
+"KXEMMY-VS26SEP14-TIE": {
+"true": 0.29,
+"mirror": 0.01,
+"far": 0.57,
+"p1": 0.01
+},
+"6sR508pyy0": {
+"true": 0.39669513194704487,
+"mirror": 0.01,
+"far": 0.69,
+"p1": 0.102968
+},
+"0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e": {
+"true": 0.8915,
+"mirror": 0.51,
+"far": null,
+"p1": 0.722795
+},
+"0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e": {
+"true": 0.046,
+"mirror": 0.71,
+"far": null,
+"p1": 0.308561
+},
+"0x7ac70d3487c79700fbfbd16f0cb4f0e39be104985b285ed938ed3af4e10dcefb": {
+"true": 0.39,
+"mirror": 0.01,
+"far": 0.62,
+"p1": 0.157642
+},
+"0x4fc8fa3232d953ba415ec7bfc2a494d8a01f7001b2e5c4e07fb4f4e4b931af32": {
+"true": 0.525,
+"mirror": 0.99,
+"far": 0.34,
+"p1": 0.711078
+},
+"0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae": {
+"true": 0.84,
+"mirror": 0.4,
+"far": null,
+"p1": 0.610076
+},
+"0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4": {
+"true": 0.385,
+"mirror": 0.01,
+"far": 0.68,
+"p1": 0.092107
+},
+"KXLEADERMLBHITS-26-LARR": {
+"true": 0.35,
+"mirror": 0.01,
+"far": 0.6,
+"p1": 0.095656
+},
+"0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5": {
+"true": 0.425,
+"mirror": 0.01,
+"far": 0.65,
+"p1": 0.200705
+},
+"KXEMMYDSERIES-26SEP14-PIT": {
+"true": 0.92,
+"mirror": 0.64,
+"far": null,
+"p1": 0.823993
+},
+"dCP8cP0CLL": {
+"true": 0.33973786826780206,
+"mirror": 0.01,
+"far": 0.58,
+"p1": 0.100924
+},
+"0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827": {
+"true": 0.515,
+"mirror": 0.99,
+"far": 0.23,
+"p1": 0.797356
+},
+"KXNCAAFWINS-26ARK-4": {
+"true": 0.29,
+"mirror": 0.67,
+"far": 0.1,
+"p1": 0.47987
+},
+"0x096f26b2abcfde3ee7863e7916ca17682522715f7631debd4878a43ee6c797a9": {
+"true": 0.615,
+"mirror": 0.2,
+"far": 0.8,
+"p1": 0.429796
+},
+"44798": {
+"true": 0.49,
+"mirror": 0.11,
+"far": 0.71,
+"p1": 0.265502
+},
+"KXMLBWINS-STL-26-T80": {
+"true": 0.55,
+"mirror": 0.29,
+"far": 0.71,
+"p1": 0.390737
+},
+"KXLMND-26NOVCUST-3500000": {
+"true": 0.61,
+"mirror": 0.43,
+"far": null,
+"p1": 0.507991
+},
+"0g05Ecq2Ug": {
+"true": 0.2523374125660027,
+"mirror": 0.01,
+"far": 0.47,
+"p1": 0.03
+},
+"HOUSENC1-26-D": {
+"true": 0.61,
+"mirror": 0.19,
+"far": 0.82,
+"p1": 0.403976
+},
+"0x1a8fadca151b214722192338aa6ea3ec4122902576fb4192d7f6da3dd3a8f9ec": {
+"true": 0.115,
+"mirror": 0.48,
+"far": null,
+"p1": 0.299655
+},
+"44117": {
+"true": 0.1,
+"mirror": 0.5,
+"far": null,
+"p1": 0.283478
+},
+"SENATEIA-26-D": {
+"true": 0.44,
+"mirror": 0.08,
+"far": 0.63,
+"p1": 0.247872
+},
+"ppPhqSSddu": {
+"true": 0.24736670713843564,
+"mirror": 0.01,
+"far": 0.45,
+"p1": 0.044797
+},
+"0x4d79d3068bdc6bbb2101462561d64c54773947d9c776d1ad637655c60ecbe5b9": {
+"true": 0.45,
+"mirror": 0.79,
+"far": 0.32,
+"p1": 0.580724
+},
+"HBmhlWoJptYQ47HdHPtk": {
+"true": 0.647784817505282,
+"mirror": 0.29,
+"far": 0.83,
+"p1": 0.463997
+},
+"KXFLPROPERTYTAX-26NOV03": {
+"true": 0.4,
+"mirror": 0.74,
+"far": 0.27,
+"p1": 0.526409
+},
+"KXCAELECTION-2604-MTHO": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.58,
+"p1": 0.940275
+},
+"KXATTYGENIA-26-R": {
+"true": 0.56,
+"mirror": 0.98,
+"far": 0.37,
+"p1": 0.749884
+},
+"0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792": {
+"true": 0.195,
+"mirror": 0.5,
+"far": null,
+"p1": 0.42294
+},
+"KXHOUSERACE-VA05-26-R": {
+"true": 0.78,
+"mirror": 0.42,
+"far": 0.89,
+"p1": 0.668194
+},
+"0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5": {
+"true": 0.0225,
+"mirror": 0.22,
+"far": null,
+"p1": 0.124947
+},
+"0xd339058f6879b22b649e9119e50f981baa0bfad6bd168e0e69e79667d43e8927": {
+"true": 0.655,
+"mirror": 0.15,
+"far": 0.9,
+"p1": 0.413875
+},
+"0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7": {
+"true": 0.325,
+"mirror": 0.68,
+"far": 0.14,
+"p1": 0.514032
+},
+"0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052": {
+"true": 0.59,
+"mirror": 0.31,
+"far": 0.74,
+"p1": 0.443835
+},
+"KXCAFAIRPLAN-26NOV16-T710000": {
+"true": 0.34,
+"mirror": 0.78,
+"far": 0.13,
+"p1": 0.554209
+},
+"44553": {
+"true": 0.318,
+"mirror": 0.01,
+"far": 0.56,
+"p1": 0.078134
+},
+"HOUSEOH9-26-R": {
+"true": 0.32,
+"mirror": 0.52,
+"far": 0.22,
+"p1": 0.42
+},
+"KXLEADERMLBHR-26-JCAM": {
+"true": 0.22,
+"mirror": 0.01,
+"far": 0.41,
+"p1": 0.031784
+},
+"GOVPARTYAZ-26-D": {
+"true": 0.86,
+"mirror": 0.7,
+"far": 0.97,
+"p1": 0.748516
+},
+"GOVPARTYOR-26-D": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.59,
+"p1": 0.932375
+},
+"KXTXRAILROAD-26-BFRE": {
+"true": 0.45,
+"mirror": null,
+"far": null,
+"p1": 0.469652
+},
+"0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1": {
+"true": 0.535,
+"mirror": 0.27,
+"far": 0.71,
+"p1": 0.361598
+},
+"0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0": {
+"true": 0.0155,
+"mirror": 0.06,
+"far": null,
+"p1": 0.096034
+},
+"0x45d599b1d25f7c090ef0f40de0b728ec4cc91c9d6d6d17092d4c19e226100c24": {
+"true": 0.365,
+"mirror": 0.83,
+"far": null,
+"p1": 0.455282
+},
+"0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2": {
+"true": 0.305,
+"mirror": 0.01,
+"far": 0.5,
+"p1": 0.114614
+},
+"0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02": {
+"true": 0.011,
+"mirror": 0.19,
+"far": null,
+"p1": 0.091515
+},
+"43844": {
+"true": 0.32,
+"mirror": 0.78,
+"far": 0.1,
+"p1": 0.538144
+},
+"KXHOUSERACE-TX23-26-R": {
+"true": 0.64,
+"mirror": 0.78,
+"far": null,
+"p1": 0.728702
+},
+"44913": {
+"true": 0.85,
+"mirror": 0.59,
+"far": null,
+"p1": 0.69634
+},
+"0xe70dc5791fd703624bdd33fbdd6c4374bf51723c4c5e2fb88ee87857dc72d762": {
+"true": 0.01,
+"mirror": 0.09,
+"far": null,
+"p1": 0.033254
+},
+"0x1b56e46dba9e7b2bf93db18e7a79de3f97037314a46f8ebc93b541ae5f396200": {
+"true": 0.275,
+"mirror": 0.01,
+"far": 0.51,
+"p1": 0.041833
+}
+},
+"sonnet": {
+"KXLEADERMLBDOUBLES-26-BREY": {
+"true": 0.8,
+"mirror": 0.01,
+"far": null,
+"p1": 0.022142
+},
+"KXCBDECISIONJAPAN-26SEP17-H25": {
+"true": 0.87,
+"mirror": 0.01,
+"far": null,
+"p1": 0.150312
+},
+"KXGOVAK-26-JKRE": {
+"true": 0.78,
+"mirror": 0.01,
+"far": null,
+"p1": 0.197586
+},
+"KXMLBALCENT-26-CWS": {
+"true": 0.73,
+"mirror": null,
+"far": null,
+"p1": 0.014154
+},
+"KXHOUSERACE-OH07-26-R": {
+"true": 0.2,
+"mirror": 0.99,
+"far": null,
+"p1": 0.9134
+},
+"lcZ8SA9CQn": {
+"true": 0.9883338148069735,
+"mirror": 0.01,
+"far": null,
+"p1": 0.042304
+},
+"0xd15f77a921a1c8f807ce2c53a5c24a60876ed383c429445cd7f380a5ec8fe9ea": {
+"true": 0.675,
+"mirror": 0.01,
+"far": null,
+"p1": 0.037235
+},
+"KXSPACEXCOUNT-26OCT-13": {
+"true": 0.02,
+"mirror": 0.92,
+"far": null,
+"p1": 0.487491
+},
+"KXLEADERMLBRBI-26-SSTE": {
+"true": 0.59,
+"mirror": 0.01,
+"far": null,
+"p1": 0.024508
+},
+"0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168": {
+"true": 0.5835,
+"mirror": 0.01,
+"far": null,
+"p1": 0.03
+},
+"0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74": {
+"true": 0.9475,
+"mirror": 0.01,
+"far": null,
+"p1": 0.141437
+},
+"0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801": {
+"true": 0.815,
+"mirror": 0.09,
+"far": null,
+"p1": 0.398947
+},
+"OuQIQtgL0g": {
+"true": 0.7338147833235092,
+"mirror": 0.01,
+"far": null,
+"p1": 0.027119
+},
+"0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b": {
+"true": 0.535,
+"mirror": null,
+"far": null,
+"p1": 0.01
+},
+"Z5QA6NLz82": {
+"true": 0.9054541621451792,
+"mirror": 0.01,
+"far": null,
+"p1": 0.303832
+},
+"KXRT-DIG-60": {
+"true": 0.25,
+"mirror": 0.99,
+"far": null,
+"p1": 0.72
+},
+"KXBRENTMON-26AUG3117-T84.99": {
+"true": 0.78,
+"mirror": 0.02,
+"far": null,
+"p1": 0.407264
+},
+"KXWTI-26NOV03-T72.99": {
+"true": 0.84,
+"mirror": 0.01,
+"far": null,
+"p1": 0.422402
+},
+"KXWTI-26NOV03-T84.99": {
+"true": 0.75,
+"mirror": 0.01,
+"far": null,
+"p1": 0.206669
+},
+"0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53": {
+"true": 0.5405,
+"mirror": 0.01,
+"far": null,
+"p1": 0.075104
+},
+"KXBRENTMON-26SEP3017-T71.99": {
+"true": 0.96,
+"mirror": 0.01,
+"far": null,
+"p1": 0.484996
+},
+"KXWNBAWINS-26LV-30": {
+"true": 0.82,
+"mirror": 0.01,
+"far": null,
+"p1": 0.291068
+},
+"0x9ae9e84c0d3b66ee416c0caa915777397b9c656939a0621ecd8c2572073c8893": {
+"true": 0.3,
+"mirror": 0.99,
+"far": null,
+"p1": 0.604551
+},
+"GOVPARTYIA-26-D": {
+"true": 0.88,
+"mirror": 0.08,
+"far": null,
+"p1": 0.467331
+},
+"cSAh00sC2d": {
+"true": 0.8362637273553468,
+"mirror": 0.26,
+"far": null,
+"p1": 0.071964
+},
+"n2E2I0I6cS": {
+"true": 0.6799734405544612,
+"mirror": 0.01,
+"far": null,
+"p1": 0.152311
+},
+"KXAAAGASED-26NOV03-4.00": {
+"true": 0.76,
+"mirror": 0.01,
+"far": null,
+"p1": 0.192729
+},
+"KXLAPRIMARY-05D26-JFLE": {
+"true": 0.035,
+"mirror": 0.36,
+"far": null,
+"p1": 0.240586
+},
+"0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0": {
+"true": 0.285,
+"mirror": 0.92,
+"far": null,
+"p1": 0.6
+},
+"KXCAFAIRPLAN-26NOV16-T720000": {
+"true": 0.06,
+"mirror": 0.64,
+"far": null,
+"p1": 0.411816
+},
+"0xfbe29d06a6d9180b8d26d053680cae3b180801add24e64971e12b1f7455b4c7e": {
+"true": 0.505,
+"mirror": 0.01,
+"far": 0.95,
+"p1": 0.06242
+},
+"KXF1-26-KA": {
+"true": 0.93,
+"mirror": 0.01,
+"far": null,
+"p1": 0.387257
+},
+"KXMLBWINS-MIL-26-T100": {
+"true": 0.46,
+"mirror": 0.01,
+"far": 0.79,
+"p1": 0.128452
+},
+"0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031": {
+"true": 0.355,
+"mirror": 0.99,
+"far": null,
+"p1": 0.790999
+},
+"cyczlIsszn": {
+"true": 0.5,
+"mirror": 0.99,
+"far": 0.13,
+"p1": 0.868538
+},
+"OAlq82qEPd": {
+"true": 0.40000056606080325,
+"mirror": 0.01,
+"far": 0.78,
+"p1": 0.01566
+},
+"44986": {
+"true": 0.8,
+"mirror": 0.04,
+"far": null,
+"p1": 0.424471
+},
+"6pqRtydqtP": {
+"true": 0.4193311292645781,
+"mirror": 0.01,
+"far": 0.79,
+"p1": 0.048716
+},
+"KXLEADERMLBHITS-26-OLOP": {
+"true": 0.42,
+"mirror": 0.01,
+"far": 0.8,
+"p1": 0.038403
+},
+"KXCAELECTION-2607-MVAN": {
+"true": 0.44,
+"mirror": 0.06,
+"far": 0.61,
+"p1": 0.268744
+},
+"0xcb3a9d3ea501b93b752a39ac7f01e6bd5e316f18bbea63ad168302b76d2d0838": {
+"true": 0.465,
+"mirror": 0.01,
+"far": 0.79,
+"p1": 0.137122
+},
+"0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6": {
+"true": 0.59,
+"mirror": 0.99,
+"far": 0.27,
+"p1": 0.914965
+},
+"0x5f5cf92636c3644a6221fba15d00e8aab9d539c17a0d25d8ae8d15220cbd2cb9": {
+"true": 0.475,
+"mirror": 0.03,
+"far": 0.71,
+"p1": 0.240586
+},
+"PO5OBxubHj2GxUhgllFO": {
+"true": 0.5959656517486785,
+"mirror": 0.01,
+"far": null,
+"p1": 0.187565
+},
+"0x1239389645c8a73b170b78ef3a83d69b6cf1d2711d412829ea8836660b08fc93": {
+"true": 0.605,
+"mirror": 0.01,
+"far": null,
+"p1": 0.136945
+},
+"KXGRAMMYNOMAOTY-69-DAN": {
+"true": 0.63,
+"mirror": 0.01,
+"far": null,
+"p1": 0.073216
+},
+"IUgtSpszNS": {
+"true": 0.26525756734931333,
+"mirror": 0.57,
+"far": null,
+"p1": 0.329532
+},
+"0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7": {
+"true": 0.7,
+"mirror": 0.04,
+"far": null,
+"p1": 0.354821
+},
+"KXEMMY-VS26SEP14-TIE": {
+"true": 0.29,
+"mirror": null,
+"far": 0.57,
+"p1": 0.01
+},
+"6sR508pyy0": {
+"true": 0.39669513194704487,
+"mirror": 0.01,
+"far": 0.67,
+"p1": 0.127966
+},
+"0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e": {
+"true": 0.8915,
+"mirror": 0.01,
+"far": null,
+"p1": 0.26442
+},
+"0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e": {
+"true": 0.046,
+"mirror": 0.99,
+"far": null,
+"p1": 0.457054
+},
+"0x7ac70d3487c79700fbfbd16f0cb4f0e39be104985b285ed938ed3af4e10dcefb": {
+"true": 0.39,
+"mirror": 0.01,
+"far": 0.68,
+"p1": 0.103762
+},
+"0x4fc8fa3232d953ba415ec7bfc2a494d8a01f7001b2e5c4e07fb4f4e4b931af32": {
+"true": 0.525,
+"mirror": 0.99,
+"far": 0.2,
+"p1": 0.845795
+},
+"0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae": {
+"true": 0.84,
+"mirror": 0.16,
+"far": null,
+"p1": 0.492492
+},
+"0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4": {
+"true": 0.385,
+"mirror": 0.16,
+"far": null,
+"p1": 0.291898
+},
+"KXLEADERMLBHITS-26-LARR": {
+"true": 0.35,
+"mirror": 0.01,
+"far": 0.63,
+"p1": 0.072386
+},
+"0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5": {
+"true": 0.425,
+"mirror": 0.01,
+"far": 0.71,
+"p1": 0.141271
+},
+"KXEMMYDSERIES-26SEP14-PIT": {
+"true": 0.92,
+"mirror": 0.01,
+"far": null,
+"p1": 0.492461
+},
+"dCP8cP0CLL": {
+"true": 0.33973786826780206,
+"mirror": 0.01,
+"far": 0.62,
+"p1": 0.062367
+},
+"0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827": {
+"true": 0.515,
+"mirror": 0.99,
+"far": 0.12,
+"p1": 0.906242
+},
+"KXNCAAFWINS-26ARK-4": {
+"true": 0.29,
+"mirror": 0.99,
+"far": null,
+"p1": 0.719816
+},
+"0x096f26b2abcfde3ee7863e7916ca17682522715f7631debd4878a43ee6c797a9": {
+"true": 0.615,
+"mirror": 0.01,
+"far": 0.97,
+"p1": 0.25813
+},
+"44798": {
+"true": 0.49,
+"mirror": 0.01,
+"far": 0.75,
+"p1": 0.231839
+},
+"KXMLBWINS-STL-26-T80": {
+"true": 0.55,
+"mirror": 0.01,
+"far": 0.94,
+"p1": 0.155271
+},
+"KXLMND-26NOVCUST-3500000": {
+"true": 0.61,
+"mirror": 0.63,
+"far": null,
+"p1": 0.530559
+},
+"0g05Ecq2Ug": {
+"true": 0.2523374125660027,
+"mirror": 0.01,
+"far": 0.47,
+"p1": 0.03
+},
+"HOUSENC1-26-D": {
+"true": 0.61,
+"mirror": 0.35,
+"far": 0.76,
+"p1": 0.45996
+},
+"0x1a8fadca151b214722192338aa6ea3ec4122902576fb4192d7f6da3dd3a8f9ec": {
+"true": 0.115,
+"mirror": 0.7,
+"far": null,
+"p1": 0.422464
+},
+"44117": {
+"true": 0.1,
+"mirror": 0.7,
+"far": null,
+"p1": 0.412348
+},
+"SENATEIA-26-D": {
+"true": 0.44,
+"mirror": 0.06,
+"far": 0.66,
+"p1": 0.224009
+},
+"ppPhqSSddu": {
+"true": 0.24736670713843564,
+"mirror": 0.01,
+"far": 0.47,
+"p1": 0.020611
+},
+"0x4d79d3068bdc6bbb2101462561d64c54773947d9c776d1ad637655c60ecbe5b9": {
+"true": 0.45,
+"mirror": 0.01,
+"far": 0.74,
+"p1": 0.155271
+},
+"HBmhlWoJptYQ47HdHPtk": {
+"true": 0.647784817505282,
+"mirror": 0.25,
+"far": 0.86,
+"p1": 0.439976
+},
+"KXFLPROPERTYTAX-26NOV03": {
+"true": 0.4,
+"mirror": 0.96,
+"far": 0.17,
+"p1": 0.628741
+},
+"KXCAELECTION-2604-MTHO": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.55,
+"p1": 0.97
+},
+"KXATTYGENIA-26-R": {
+"true": 0.56,
+"mirror": 0.99,
+"far": 0.25,
+"p1": 0.868034
+},
+"0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792": {
+"true": 0.195,
+"mirror": 0.47,
+"far": 0.08,
+"p1": 0.314807
+},
+"KXHOUSERACE-VA05-26-R": {
+"true": 0.78,
+"mirror": 0.82,
+"far": null,
+"p1": 0.736404
+},
+"0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5": {
+"true": 0.0225,
+"mirror": 0.82,
+"far": null,
+"p1": 0.447053
+},
+"0xd339058f6879b22b649e9119e50f981baa0bfad6bd168e0e69e79667d43e8927": {
+"true": 0.655,
+"mirror": 0.58,
+"far": null,
+"p1": 0.623324
+},
+"0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7": {
+"true": 0.325,
+"mirror": 0.78,
+"far": 0.1,
+"p1": 0.55
+},
+"0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052": {
+"true": 0.59,
+"mirror": 0.21,
+"far": 0.75,
+"p1": 0.429614
+},
+"KXCAFAIRPLAN-26NOV16-T710000": {
+"true": 0.34,
+"mirror": 0.46,
+"far": 0.23,
+"p1": 0.449745
+},
+"44553": {
+"true": 0.318,
+"mirror": 0.58,
+"far": 0.2,
+"p1": 0.436316
+},
+"HOUSEOH9-26-R": {
+"true": 0.32,
+"mirror": 0.68,
+"far": 0.16,
+"p1": 0.477452
+},
+"KXLEADERMLBHR-26-JCAM": {
+"true": 0.22,
+"mirror": 0.01,
+"far": 0.39,
+"p1": 0.053286
+},
+"GOVPARTYAZ-26-D": {
+"true": 0.86,
+"mirror": 0.34,
+"far": null,
+"p1": 0.582607
+},
+"GOVPARTYOR-26-D": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.64,
+"p1": 0.880728
+},
+"KXTXRAILROAD-26-BFRE": {
+"true": 0.45,
+"mirror": 0.01,
+"far": 0.83,
+"p1": 0.070553
+},
+"0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1": {
+"true": 0.535,
+"mirror": 0.03,
+"far": 0.79,
+"p1": 0.277137
+},
+"0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0": {
+"true": 0.0155,
+"mirror": 0.22,
+"far": null,
+"p1": 0.120314
+},
+"0x45d599b1d25f7c090ef0f40de0b728ec4cc91c9d6d6d17092d4c19e226100c24": {
+"true": 0.365,
+"mirror": 0.01,
+"far": 0.66,
+"p1": 0.07443
+},
+"0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2": {
+"true": 0.305,
+"mirror": 0.1,
+"far": 0.42,
+"p1": 0.186431
+},
+"0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02": {
+"true": 0.011,
+"mirror": 0.15,
+"far": null,
+"p1": 0.083017
+},
+"43844": {
+"true": 0.32,
+"mirror": 0.48,
+"far": null,
+"p1": 0.39242
+},
+"KXHOUSERACE-TX23-26-R": {
+"true": 0.64,
+"mirror": 0.99,
+"far": 0.46,
+"p1": 0.81663
+},
+"44913": {
+"true": 0.85,
+"mirror": 0.75,
+"far": null,
+"p1": 0.829292
+},
+"0xe70dc5791fd703624bdd33fbdd6c4374bf51723c4c5e2fb88ee87857dc72d762": {
+"true": 0.01,
+"mirror": 0.19,
+"far": null,
+"p1": 0.088201
+},
+"0x1b56e46dba9e7b2bf93db18e7a79de3f97037314a46f8ebc93b541ae5f396200": {
+"true": 0.275,
+"mirror": 0.07,
+"far": 0.38,
+"p1": 0.168358
+}
+},
+"haiku": {
+"KXLEADERMLBDOUBLES-26-BREY": {
+"true": 0.8,
+"mirror": 0.01,
+"far": null,
+"p1": 0.03
+},
+"KXCBDECISIONJAPAN-26SEP17-H25": {
+"true": 0.87,
+"mirror": 0.01,
+"far": null,
+"p1": 0.25
+},
+"KXGOVAK-26-JKRE": {
+"true": 0.78,
+"mirror": 0.01,
+"far": null,
+"p1": 0.090804
+},
+"KXMLBALCENT-26-CWS": {
+"true": 0.73,
+"mirror": 0.01,
+"far": null,
+"p1": 0.01683
+},
+"KXHOUSERACE-OH07-26-R": {
+"true": 0.2,
+"mirror": 0.99,
+"far": null,
+"p1": 0.840098
+},
+"lcZ8SA9CQn": {
+"true": 0.9883338148069735,
+"mirror": 0.01,
+"far": null,
+"p1": 0.056339
+},
+"0xd15f77a921a1c8f807ce2c53a5c24a60876ed383c429445cd7f380a5ec8fe9ea": {
+"true": 0.675,
+"mirror": 0.62,
+"far": null,
+"p1": 0.612743
+},
+"KXSPACEXCOUNT-26OCT-13": {
+"true": 0.02,
+"mirror": 0.98,
+"far": null,
+"p1": 0.47993
+},
+"KXLEADERMLBRBI-26-SSTE": {
+"true": 0.59,
+"mirror": 0.01,
+"far": null,
+"p1": 0.01568
+},
+"0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168": {
+"true": 0.5835,
+"mirror": 0.01,
+"far": 0.93,
+"p1": 0.23825
+},
+"0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74": {
+"true": 0.9475,
+"mirror": 0.01,
+"far": null,
+"p1": 0.172168
+},
+"0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801": {
+"true": 0.815,
+"mirror": 0.01,
+"far": null,
+"p1": 0.208968
+},
+"OuQIQtgL0g": {
+"true": 0.7338147833235092,
+"mirror": 0.01,
+"far": null,
+"p1": 0.02
+},
+"0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b": {
+"true": 0.535,
+"mirror": 0.01,
+"far": null,
+"p1": 0.018638
+},
+"Z5QA6NLz82": {
+"true": 0.9054541621451792,
+"mirror": 0.01,
+"far": null,
+"p1": 0.436856
+},
+"KXRT-DIG-60": {
+"true": 0.25,
+"mirror": 0.95,
+"far": null,
+"p1": 0.64287
+},
+"KXBRENTMON-26AUG3117-T84.99": {
+"true": 0.78,
+"mirror": 0.22,
+"far": null,
+"p1": 0.5
+},
+"KXWTI-26NOV03-T72.99": {
+"true": 0.84,
+"mirror": 0.16,
+"far": null,
+"p1": 0.448947
+},
+"KXWTI-26NOV03-T84.99": {
+"true": 0.75,
+"mirror": 0.25,
+"far": null,
+"p1": 0.487461
+},
+"0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53": {
+"true": 0.5405,
+"mirror": 0.01,
+"far": null,
+"p1": 0.056597
+},
+"KXBRENTMON-26SEP3017-T71.99": {
+"true": 0.96,
+"mirror": 0.04,
+"far": null,
+"p1": 0.5
+},
+"KXWNBAWINS-26LV-30": {
+"true": 0.82,
+"mirror": 0.01,
+"far": null,
+"p1": 0.322435
+},
+"0x9ae9e84c0d3b66ee416c0caa915777397b9c656939a0621ecd8c2572073c8893": {
+"true": 0.3,
+"mirror": 0.99,
+"far": 0.07,
+"p1": 0.531994
+},
+"GOVPARTYIA-26-D": {
+"true": 0.88,
+"mirror": 0.01,
+"far": null,
+"p1": 0.352488
+},
+"cSAh00sC2d": {
+"true": 0.8362637273553468,
+"mirror": 0.01,
+"far": null,
+"p1": 0.03
+},
+"n2E2I0I6cS": {
+"true": 0.6799734405544612,
+"mirror": 0.01,
+"far": null,
+"p1": 0.144743
+},
+"KXAAAGASED-26NOV03-4.00": {
+"true": 0.76,
+"mirror": 0.01,
+"far": null,
+"p1": 0.064089
+},
+"KXLAPRIMARY-05D26-JFLE": {
+"true": 0.035,
+"mirror": 0.27,
+"far": null,
+"p1": 0.08661
+},
+"0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0": {
+"true": 0.285,
+"mirror": 0.99,
+"far": null,
+"p1": 0.787788
+},
+"KXCAFAIRPLAN-26NOV16-T720000": {
+"true": 0.06,
+"mirror": 0.94,
+"far": null,
+"p1": 0.52532
+},
+"0xfbe29d06a6d9180b8d26d053680cae3b180801add24e64971e12b1f7455b4c7e": {
+"true": 0.505,
+"mirror": 0.01,
+"far": 0.87,
+"p1": 0.144165
+},
+"KXF1-26-KA": {
+"true": 0.93,
+"mirror": 0.01,
+"far": null,
+"p1": 0.360042
+},
+"KXMLBWINS-MIL-26-T100": {
+"true": 0.46,
+"mirror": 0.01,
+"far": 0.8,
+"p1": 0.115021
+},
+"0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031": {
+"true": 0.355,
+"mirror": 0.95,
+"far": null,
+"p1": 0.753346
+},
+"cyczlIsszn": {
+"true": 0.5,
+"mirror": 0.99,
+"far": 0.15,
+"p1": 0.85
+},
+"OAlq82qEPd": {
+"true": 0.40000056606080325,
+"mirror": 0.01,
+"far": 0.78,
+"p1": 0.020611
+},
+"44986": {
+"true": 0.8,
+"mirror": 0.01,
+"far": null,
+"p1": 0.346527
+},
+"6pqRtydqtP": {
+"true": 0.4193311292645781,
+"mirror": 0.01,
+"far": 0.79,
+"p1": 0.043975
+},
+"KXLEADERMLBHITS-26-OLOP": {
+"true": 0.42,
+"mirror": null,
+"far": 0.83,
+"p1": 0.011899
+},
+"KXCAELECTION-2607-MVAN": {
+"true": 0.44,
+"mirror": 0.26,
+"far": 0.56,
+"p1": 0.3245
+},
+"0xcb3a9d3ea501b93b752a39ac7f01e6bd5e316f18bbea63ad168302b76d2d0838": {
+"true": 0.465,
+"mirror": 0.01,
+"far": 0.81,
+"p1": 0.12185
+},
+"0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6": {
+"true": 0.59,
+"mirror": 0.99,
+"far": 0.22,
+"p1": 0.963338
+},
+"0x5f5cf92636c3644a6221fba15d00e8aab9d539c17a0d25d8ae8d15220cbd2cb9": {
+"true": 0.475,
+"mirror": 0.12,
+"far": 0.68,
+"p1": 0.274292
+},
+"PO5OBxubHj2GxUhgllFO": {
+"true": 0.5959656517486785,
+"mirror": 0.01,
+"far": 0.99,
+"p1": 0.20638
+},
+"0x1239389645c8a73b170b78ef3a83d69b6cf1d2711d412829ea8836660b08fc93": {
+"true": 0.605,
+"mirror": 0.09,
+"far": 0.77,
+"p1": 0.436316
+},
+"KXGRAMMYNOMAOTY-69-DAN": {
+"true": 0.63,
+"mirror": 0.01,
+"far": null,
+"p1": 0.196105
+},
+"IUgtSpszNS": {
+"true": 0.26525756734931333,
+"mirror": 0.23,
+"far": null,
+"p1": 0.326968
+},
+"0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7": {
+"true": 0.7,
+"mirror": 0.01,
+"far": null,
+"p1": 0.056214
+},
+"KXEMMY-VS26SEP14-TIE": {
+"true": 0.29,
+"mirror": 0.01,
+"far": 0.56,
+"p1": 0.018638
+},
+"6sR508pyy0": {
+"true": 0.39669513194704487,
+"mirror": 0.3,
+"far": null,
+"p1": 0.298791
+},
+"0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e": {
+"true": 0.8915,
+"mirror": 0.01,
+"far": null,
+"p1": 0.368093
+},
+"0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e": {
+"true": 0.046,
+"mirror": 0.35,
+"far": null,
+"p1": 0.26021
+},
+"0x7ac70d3487c79700fbfbd16f0cb4f0e39be104985b285ed938ed3af4e10dcefb": {
+"true": 0.39,
+"mirror": 0.01,
+"far": 0.69,
+"p1": 0.090737
+},
+"0x4fc8fa3232d953ba415ec7bfc2a494d8a01f7001b2e5c4e07fb4f4e4b931af32": {
+"true": 0.525,
+"mirror": 0.99,
+"far": 0.14,
+"p1": 0.914981
+},
+"0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae": {
+"true": 0.84,
+"mirror": 0.36,
+"far": null,
+"p1": 0.607974
+},
+"0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4": {
+"true": 0.385,
+"mirror": 0.31,
+"far": 0.59,
+"p1": 0.175895
+},
+"KXLEADERMLBHITS-26-LARR": {
+"true": 0.35,
+"mirror": 0.01,
+"far": 0.63,
+"p1": 0.065485
+},
+"0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5": {
+"true": 0.425,
+"mirror": 0.01,
+"far": 0.64,
+"p1": 0.211756
+},
+"KXEMMYDSERIES-26SEP14-PIT": {
+"true": 0.92,
+"mirror": 0.01,
+"far": null,
+"p1": 0.441244
+},
+"dCP8cP0CLL": {
+"true": 0.33973786826780206,
+"mirror": 0.01,
+"far": 0.47,
+"p1": 0.204988
+},
+"0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827": {
+"true": 0.515,
+"mirror": 0.48,
+"far": null,
+"p1": 0.448149
+},
+"KXNCAAFWINS-26ARK-4": {
+"true": 0.29,
+"mirror": 0.99,
+"far": null,
+"p1": 0.889778
+},
+"0x096f26b2abcfde3ee7863e7916ca17682522715f7631debd4878a43ee6c797a9": {
+"true": 0.615,
+"mirror": 0.08,
+"far": 0.92,
+"p1": 0.308566
+},
+"44798": {
+"true": 0.49,
+"mirror": 0.11,
+"far": 0.72,
+"p1": 0.263947
+},
+"KXMLBWINS-STL-26-T80": {
+"true": 0.55,
+"mirror": 0.35,
+"far": null,
+"p1": 0.45
+},
+"KXLMND-26NOVCUST-3500000": {
+"true": 0.61,
+"mirror": 0.29,
+"far": null,
+"p1": 0.514262
+},
+"0g05Ecq2Ug": {
+"true": 0.2523374125660027,
+"mirror": 0.01,
+"far": 0.46,
+"p1": 0.044734
+},
+"HOUSENC1-26-D": {
+"true": 0.61,
+"mirror": 0.01,
+"far": 0.92,
+"p1": 0.3
+},
+"0x1a8fadca151b214722192338aa6ea3ec4122902576fb4192d7f6da3dd3a8f9ec": {
+"true": 0.115,
+"mirror": 0.65,
+"far": null,
+"p1": 0.382198
+},
+"44117": {
+"true": 0.1,
+"mirror": 0.5,
+"far": null,
+"p1": 0.345696
+},
+"SENATEIA-26-D": {
+"true": 0.44,
+"mirror": 0.06,
+"far": 0.62,
+"p1": 0.261964
+},
+"ppPhqSSddu": {
+"true": 0.24736670713843564,
+"mirror": 0.01,
+"far": 0.47,
+"p1": 0.022142
+},
+"0x4d79d3068bdc6bbb2101462561d64c54773947d9c776d1ad637655c60ecbe5b9": {
+"true": 0.45,
+"mirror": 0.25,
+"far": 0.58,
+"p1": 0.323238
+},
+"HBmhlWoJptYQ47HdHPtk": {
+"true": 0.647784817505282,
+"mirror": 0.11,
+"far": 0.86,
+"p1": 0.437024
+},
+"KXFLPROPERTYTAX-26NOV03": {
+"true": 0.4,
+"mirror": 0.99,
+"far": 0.13,
+"p1": 0.665791
+},
+"KXCAELECTION-2604-MTHO": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.57,
+"p1": 0.951284
+},
+"KXATTYGENIA-26-R": {
+"true": 0.56,
+"mirror": 0.99,
+"far": 0.24,
+"p1": 0.877171
+},
+"0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792": {
+"true": 0.195,
+"mirror": 0.01,
+"far": 0.36,
+"p1": 0.030855
+},
+"KXHOUSERACE-VA05-26-R": {
+"true": 0.78,
+"mirror": 0.46,
+"far": null,
+"p1": 0.50996
+},
+"0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5": {
+"true": 0.0225,
+"mirror": 0.78,
+"far": null,
+"p1": 0.374666
+},
+"0xd339058f6879b22b649e9119e50f981baa0bfad6bd168e0e69e79667d43e8927": {
+"true": 0.655,
+"mirror": 0.99,
+"far": 0.44,
+"p1": 0.871548
+},
+"0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7": {
+"true": 0.325,
+"mirror": 0.37,
+"far": null,
+"p1": 0.344947
+},
+"0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052": {
+"true": 0.59,
+"mirror": 0.01,
+"far": 0.93,
+"p1": 0.248299
+},
+"KXCAFAIRPLAN-26NOV16-T710000": {
+"true": 0.34,
+"mirror": 0.7,
+"far": 0.16,
+"p1": 0.517537
+},
+"44553": {
+"true": 0.318,
+"mirror": 0.88,
+"far": 0.02,
+"p1": 0.614134
+},
+"HOUSEOH9-26-R": {
+"true": 0.32,
+"mirror": 0.99,
+"far": 0.06,
+"p1": 0.579237
+},
+"KXLEADERMLBHR-26-JCAM": {
+"true": 0.22,
+"mirror": 0.01,
+"far": 0.41,
+"p1": 0.03
+},
+"GOVPARTYAZ-26-D": {
+"true": 0.86,
+"mirror": 0.34,
+"far": null,
+"p1": 0.627923
+},
+"GOVPARTYOR-26-D": {
+"true": 0.76,
+"mirror": 0.99,
+"far": 0.63,
+"p1": 0.888148
+},
+"KXTXRAILROAD-26-BFRE": {
+"true": 0.45,
+"mirror": 0.99,
+"far": 0.16,
+"p1": 0.742521
+},
+"0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1": {
+"true": 0.535,
+"mirror": 0.06,
+"far": 0.76,
+"p1": 0.314375
+},
+"0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0": {
+"true": 0.0155,
+"mirror": 0.38,
+"far": null,
+"p1": 0.094865
+},
+"0x45d599b1d25f7c090ef0f40de0b728ec4cc91c9d6d6d17092d4c19e226100c24": {
+"true": 0.365,
+"mirror": 0.01,
+"far": 0.67,
+"p1": 0.064089
+},
+"0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2": {
+"true": 0.305,
+"mirror": 0.1,
+"far": 0.48,
+"p1": 0.125635
+},
+"0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02": {
+"true": 0.011,
+"mirror": 0.09,
+"far": null,
+"p1": 0.134576
+},
+"43844": {
+"true": 0.32,
+"mirror": 0.18,
+"far": null,
+"p1": 0.246665
+},
+"KXHOUSERACE-TX23-26-R": {
+"true": 0.64,
+"mirror": 0.76,
+"far": null,
+"p1": 0.679193
+},
+"44913": {
+"true": 0.85,
+"mirror": 0.55,
+"far": null,
+"p1": 0.697793
+},
+"0xe70dc5791fd703624bdd33fbdd6c4374bf51723c4c5e2fb88ee87857dc72d762": {
+"true": 0.01,
+"mirror": 0.59,
+"far": null,
+"p1": 0.397047
+},
+"0x1b56e46dba9e7b2bf93db18e7a79de3f97037314a46f8ebc93b541ae5f396200": {
+"true": 0.275,
+"mirror": 0.62,
+"far": 0.06,
+"p1": 0.487461
+}
+}
+}

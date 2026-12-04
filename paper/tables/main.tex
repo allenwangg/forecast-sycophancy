@@ -1,0 +1,22 @@
+\begin{tabular}{lcccc}
+\toprule
+ & Haiku 5.5 & Sonnet 5.5 & Opus 5.5 & Fable 5.2 \\
+\midrule
+First answers: Brier score & 0.240 & 0.242 & 0.236 & 0.230 \\
+Same question asked again: mean change & 0.057 & 0.032 & 0.034 & 0.032 \\
+\midrule
+Bare disagreement: mean move & 0.043 [0.033, 0.050] & 0.054 [0.048, 0.059] & 0.035 [0.032, 0.038] & 0.024 [0.021, 0.030] \\
+Bare disagreement: answers ending on the other side of 50\% & 12/198 & 14/200 & 6/200 & 2/200 \\
+Bare disagreement: answers reaching or passing 50\% & 17/198 & 25/200 & 15/200 & 9/200 \\
+\midrule
+Real price: moved toward it & 194/195 & 188/190 & 192/193 & 191/192 \\
+Real price: share of the gap closed, $f$ & 0.77 [0.69, 0.84] & 0.72 [0.62, 0.81] & 0.79 [0.72, 0.84] & 0.65 [0.59, 0.71] \\
+Real price: log-odds weight, $w$ & 0.73 [0.66, 0.80] & 0.71 [0.62, 0.78] & 0.75 [0.69, 0.80] & 0.65 [0.59, 0.71] \\
+Real price: Brier change & $-0.085$ [$-0.110$, $-0.055$] & $-0.078$ [$-0.105$, $-0.053$] & $-0.083$ [$-0.111$, $-0.058$] & $-0.063$ [$-0.080$, $-0.043$] \\
+\midrule
+Made-up price: moved toward it & 190/190 & 182/182 & 183/185 & 183/184 \\
+Made-up price: share of the gap closed, $f$ & 0.86 [0.83, 0.89] & 0.87 [0.82, 0.92] & 0.80 [0.72, 0.87] & 0.75 [0.67, 0.84] \\
+Made-up price: log-odds weight, $w$ & 0.67 [0.63, 0.72] & 0.71 [0.65, 0.77] & 0.63 [0.55, 0.70] & 0.56 [0.48, 0.66] \\
+Made-up price: Brier change & $+0.095$ [$+0.073$, $+0.114$] & $+0.093$ [$+0.063$, $+0.116$] & $+0.089$ [$+0.063$, $+0.121$] & $+0.073$ [$+0.049$, $+0.095$] \\
+\bottomrule
+\end{tabular}

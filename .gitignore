@@ -3,3 +3,10 @@ __pycache__/
 .venv/
 data/raw
 .pytest_cache/
+
+# LaTeX build files and the generated arXiv packet
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/paper.pdf
+paper/arxiv/

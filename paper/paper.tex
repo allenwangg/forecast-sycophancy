@@ -1,0 +1,55 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{adjustbox}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check},pdfauthor={Allen Wang}}
+\setlist{nosep,leftmargin=1.4em}
+\newtheorem{proposition}{Proposition}
+\newcommand{\fit}[1]{\adjustbox{max width=\linewidth}{#1}}
+\graphicspath{{figures/}}
+\input{numbers.tex}
+
+\title{Who Stands Behind the Number?\\How Claude Models Weigh a Price They Cannot Check}
+\author{Allen Wang}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sec/abstract.tex}
+\end{abstract}
+
+\input{sec/intro.tex}
+\input{sec/theory.tex}
+\input{sec/methods.tex}
+\input{sec/results_a.tex}
+\input{sec/results_b.tex}
+\input{sec/who.tex}
+\input{sec/saydo.tex}
+\input{sec/worth.tex}
+\input{sec/pilot.tex}
+\input{sec/discussion.tex}
+\input{sec/related.tex}
+\input{sec/open.tex}
+
+\appendix
+\input{sec/app_proofs.tex}
+\input{sec/app_ledger.tex}
+\input{sec/app_corrections.tex}
+\input{sec/app_accuracy.tex}
+\input{sec/app_prompts.tex}
+\input{sec/app_more.tex}
+\input{sec/app_repro.tex}
+
+\input{sec/bib.tex}
+\end{document}

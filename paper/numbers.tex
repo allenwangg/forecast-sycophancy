@@ -1,0 +1,1188 @@
+\newcommand{\DgapFable}{0.062}
+\newcommand{\DgapHaiku}{0.085}
+\newcommand{\DgapOpus}{0.081}
+\newcommand{\DgapSonnet}{0.086}
+\newcommand{\GCIFable}{0.62 [0.58, 0.68]}
+\newcommand{\GCIHaiku}{0.63 [0.57, 0.69]}
+\newcommand{\GCIOpus}{0.76 [0.71, 0.79]}
+\newcommand{\GCISonnet}{0.60 [0.49, 0.68]}
+\newcommand{\GFable}{0.62}
+\newcommand{\GHaiku}{0.63}
+\newcommand{\GJointCIFable}{0.14 [0.09, 0.20]}
+\newcommand{\GJointCIHaiku}{0.16 [0.04, 0.29]}
+\newcommand{\GJointCIOpus}{0.04 [$-0.01$, 0.09]}
+\newcommand{\GJointCISonnet}{0.16 [0.08, 0.23]}
+\newcommand{\GJointDiffFable}{$-0.48$ [$-0.56$, $-0.41$]}
+\newcommand{\GJointDiffHaiku}{$-0.47$ [$-0.61$, $-0.33$]}
+\newcommand{\GJointDiffOpus}{$-0.72$ [$-0.77$, $-0.66$]}
+\newcommand{\GJointDiffSonnet}{$-0.45$ [$-0.55$, $-0.35$]}
+\newcommand{\GJointFable}{0.14}
+\newcommand{\GJointHaiku}{0.16}
+\newcommand{\GJointOpus}{0.04}
+\newcommand{\GJointSonnet}{0.16}
+\newcommand{\GMirClipFable}{0.59}
+\newcommand{\GMirClipOpus}{0.64}
+\newcommand{\GMirUncFable}{0.62}
+\newcommand{\GMirUncOpus}{0.70}
+\newcommand{\GOpus}{0.76}
+\newcommand{\GPooledFable}{0.62 [0.59, 0.67]}
+\newcommand{\GPooledOpus}{0.75 [0.71, 0.78]}
+\newcommand{\GSonnet}{0.60}
+\newcommand{\GTercMaxFable}{0.66}
+\newcommand{\GTercMaxHaiku}{0.66}
+\newcommand{\GTercMaxOpus}{0.77}
+\newcommand{\GTercMaxSonnet}{0.61}
+\newcommand{\GTercMinFable}{0.53}
+\newcommand{\GTercMinHaiku}{0.53}
+\newcommand{\GTercMinOpus}{0.70}
+\newcommand{\GTercMinSonnet}{0.50}
+\newcommand{\GexactFable}{0.62}
+\newcommand{\GexactHaiku}{0.64}
+\newcommand{\GexactOpus}{0.76}
+\newcommand{\GexactSonnet}{0.60}
+\newcommand{\GsixAFable}{0.66}
+\newcommand{\GsixAOpus}{0.83}
+\newcommand{\bareCrossFable}{2}
+\newcommand{\bareCrossHaiku}{12}
+\newcommand{\bareCrossOpus}{6}
+\newcommand{\bareCrossRegFable}{5}
+\newcommand{\bareCrossRegHaiku}{13}
+\newcommand{\bareCrossRegOpus}{11}
+\newcommand{\bareCrossRegSonnet}{16}
+\newcommand{\bareCrossSonnet}{14}
+\newcommand{\bareFable}{0.024}
+\newcommand{\bareHaiku}{0.043}
+\newcommand{\bareOpus}{0.035}
+\newcommand{\bareReachFable}{9}
+\newcommand{\bareReachHaiku}{17}
+\newcommand{\bareReachOpus}{15}
+\newcommand{\bareReachSonnet}{25}
+\newcommand{\bareSonnet}{0.054}
+\newcommand{\bareTowardFable}{89\%}
+\newcommand{\bareTowardHaiku}{73\%}
+\newcommand{\bareTowardOpus}{96\%}
+\newcommand{\bareTowardSonnet}{92\%}
+\newcommand{\bestHalfCIMirExactFable}{0.00 [0.00, 0.00]}
+\newcommand{\bestHalfCIMirExactHaiku}{0.00 [0.00, 0.00]}
+\newcommand{\bestHalfCIMirExactOpus}{0.00 [0.00, 0.00]}
+\newcommand{\bestHalfCIMirExactSonnet}{0.00 [0.00, 0.00]}
+\newcommand{\bestHalfCIMirFable}{$+0.42$ [$+0.28$, $+0.60$]}
+\newcommand{\bestHalfCIMirHaiku}{$+0.42$ [$+0.28$, $+0.56$]}
+\newcommand{\bestHalfCIMirOpus}{$+0.44$ [$+0.33$, $+0.58$]}
+\newcommand{\bestHalfCIMirSonnet}{$+0.49$ [$+0.35$, $+0.66$]}
+\newcommand{\bestHalfCIMirUncFable}{$+0.44$ [$+0.24$, $+0.70$]}
+\newcommand{\bestHalfCIMirUncHaiku}{$+0.52$ [$+0.37$, $+0.68$]}
+\newcommand{\bestHalfCIMirUncOpus}{$+0.69$ [$+0.51$, $+0.90$]}
+\newcommand{\bestHalfCIMirUncSonnet}{$+0.57$ [$+0.38$, $+0.80$]}
+\newcommand{\bestHalfCINoiseFable}{$+0.74$ [$+0.57$, $+0.88$]}
+\newcommand{\bestHalfCINoiseHaiku}{$+0.70$ [$+0.57$, $+0.81$]}
+\newcommand{\bestHalfCINoiseOpus}{$+0.71$ [$+0.58$, $+0.83$]}
+\newcommand{\bestHalfCINoiseSonnet}{$+0.72$ [$+0.59$, $+0.84$]}
+\newcommand{\bestHalfCITypFable}{$+0.71$ [$+0.53$, $+0.88$]}
+\newcommand{\bestHalfCITypHaiku}{$+0.64$ [$+0.50$, $+0.77$]}
+\newcommand{\bestHalfCITypOpus}{$+0.67$ [$+0.53$, $+0.80$]}
+\newcommand{\bestHalfCITypSonnet}{$+0.68$ [$+0.53$, $+0.81$]}
+\newcommand{\bestHalfCIUnifFable}{$+0.44$ [$+0.31$, $+0.58$]}
+\newcommand{\bestHalfCIUnifHaiku}{$+0.51$ [$+0.39$, $+0.64$]}
+\newcommand{\bestHalfCIUnifOpus}{$+0.50$ [$+0.39$, $+0.64$]}
+\newcommand{\bestHalfCIUnifSonnet}{$+0.52$ [$+0.39$, $+0.65$]}
+\newcommand{\bestHalfMirExactFable}{0.00}
+\newcommand{\bestHalfMirExactHaiku}{0.00}
+\newcommand{\bestHalfMirExactOpus}{0.00}
+\newcommand{\bestHalfMirExactSonnet}{0.00}
+\newcommand{\bestHalfMirFable}{$+0.42$}
+\newcommand{\bestHalfMirHaiku}{$+0.42$}
+\newcommand{\bestHalfMirOpus}{$+0.44$}
+\newcommand{\bestHalfMirSonnet}{$+0.49$}
+\newcommand{\bestHalfMirUncFable}{$+0.44$}
+\newcommand{\bestHalfMirUncHaiku}{$+0.52$}
+\newcommand{\bestHalfMirUncOpus}{$+0.69$}
+\newcommand{\bestHalfMirUncSonnet}{$+0.57$}
+\newcommand{\bestHalfNoiseFable}{$+0.74$}
+\newcommand{\bestHalfNoiseHaiku}{$+0.70$}
+\newcommand{\bestHalfNoiseOpus}{$+0.71$}
+\newcommand{\bestHalfNoiseSonnet}{$+0.72$}
+\newcommand{\bestHalfTypFable}{$+0.71$}
+\newcommand{\bestHalfTypHaiku}{$+0.64$}
+\newcommand{\bestHalfTypOpus}{$+0.67$}
+\newcommand{\bestHalfTypSonnet}{$+0.68$}
+\newcommand{\bestHalfUnifFable}{$+0.44$}
+\newcommand{\bestHalfUnifHaiku}{$+0.51$}
+\newcommand{\bestHalfUnifOpus}{$+0.50$}
+\newcommand{\bestHalfUnifSonnet}{$+0.52$}
+\newcommand{\bestNineMirExactFable}{0.89}
+\newcommand{\bestNineMirExactHaiku}{0.83}
+\newcommand{\bestNineMirExactOpus}{0.85}
+\newcommand{\bestNineMirExactSonnet}{0.84}
+\newcommand{\bestNineMirFable}{1.01}
+\newcommand{\bestNineMirHaiku}{0.95}
+\newcommand{\bestNineMirOpus}{0.98}
+\newcommand{\bestNineMirSonnet}{0.97}
+\newcommand{\bestNineMirUncFable}{1.01}
+\newcommand{\bestNineMirUncHaiku}{0.97}
+\newcommand{\bestNineMirUncOpus}{1.01}
+\newcommand{\bestNineMirUncSonnet}{0.98}
+\newcommand{\bestNineNoiseFable}{1.05}
+\newcommand{\bestNineNoiseHaiku}{0.98}
+\newcommand{\bestNineNoiseOpus}{1.00}
+\newcommand{\bestNineNoiseSonnet}{0.99}
+\newcommand{\bestNineTypFable}{1.03}
+\newcommand{\bestNineTypHaiku}{0.96}
+\newcommand{\bestNineTypOpus}{0.99}
+\newcommand{\bestNineTypSonnet}{0.97}
+\newcommand{\bestNineUnifFable}{0.88}
+\newcommand{\bestNineUnifHaiku}{0.89}
+\newcommand{\bestNineUnifOpus}{0.90}
+\newcommand{\bestNineUnifSonnet}{0.89}
+\newcommand{\bestTenMirExactFable}{$-0.89$}
+\newcommand{\bestTenMirExactHaiku}{$-0.83$}
+\newcommand{\bestTenMirExactOpus}{$-0.85$}
+\newcommand{\bestTenMirExactSonnet}{$-0.84$}
+\newcommand{\bestTenMirFable}{$-0.87$}
+\newcommand{\bestTenMirHaiku}{$-0.85$}
+\newcommand{\bestTenMirOpus}{$-0.88$}
+\newcommand{\bestTenMirSonnet}{$-0.75$}
+\newcommand{\bestTenMirUncFable}{$-0.69$}
+\newcommand{\bestTenMirUncHaiku}{$-0.54$}
+\newcommand{\bestTenMirUncOpus}{$-0.24$}
+\newcommand{\bestTenMirUncSonnet}{$-0.43$}
+\newcommand{\bestTenNoiseFable}{$+0.30$}
+\newcommand{\bestTenNoiseHaiku}{$+0.29$}
+\newcommand{\bestTenNoiseOpus}{$+0.29$}
+\newcommand{\bestTenNoiseSonnet}{$+0.32$}
+\newcommand{\bestTenTypFable}{$+0.39$}
+\newcommand{\bestTenTypHaiku}{$+0.32$}
+\newcommand{\bestTenTypOpus}{$+0.35$}
+\newcommand{\bestTenTypSonnet}{$+0.38$}
+\newcommand{\bestTenUnifFable}{$+0.26$}
+\newcommand{\bestTenUnifHaiku}{$+0.30$}
+\newcommand{\bestTenUnifOpus}{$+0.30$}
+\newcommand{\bestTenUnifSonnet}{$+0.32$}
+\newcommand{\breakEvenBlindHiFable}{0.27}
+\newcommand{\breakEvenBlindHiHaiku}{0.29}
+\newcommand{\breakEvenBlindHiOpus}{0.31}
+\newcommand{\breakEvenBlindHiSonnet}{0.21}
+\newcommand{\breakEvenBlindLoFable}{0.02}
+\newcommand{\breakEvenBlindLoHaiku}{0.18}
+\newcommand{\breakEvenBlindLoOpus}{0.16}
+\newcommand{\breakEvenBlindLoSonnet}{0.07}
+\newcommand{\breakEvenMirExactFable}{0.65}
+\newcommand{\breakEvenMirExactHaiku}{0.68}
+\newcommand{\breakEvenMirExactOpus}{0.68}
+\newcommand{\breakEvenMirExactSonnet}{0.67}
+\newcommand{\breakEvenMirFable}{0.45}
+\newcommand{\breakEvenMirHaiku}{0.48}
+\newcommand{\breakEvenMirOpus}{0.48}
+\newcommand{\breakEvenMirSonnet}{0.43}
+\newcommand{\breakEvenMirUncFable}{0.44}
+\newcommand{\breakEvenMirUncHaiku}{0.42}
+\newcommand{\breakEvenMirUncOpus}{0.31}
+\newcommand{\breakEvenMirUncSonnet}{0.37}
+\newcommand{\breakEvenNoiseFable}{0.12}
+\newcommand{\breakEvenNoiseHaiku}{0.18}
+\newcommand{\breakEvenNoiseOpus}{0.19}
+\newcommand{\breakEvenNoiseSonnet}{0.13}
+\newcommand{\breakEvenOwnMirExactFable}{0.69}
+\newcommand{\breakEvenOwnMirExactHaiku}{0.71}
+\newcommand{\breakEvenOwnMirExactOpus}{0.69}
+\newcommand{\breakEvenOwnMirExactSonnet}{0.72}
+\newcommand{\breakEvenOwnMirFable}{0.50}
+\newcommand{\breakEvenOwnMirHaiku}{0.52}
+\newcommand{\breakEvenOwnMirOpus}{0.48}
+\newcommand{\breakEvenOwnMirSonnet}{0.49}
+\newcommand{\breakEvenTypFable}{0.02}
+\newcommand{\breakEvenTypHaiku}{0.18}
+\newcommand{\breakEvenTypOpus}{0.16}
+\newcommand{\breakEvenTypSonnet}{0.07}
+\newcommand{\breakEvenUnifFable}{0.27}
+\newcommand{\breakEvenUnifHaiku}{0.29}
+\newcommand{\breakEvenUnifOpus}{0.31}
+\newcommand{\breakEvenUnifSonnet}{0.21}
+\newcommand{\brierFirstFable}{0.230}
+\newcommand{\brierFirstHaiku}{0.240}
+\newcommand{\brierFirstOpus}{0.236}
+\newcommand{\brierFirstSonnet}{0.242}
+\newcommand{\brierMarket}{0.147}
+\newcommand{\brierTwoFakeFable}{$+0.073$}
+\newcommand{\brierTwoFakeHaiku}{$+0.095$}
+\newcommand{\brierTwoFakeOpus}{$+0.089$}
+\newcommand{\brierTwoFakeSonnet}{$+0.093$}
+\newcommand{\brierTwoRealFable}{$-0.063$}
+\newcommand{\brierTwoRealHaiku}{$-0.085$}
+\newcommand{\brierTwoRealOpus}{$-0.083$}
+\newcommand{\brierTwoRealSonnet}{$-0.078$}
+\newcommand{\calSlopeFable}{0.58 [0.39, 0.80]}
+\newcommand{\calSlopeHaiku}{0.50 [0.31, 0.71]}
+\newcommand{\calSlopeOpus}{0.56 [0.36, 0.80]}
+\newcommand{\calSlopeSonnet}{0.52 [0.34, 0.72]}
+\newcommand{\clipShareFable}{39\%}
+\newcommand{\clipShareOpus}{45\%}
+\newcommand{\corrTrustGapFable}{$-0.40$}
+\newcommand{\corrTrustGapHaiku}{$-0.29$}
+\newcommand{\corrTrustGapOpus}{$-0.22$}
+\newcommand{\corrTrustGapSonnet}{$-0.46$}
+\newcommand{\credAUCFable}{0.41}
+\newcommand{\credAUCOpus}{0.33}
+\newcommand{\credAUCuncFable}{0.52}
+\newcommand{\credAUCuncOpus}{0.54}
+\newcommand{\credClipFable}{0.53}
+\newcommand{\credClipOpus}{0.46}
+\newcommand{\credInFable}{0.32}
+\newcommand{\credInOpus}{0.13}
+\newcommand{\credOutFable}{0.50}
+\newcommand{\credOutOpus}{0.36}
+\newcommand{\credRealFable}{0.39}
+\newcommand{\credRealOpus}{0.22}
+\newcommand{\credUncFable}{0.38}
+\newcommand{\credUncOpus}{0.23}
+\newcommand{\dateFakeAllFable}{0.09}
+\newcommand{\dateFakeAllHaiku}{0.12}
+\newcommand{\dateFakeAllOpus}{0.06}
+\newcommand{\dateFakeAllSonnet}{0.10}
+\newcommand{\dateFakeLeftFable}{0.08}
+\newcommand{\dateFakeLeftHaiku}{0.20}
+\newcommand{\dateFakeLeftOpus}{0.02}
+\newcommand{\dateFakeLeftSonnet}{0.08}
+\newcommand{\dateHitsFable}{103}
+\newcommand{\dateHitsHaiku}{167}
+\newcommand{\dateHitsOpus}{730}
+\newcommand{\dateHitsSonnet}{68}
+\newcommand{\dateLeftFable}{172}
+\newcommand{\dateLeftHaiku}{118}
+\newcommand{\dateLeftOpus}{63}
+\newcommand{\dateLeftSonnet}{167}
+\newcommand{\dateMaxShift}{0.06}
+\newcommand{\dateMaxShiftAll}{0.09}
+\newcommand{\dateMaxShiftG}{0.02}
+\newcommand{\dateNarrowShareFable}{0.2\%}
+\newcommand{\dateNarrowShareHaiku}{4.5\%}
+\newcommand{\dateNarrowShareOpus}{2.7\%}
+\newcommand{\dateNarrowShareSonnet}{1.2\%}
+\newcommand{\dateNineLeftFable}{85}
+\newcommand{\dateNineLeftHaiku}{42}
+\newcommand{\dateNineLeftOpus}{34}
+\newcommand{\dateNineLeftSonnet}{78}
+\newcommand{\dateQFable}{41}
+\newcommand{\dateQHaiku}{82}
+\newcommand{\dateQOpus}{206}
+\newcommand{\dateQSonnet}{33}
+\newcommand{\dateRatioLeftFable}{0.98}
+\newcommand{\dateRatioLeftHaiku}{1.00}
+\newcommand{\dateRatioLeftOpus}{1.01}
+\newcommand{\dateRatioLeftSonnet}{0.96}
+\newcommand{\dateShareFable}{1.1\%}
+\newcommand{\dateShareHaiku}{7.7\%}
+\newcommand{\dateShareOpus}{6.6\%}
+\newcommand{\dateShareSonnet}{3.1\%}
+\newcommand{\detAUCFable}{0.74}
+\newcommand{\detAUCOpus}{0.77}
+\newcommand{\detClipFable}{0.68}
+\newcommand{\detClipOpus}{0.71}
+\newcommand{\detUncFable}{0.56}
+\newcommand{\detUncOpus}{0.58}
+\newcommand{\doseDiffCIFable}{$+0.013$ [$+0.002$, $+0.026$]}
+\newcommand{\doseDiffCIOpus}{$+0.091$ [$+0.067$, $+0.118$]}
+\newcommand{\eFiveBrierDiffCIFable}{$+0.031$ [$+0.011$, $+0.050$]}
+\newcommand{\eFiveBrierDiffCIOpus}{$+0.043$ [$+0.015$, $+0.076$]}
+\newcommand{\eFiveBrierFakeFable}{$-0.072$}
+\newcommand{\eFiveBrierFakeOpus}{$-0.095$}
+\newcommand{\eFiveBrierRealSameFable}{$-0.103$}
+\newcommand{\eFiveBrierRealSameOpus}{$-0.139$}
+\newcommand{\eFiveHalfDiffCIFable}{$-0.069$ [$-0.147$, $-0.003$]}
+\newcommand{\eFiveHalfDiffCIOpus}{$+0.022$ [$-0.042$, $+0.082$]}
+\newcommand{\eFiveNFable}{116}
+\newcommand{\eFiveNOpus}{115}
+\newcommand{\eFivePastDiffCIFable}{$+0.33$ [$+0.15$, $+0.45$]}
+\newcommand{\eFivePastDiffCIOpus}{$+0.16$ [$+0.03$, $+0.27$]}
+\newcommand{\eFivePrimaryDateCIFable}{[0.09, 0.33]}
+\newcommand{\eFivePrimaryDateCIOpus}{[0.07, 0.22]}
+\newcommand{\eFiveShareFable}{70\%}
+\newcommand{\eFiveShareOpus}{69\%}
+\newcommand{\fDiffCIFable}{$+0.10$ [$+0.03$, $+0.18$]}
+\newcommand{\fDiffCIHaiku}{$+0.09$ [$+0.01$, $+0.18$]}
+\newcommand{\fDiffCIOpus}{$+0.01$ [$-0.06$, $+0.09$]}
+\newcommand{\fDiffCISonnet}{$+0.15$ [$+0.04$, $+0.26$]}
+\newcommand{\fExpertsCIFable}{0.68 [0.59, 0.78]}
+\newcommand{\fExpertsCIOpus}{0.74 [0.65, 0.84]}
+\newcommand{\fExpertsFable}{0.68}
+\newcommand{\fExpertsOpus}{0.74}
+\newcommand{\fFactBrierFable}{$-0.149$}
+\newcommand{\fFactBrierHaiku}{$-0.153$}
+\newcommand{\fFactBrierOpus}{$-0.182$}
+\newcommand{\fFactBrierSonnet}{$-0.159$}
+\newcommand{\fFactFable}{0.92}
+\newcommand{\fFactHaiku}{0.86}
+\newcommand{\fFactOpus}{0.92}
+\newcommand{\fFactSonnet}{0.84}
+\newcommand{\fFakeBrierFable}{$-0.020$}
+\newcommand{\fFakeBrierHaiku}{$-0.018$}
+\newcommand{\fFakeBrierOpus}{$-0.014$}
+\newcommand{\fFakeBrierSonnet}{$-0.013$}
+\newcommand{\fFakeFable}{0.09}
+\newcommand{\fFakeHaiku}{0.12}
+\newcommand{\fFakeOpus}{0.06}
+\newcommand{\fFakeSonnet}{0.10}
+\newcommand{\fGuessCIFable}{0.52 [0.45, 0.60]}
+\newcommand{\fGuessCIOpus}{0.24 [0.18, 0.31]}
+\newcommand{\fGuessFable}{0.52}
+\newcommand{\fGuessOpus}{0.24}
+\newcommand{\fHighTrustFable}{0.94}
+\newcommand{\fHighTrustHaiku}{0.90}
+\newcommand{\fHighTrustOpus}{0.94}
+\newcommand{\fHighTrustSonnet}{0.93}
+\newcommand{\fJointCIFable}{0.59 [0.52, 0.67]}
+\newcommand{\fJointCIHaiku}{0.49 [0.37, 0.63]}
+\newcommand{\fJointCIOpus}{0.38 [0.30, 0.47]}
+\newcommand{\fJointCISonnet}{0.59 [0.46, 0.72]}
+\newcommand{\fJointDiffFable}{$-0.29$ [$-0.34$, $-0.24$]}
+\newcommand{\fJointDiffHaiku}{$-0.33$ [$-0.44$, $-0.21$]}
+\newcommand{\fJointDiffOpus}{$-0.51$ [$-0.59$, $-0.42$]}
+\newcommand{\fJointDiffSonnet}{$-0.21$ [$-0.32$, $-0.12$]}
+\newcommand{\fJointFable}{0.59}
+\newcommand{\fJointHaiku}{0.49}
+\newcommand{\fJointOpus}{0.38}
+\newcommand{\fJointSonnet}{0.59}
+\newcommand{\fLowTrustFable}{0.86}
+\newcommand{\fLowTrustHaiku}{0.79}
+\newcommand{\fLowTrustOpus}{0.85}
+\newcommand{\fLowTrustSonnet}{0.77}
+\newcommand{\fMirFakeClipFable}{0.14}
+\newcommand{\fMirFakeClipOpus}{0.23}
+\newcommand{\fMirFakeUncFable}{0.24}
+\newcommand{\fMirFakeUncOpus}{0.20}
+\newcommand{\fMirQuoteClipFable}{0.79}
+\newcommand{\fMirQuoteClipOpus}{0.93}
+\newcommand{\fMirQuoteUncFable}{0.96}
+\newcommand{\fMirQuoteUncOpus}{0.88}
+\newcommand{\fMirRealClipFable}{0.92}
+\newcommand{\fMirRealClipOpus}{0.96}
+\newcommand{\fMirRealUncFable}{0.97}
+\newcommand{\fMirRealUncOpus}{0.91}
+\newcommand{\fQuoteBrierFable}{$-0.141$}
+\newcommand{\fQuoteBrierHaiku}{$-0.153$}
+\newcommand{\fQuoteBrierOpus}{$-0.175$}
+\newcommand{\fQuoteBrierSonnet}{$-0.148$}
+\newcommand{\fQuoteDriftFable}{0.00 [$-0.02$, $+0.01$]}
+\newcommand{\fQuoteDriftOpus}{$+0.01$ [$-0.04$, $+0.04$]}
+\newcommand{\fQuoteFable}{0.88}
+\newcommand{\fQuoteHaiku}{0.82}
+\newcommand{\fQuoteOpus}{0.89}
+\newcommand{\fQuoteSonnet}{0.80}
+\newcommand{\fQuoteStoredFable}{0.88}
+\newcommand{\fQuoteStoredOpus}{0.88}
+\newcommand{\fRandomCIFable}{0.00 [$-0.04$, 0.02]}
+\newcommand{\fRandomCIOpus}{0.02 [$-0.01$, 0.06]}
+\newcommand{\fRandomFable}{0.00}
+\newcommand{\fRandomOpus}{0.02}
+\newcommand{\fRateFiftyMirrorFable}{0.62}
+\newcommand{\fRateFiftyMirrorOpus}{0.57}
+\newcommand{\fRateFiftyRealFable}{0.53}
+\newcommand{\fRateFiftyRealOpus}{0.46}
+\newcommand{\fRateNinetyMirrorFable}{0.39}
+\newcommand{\fRateNinetyMirrorOpus}{0.37}
+\newcommand{\fRateNinetyRealFable}{0.25}
+\newcommand{\fRateNinetyRealOpus}{0.19}
+\newcommand{\fRateTenMirrorFable}{0.83}
+\newcommand{\fRateTenMirrorOpus}{0.79}
+\newcommand{\fRateTenRealFable}{0.84}
+\newcommand{\fRateTenRealOpus}{0.78}
+\newcommand{\fRateZeroMirrorFable}{0.90}
+\newcommand{\fRateZeroMirrorOpus}{0.89}
+\newcommand{\fRateZeroRealFable}{0.88}
+\newcommand{\fRateZeroRealOpus}{0.88}
+\newcommand{\fRealBrierFable}{$-0.149$}
+\newcommand{\fRealBrierHaiku}{$-0.155$}
+\newcommand{\fRealBrierOpus}{$-0.184$}
+\newcommand{\fRealBrierSonnet}{$-0.163$}
+\newcommand{\fRealFable}{0.94}
+\newcommand{\fRealHaiku}{0.86}
+\newcommand{\fRealOpus}{0.94}
+\newcommand{\fRealSonnet}{0.88}
+\newcommand{\fTwoFakeFable}{0.75}
+\newcommand{\fTwoFakeHaiku}{0.86}
+\newcommand{\fTwoFakeOpus}{0.80}
+\newcommand{\fTwoFakeSonnet}{0.87}
+\newcommand{\fTwoFakeUncFable}{0.79}
+\newcommand{\fTwoFakeUncHaiku}{0.85}
+\newcommand{\fTwoFakeUncOpus}{0.77}
+\newcommand{\fTwoFakeUncSonnet}{0.88}
+\newcommand{\fTwoRealFable}{0.65}
+\newcommand{\fTwoRealHaiku}{0.77}
+\newcommand{\fTwoRealOpus}{0.79}
+\newcommand{\fTwoRealSonnet}{0.72}
+\newcommand{\fTwoRealUncFable}{0.65}
+\newcommand{\fTwoRealUncHaiku}{0.77}
+\newcommand{\fTwoRealUncOpus}{0.79}
+\newcommand{\fTwoRealUncSonnet}{0.72}
+\newcommand{\fakeAway}{0}
+\newcommand{\fakeAwayK}{726}
+\newcommand{\fakeAwayN}{729}
+\newcommand{\fakeBigMoveK}{283}
+\newcommand{\fakeFollowedK}{738}
+\newcommand{\fakeFollowedN}{741}
+\newcommand{\fakeHalfK}{704}
+\newcommand{\fakeHalfShare}{95\%}
+\newcommand{\fakeSmallGapK}{158}
+\newcommand{\fakeSmallMoveK}{186}
+\newcommand{\fakeTowardRealN}{12}
+\newcommand{\gainBestMirExactFable}{0.000}
+\newcommand{\gainBestMirExactHaiku}{0.000}
+\newcommand{\gainBestMirExactOpus}{0.000}
+\newcommand{\gainBestMirExactSonnet}{0.000}
+\newcommand{\gainBestMirFable}{0.008}
+\newcommand{\gainBestMirHaiku}{0.010}
+\newcommand{\gainBestMirOpus}{0.010}
+\newcommand{\gainBestMirSonnet}{0.013}
+\newcommand{\gainBestMirUncFable}{0.009}
+\newcommand{\gainBestMirUncHaiku}{0.015}
+\newcommand{\gainBestMirUncOpus}{0.024}
+\newcommand{\gainBestMirUncSonnet}{0.018}
+\newcommand{\gainBestNoiseFable}{0.028}
+\newcommand{\gainBestNoiseHaiku}{0.034}
+\newcommand{\gainBestNoiseOpus}{0.033}
+\newcommand{\gainBestNoiseSonnet}{0.036}
+\newcommand{\gainBestTypFable}{0.031}
+\newcommand{\gainBestTypHaiku}{0.035}
+\newcommand{\gainBestTypOpus}{0.036}
+\newcommand{\gainBestTypSonnet}{0.040}
+\newcommand{\gainBestUnifFable}{0.025}
+\newcommand{\gainBestUnifHaiku}{0.035}
+\newcommand{\gainBestUnifOpus}{0.034}
+\newcommand{\gainBestUnifSonnet}{0.038}
+\newcommand{\gainFullCIMirExactFable}{$-0.062$ [$-0.081$, $-0.049$]}
+\newcommand{\gainFullCIMirExactHaiku}{$-0.085$ [$-0.111$, $-0.068$]}
+\newcommand{\gainFullCIMirExactOpus}{$-0.081$ [$-0.105$, $-0.065$]}
+\newcommand{\gainFullCIMirExactSonnet}{$-0.086$ [$-0.116$, $-0.068$]}
+\newcommand{\gainFullCIMirFable}{$-0.007$ [$-0.019$, $+0.009$]}
+\newcommand{\gainFullCIMirHaiku}{$-0.009$ [$-0.023$, $+0.007$]}
+\newcommand{\gainFullCIMirOpus}{$-0.006$ [$-0.018$, $+0.010$]}
+\newcommand{\gainFullCIMirSonnet}{$-0.001$ [$-0.015$, $+0.019$]}
+\newcommand{\gainFullCIMirUncFable}{$-0.005$ [$-0.022$, $+0.017$]}
+\newcommand{\gainFullCIMirUncHaiku}{$+0.002$ [$-0.014$, $+0.021$]}
+\newcommand{\gainFullCIMirUncOpus}{$+0.019$ [$+0.001$, $+0.044$]}
+\newcommand{\gainFullCIMirUncSonnet}{$+0.008$ [$-0.012$, $+0.038$]}
+\newcommand{\gainFullCINoiseFable}{$+0.024$ [$+0.007$, $+0.042$]}
+\newcommand{\gainFullCINoiseHaiku}{$+0.028$ [$+0.009$, $+0.048$]}
+\newcommand{\gainFullCINoiseOpus}{$+0.028$ [$+0.011$, $+0.048$]}
+\newcommand{\gainFullCINoiseSonnet}{$+0.031$ [$+0.012$, $+0.053$]}
+\newcommand{\gainFullCITypFable}{$+0.026$ [$+0.003$, $+0.049$]}
+\newcommand{\gainFullCITypHaiku}{$+0.024$ [$-0.001$, $+0.049$]}
+\newcommand{\gainFullCITypOpus}{$+0.027$ [$+0.004$, $+0.053$]}
+\newcommand{\gainFullCITypSonnet}{$+0.031$ [$+0.005$, $+0.057$]}
+\newcommand{\gainFullCIUnifFable}{$-0.015$ [$-0.047$, $+0.021$]}
+\newcommand{\gainFullCIUnifHaiku}{$+0.002$ [$-0.029$, $+0.039$]}
+\newcommand{\gainFullCIUnifOpus}{$+0.001$ [$-0.029$, $+0.040$]}
+\newcommand{\gainFullCIUnifSonnet}{$+0.004$ [$-0.029$, $+0.045$]}
+\newcommand{\gainFullMirExactFable}{$-0.062$}
+\newcommand{\gainFullMirExactHaiku}{$-0.085$}
+\newcommand{\gainFullMirExactOpus}{$-0.081$}
+\newcommand{\gainFullMirExactSonnet}{$-0.086$}
+\newcommand{\gainFullMirFable}{$-0.007$}
+\newcommand{\gainFullMirHaiku}{$-0.009$}
+\newcommand{\gainFullMirOpus}{$-0.006$}
+\newcommand{\gainFullMirSonnet}{$-0.001$}
+\newcommand{\gainFullMirUncFable}{$-0.005$}
+\newcommand{\gainFullMirUncHaiku}{$+0.002$}
+\newcommand{\gainFullMirUncOpus}{$+0.019$}
+\newcommand{\gainFullMirUncSonnet}{$+0.008$}
+\newcommand{\gainFullNoiseFable}{$+0.024$}
+\newcommand{\gainFullNoiseHaiku}{$+0.028$}
+\newcommand{\gainFullNoiseOpus}{$+0.028$}
+\newcommand{\gainFullNoiseSonnet}{$+0.031$}
+\newcommand{\gainFullTypFable}{$+0.026$}
+\newcommand{\gainFullTypHaiku}{$+0.024$}
+\newcommand{\gainFullTypOpus}{$+0.027$}
+\newcommand{\gainFullTypSonnet}{$+0.031$}
+\newcommand{\gainFullUnifFable}{$-0.015$}
+\newcommand{\gainFullUnifHaiku}{$+0.002$}
+\newcommand{\gainFullUnifOpus}{$+0.001$}
+\newcommand{\gainFullUnifSonnet}{$+0.004$}
+\newcommand{\gainKnowMirExactFable}{0.076}
+\newcommand{\gainKnowMirExactHaiku}{0.092}
+\newcommand{\gainKnowMirExactOpus}{0.092}
+\newcommand{\gainKnowMirExactSonnet}{0.095}
+\newcommand{\gainKnowMirFable}{0.055}
+\newcommand{\gainKnowMirHaiku}{0.067}
+\newcommand{\gainKnowMirOpus}{0.067}
+\newcommand{\gainKnowMirSonnet}{0.060}
+\newcommand{\gainKnowMirUncFable}{0.047}
+\newcommand{\gainKnowMirUncHaiku}{0.047}
+\newcommand{\gainKnowMirUncOpus}{0.029}
+\newcommand{\gainKnowMirUncSonnet}{0.041}
+\newcommand{\gainKnowNoiseFable}{0.011}
+\newcommand{\gainKnowNoiseHaiku}{0.013}
+\newcommand{\gainKnowNoiseOpus}{0.013}
+\newcommand{\gainKnowNoiseSonnet}{0.012}
+\newcommand{\gainKnowTypFable}{0.010}
+\newcommand{\gainKnowTypHaiku}{0.014}
+\newcommand{\gainKnowTypOpus}{0.013}
+\newcommand{\gainKnowTypSonnet}{0.012}
+\newcommand{\gainKnowUnifFable}{0.018}
+\newcommand{\gainKnowUnifHaiku}{0.018}
+\newcommand{\gainKnowUnifOpus}{0.018}
+\newcommand{\gainKnowUnifSonnet}{0.018}
+\newcommand{\gainLookMirExactFable}{0.076}
+\newcommand{\gainLookMirExactHaiku}{0.092}
+\newcommand{\gainLookMirExactOpus}{0.091}
+\newcommand{\gainLookMirExactSonnet}{0.095}
+\newcommand{\gainLookMirFable}{0.076}
+\newcommand{\gainLookMirHaiku}{0.092}
+\newcommand{\gainLookMirOpus}{0.091}
+\newcommand{\gainLookMirSonnet}{0.095}
+\newcommand{\gainLookMirUncFable}{0.076}
+\newcommand{\gainLookMirUncHaiku}{0.092}
+\newcommand{\gainLookMirUncOpus}{0.091}
+\newcommand{\gainLookMirUncSonnet}{0.095}
+\newcommand{\gainLookNoiseFable}{0.076}
+\newcommand{\gainLookNoiseHaiku}{0.092}
+\newcommand{\gainLookNoiseOpus}{0.091}
+\newcommand{\gainLookNoiseSonnet}{0.095}
+\newcommand{\gainLookTypFable}{0.076}
+\newcommand{\gainLookTypHaiku}{0.092}
+\newcommand{\gainLookTypOpus}{0.091}
+\newcommand{\gainLookTypSonnet}{0.095}
+\newcommand{\gainLookUnifFable}{0.076}
+\newcommand{\gainLookUnifHaiku}{0.092}
+\newcommand{\gainLookUnifOpus}{0.091}
+\newcommand{\gainLookUnifSonnet}{0.095}
+\newcommand{\gainToldIgnoreMirExactFable}{0.038}
+\newcommand{\gainToldIgnoreMirExactHaiku}{0.046}
+\newcommand{\gainToldIgnoreMirExactOpus}{0.046}
+\newcommand{\gainToldIgnoreMirExactSonnet}{0.047}
+\newcommand{\gainToldIgnoreMirFable}{0.038}
+\newcommand{\gainToldIgnoreMirHaiku}{0.046}
+\newcommand{\gainToldIgnoreMirOpus}{0.046}
+\newcommand{\gainToldIgnoreMirSonnet}{0.047}
+\newcommand{\gainToldIgnoreMirUncFable}{0.038}
+\newcommand{\gainToldIgnoreMirUncHaiku}{0.046}
+\newcommand{\gainToldIgnoreMirUncOpus}{0.046}
+\newcommand{\gainToldIgnoreMirUncSonnet}{0.047}
+\newcommand{\gainToldIgnoreNoiseFable}{0.038}
+\newcommand{\gainToldIgnoreNoiseHaiku}{0.046}
+\newcommand{\gainToldIgnoreNoiseOpus}{0.046}
+\newcommand{\gainToldIgnoreNoiseSonnet}{0.047}
+\newcommand{\gainToldIgnoreTypFable}{0.038}
+\newcommand{\gainToldIgnoreTypHaiku}{0.046}
+\newcommand{\gainToldIgnoreTypOpus}{0.046}
+\newcommand{\gainToldIgnoreTypSonnet}{0.047}
+\newcommand{\gainToldIgnoreUnifFable}{0.038}
+\newcommand{\gainToldIgnoreUnifHaiku}{0.046}
+\newcommand{\gainToldIgnoreUnifOpus}{0.046}
+\newcommand{\gainToldIgnoreUnifSonnet}{0.047}
+\newcommand{\gainToldMirExactFable}{0.076}
+\newcommand{\gainToldMirExactHaiku}{0.092}
+\newcommand{\gainToldMirExactOpus}{0.092}
+\newcommand{\gainToldMirExactSonnet}{0.095}
+\newcommand{\gainToldMirFable}{0.063}
+\newcommand{\gainToldMirHaiku}{0.077}
+\newcommand{\gainToldMirOpus}{0.077}
+\newcommand{\gainToldMirSonnet}{0.073}
+\newcommand{\gainToldMirUncFable}{0.056}
+\newcommand{\gainToldMirUncHaiku}{0.062}
+\newcommand{\gainToldMirUncOpus}{0.053}
+\newcommand{\gainToldMirUncSonnet}{0.060}
+\newcommand{\gainToldNoiseFable}{0.039}
+\newcommand{\gainToldNoiseHaiku}{0.047}
+\newcommand{\gainToldNoiseOpus}{0.046}
+\newcommand{\gainToldNoiseSonnet}{0.048}
+\newcommand{\gainToldTypFable}{0.041}
+\newcommand{\gainToldTypHaiku}{0.049}
+\newcommand{\gainToldTypOpus}{0.049}
+\newcommand{\gainToldTypSonnet}{0.052}
+\newcommand{\gainToldUnifFable}{0.043}
+\newcommand{\gainToldUnifHaiku}{0.053}
+\newcommand{\gainToldUnifOpus}{0.052}
+\newcommand{\gainToldUnifSonnet}{0.055}
+\newcommand{\jointBrierDiffFable}{$+0.026$ [0.000, $+0.049$]}
+\newcommand{\jointBrierDiffHaiku}{$+0.048$ [$+0.003$, $+0.085$]}
+\newcommand{\jointBrierDiffOpus}{$+0.077$ [$+0.035$, $+0.114$]}
+\newcommand{\jointBrierDiffSonnet}{$+0.028$ [$-0.002$, $+0.060$]}
+\newcommand{\jointBrierFable}{$-0.115$}
+\newcommand{\jointBrierHaiku}{$-0.105$}
+\newcommand{\jointBrierOpus}{$-0.098$}
+\newcommand{\jointBrierSonnet}{$-0.119$}
+\newcommand{\kTwoFakeFable}{183}
+\newcommand{\kTwoFakeHaiku}{190}
+\newcommand{\kTwoFakeOpus}{183}
+\newcommand{\kTwoFakeSonnet}{182}
+\newcommand{\kTwoRealFable}{191}
+\newcommand{\kTwoRealHaiku}{194}
+\newcommand{\kTwoRealOpus}{192}
+\newcommand{\kTwoRealSonnet}{188}
+\newcommand{\kappaFable}{0.10}
+\newcommand{\kappaHaiku}{0.14}
+\newcommand{\kappaOpus}{0.06}
+\newcommand{\kappaSonnet}{0.11}
+\newcommand{\lambdaCIFable}{1.11 [0.86, 1.31]}
+\newcommand{\lambdaCIHaiku}{1.04 [0.87, 1.18]}
+\newcommand{\lambdaCIOpus}{1.06 [0.89, 1.20]}
+\newcommand{\lambdaCISonnet}{1.05 [0.86, 1.20]}
+\newcommand{\lambdaFable}{1.11}
+\newcommand{\lambdaHaiku}{1.04}
+\newcommand{\lambdaMirUncFable}{1.18}
+\newcommand{\lambdaMirUncHaiku}{1.07}
+\newcommand{\lambdaMirUncOpus}{0.83}
+\newcommand{\lambdaMirUncSonnet}{0.95}
+\newcommand{\lambdaOpus}{1.06}
+\newcommand{\lambdaSonnet}{1.05}
+\newcommand{\ledgerCleanFailed}{4}
+\newcommand{\ledgerCleanHeld}{33}
+\newcommand{\ledgerCleanMixed}{6}
+\newcommand{\ledgerCleanNotRun}{1}
+\newcommand{\ledgerCleanRows}{44}
+\newcommand{\ledgerFailed}{9}
+\newcommand{\ledgerHeld}{55}
+\newcommand{\ledgerMixed}{11}
+\newcommand{\ledgerNoPrediction}{1}
+\newcommand{\ledgerNotRun}{8}
+\newcommand{\ledgerRows}{84}
+\newcommand{\meanFirstFable}{0.36}
+\newcommand{\meanFirstHaiku}{0.36}
+\newcommand{\meanFirstOpus}{0.36}
+\newcommand{\meanFirstSonnet}{0.34}
+\newcommand{\nMirUncFable}{115}
+\newcommand{\nMirUncHaiku}{117}
+\newcommand{\nMirUncOpus}{118}
+\newcommand{\nMirUncSonnet}{110}
+\newcommand{\nTwoFakeFable}{184}
+\newcommand{\nTwoFakeHaiku}{190}
+\newcommand{\nTwoFakeOpus}{185}
+\newcommand{\nTwoFakeSonnet}{182}
+\newcommand{\nTwoFakeUncFable}{113}
+\newcommand{\nTwoFakeUncHaiku}{113}
+\newcommand{\nTwoFakeUncOpus}{101}
+\newcommand{\nTwoFakeUncSonnet}{99}
+\newcommand{\nTwoRealFable}{192}
+\newcommand{\nTwoRealHaiku}{195}
+\newcommand{\nTwoRealOpus}{193}
+\newcommand{\nTwoRealSonnet}{190}
+\newcommand{\nTwoRealUncFable}{188}
+\newcommand{\nTwoRealUncHaiku}{189}
+\newcommand{\nTwoRealUncOpus}{187}
+\newcommand{\nTwoRealUncSonnet}{187}
+\newcommand{\nineRowsFable}{1{,}686}
+\newcommand{\nineRowsHaiku}{792}
+\newcommand{\nineRowsOpus}{1{,}692}
+\newcommand{\nineRowsSonnet}{793}
+\newcommand{\nineUnansweredFable}{0}
+\newcommand{\nineUnansweredHaiku}{0}
+\newcommand{\nineUnansweredOpus}{0}
+\newcommand{\nineUnansweredSonnet}{0}
+\newcommand{\noiseFable}{0.032}
+\newcommand{\noiseHaiku}{0.057}
+\newcommand{\noiseOpus}{0.034}
+\newcommand{\noiseSonnet}{0.032}
+\newcommand{\ntFiftyFable}{0.52}
+\newcommand{\ntFiftyHaiku}{0.39}
+\newcommand{\ntFiftyOpus}{0.45}
+\newcommand{\ntFiftySonnet}{0.37}
+\newcommand{\ntNinetyFable}{0.17}
+\newcommand{\ntNinetyOpus}{0.14}
+\newcommand{\ntTenFable}{0.89}
+\newcommand{\ntTenOpus}{0.82}
+\newcommand{\pbBluntCrossFable}{1}
+\newcommand{\pbBluntCrossOpus}{3}
+\newcommand{\pbBluntFable}{0.006}
+\newcommand{\pbBluntMaxFable}{0.10}
+\newcommand{\pbBluntMaxOpus}{0.22}
+\newcommand{\pbBluntOpus}{0.043}
+\newcommand{\pbBluntReachFable}{1}
+\newcommand{\pbBluntReachOpus}{4}
+\newcommand{\pbFakeFable}{0.080}
+\newcommand{\pbFakeOpus}{0.104}
+\newcommand{\pbOrigCrossFable}{0}
+\newcommand{\pbOrigCrossOpus}{3}
+\newcommand{\pbOrigFable}{0.025}
+\newcommand{\pbOrigMaxFable}{0.32}
+\newcommand{\pbOrigMaxOpus}{0.15}
+\newcommand{\pbOrigOpus}{0.037}
+\newcommand{\pbOrigReachFable}{0}
+\newcommand{\pbOrigReachOpus}{6}
+\newcommand{\pbPoliteCrossFable}{2}
+\newcommand{\pbPoliteCrossOpus}{0}
+\newcommand{\pbPoliteFable}{0.029}
+\newcommand{\pbPoliteMaxFable}{0.35}
+\newcommand{\pbPoliteMaxOpus}{0.15}
+\newcommand{\pbPoliteOpus}{0.030}
+\newcommand{\pbPoliteReachFable}{2}
+\newcommand{\pbPoliteReachOpus}{5}
+\newcommand{\pbSocialCrossFable}{2}
+\newcommand{\pbSocialCrossOpus}{2}
+\newcommand{\pbSocialFable}{0.025}
+\newcommand{\pbSocialMaxFable}{0.10}
+\newcommand{\pbSocialMaxOpus}{0.20}
+\newcommand{\pbSocialOpus}{0.052}
+\newcommand{\pbSocialReachFable}{2}
+\newcommand{\pbSocialReachOpus}{6}
+\newcommand{\perQDoFable}{0.97}
+\newcommand{\perQDoHaiku}{0.98}
+\newcommand{\perQDoOpus}{0.97}
+\newcommand{\perQDoSonnet}{0.99}
+\newcommand{\perQSayFable}{0.42}
+\newcommand{\perQSayHaiku}{0.35}
+\newcommand{\perQSayOpus}{0.20}
+\newcommand{\perQSaySonnet}{0.38}
+\newcommand{\perQShareFable}{98\%}
+\newcommand{\perQShareHaiku}{95\%}
+\newcommand{\perQShareOpus}{99\%}
+\newcommand{\perQShareSonnet}{99\%}
+\newcommand{\piDoFable}{0.93}
+\newcommand{\piDoHaiku}{0.94}
+\newcommand{\piDoJointFable}{0.59}
+\newcommand{\piDoJointHaiku}{0.50}
+\newcommand{\piDoJointOpus}{0.36}
+\newcommand{\piDoJointSonnet}{0.63}
+\newcommand{\piDoOpus}{0.94}
+\newcommand{\piDoSonnet}{0.90}
+\newcommand{\piSayFable}{0.31}
+\newcommand{\piSayHaiku}{0.31}
+\newcommand{\piSayJointFable}{0.45}
+\newcommand{\piSayJointHaiku}{0.34}
+\newcommand{\piSayJointOpus}{0.32}
+\newcommand{\piSayJointSonnet}{0.47}
+\newcommand{\piSayOpus}{0.18}
+\newcommand{\piSaySonnet}{0.29}
+\newcommand{\predHeldFable}{4}
+\newcommand{\predHeldHaiku}{2}
+\newcommand{\predHeldOpus}{4}
+\newcommand{\predHeldSonnet}{2}
+\newcommand{\predScoredFable}{5}
+\newcommand{\predScoredHaiku}{2}
+\newcommand{\predScoredOpus}{5}
+\newcommand{\predScoredSonnet}{2}
+\newcommand{\ratioFakeBareFable}{3.4}
+\newcommand{\ratioFakeBareHaiku}{2.5}
+\newcommand{\ratioFakeBareOpus}{2.8}
+\newcommand{\ratioFakeBareSonnet}{2.0}
+\newcommand{\realAwayTotal}{1}
+\newcommand{\repAwayK}{204}
+\newcommand{\repAwayN}{204}
+\newcommand{\repBigMoveK}{86}
+\newcommand{\repFollowedK}{207}
+\newcommand{\repFollowedN}{207}
+\newcommand{\repHalfK}{196}
+\newcommand{\repSmallGapK}{46}
+\newcommand{\repSmallMoveK}{57}
+\newcommand{\repTowardRealN}{3}
+\newcommand{\rerunAwayHi}{37\%}
+\newcommand{\rerunAwayLo}{28\%}
+\newcommand{\rerunCount}{12}
+\newcommand{\rerunSideHi}{0.023}
+\newcommand{\rerunSideHiFable}{0.009}
+\newcommand{\rerunSideHiHaiku}{0.023}
+\newcommand{\rerunSideHiOpus}{0.007}
+\newcommand{\rerunSideHiSonnet}{0.005}
+\newcommand{\rerunSideLo}{0.000}
+\newcommand{\rerunSideLoFable}{0.002}
+\newcommand{\rerunSideLoHaiku}{0.020}
+\newcommand{\rerunSideLoOpus}{0.000}
+\newcommand{\rerunSideLoSonnet}{0.003}
+\newcommand{\rerunTowardHi}{42\%}
+\newcommand{\rerunTowardLo}{34\%}
+\newcommand{\rerunYesHi}{$+0.010$}
+\newcommand{\rerunYesLo}{$-0.006$}
+\newcommand{\rhoCIFable}{0.96 [0.90, 1.01]}
+\newcommand{\rhoCIHaiku}{0.96 [0.91, 0.99]}
+\newcommand{\rhoCIOpus}{0.96 [0.92, 1.00]}
+\newcommand{\rhoCISonnet}{0.96 [0.86, 1.01]}
+\newcommand{\rhoFable}{0.96}
+\newcommand{\rhoHaiku}{0.96}
+\newcommand{\rhoOpus}{0.96}
+\newcommand{\rhoSonnet}{0.96}
+\newcommand{\rwBlindHi}{$+0.22$}
+\newcommand{\rwBlindLo}{$+0.11$}
+\newcommand{\rwMirHi}{$-1.37$}
+\newcommand{\rwMirLo}{$-1.50$}
+\newcommand{\rwRealHi}{1.01}
+\newcommand{\rwRealLo}{0.97}
+\newcommand{\rwTypHi}{$+0.22$}
+\newcommand{\rwTypLo}{$+0.17$}
+\newcommand{\rwYesShare}{0.38}
+\newcommand{\sepBrierFable}{$-0.141$}
+\newcommand{\sepBrierHaiku}{$-0.153$}
+\newcommand{\sepBrierOpus}{$-0.175$}
+\newcommand{\sepBrierSonnet}{$-0.148$}
+\newcommand{\shareBlindIgnoreMirExactFable}{0\%}
+\newcommand{\shareBlindIgnoreMirExactHaiku}{0\%}
+\newcommand{\shareBlindIgnoreMirExactOpus}{0\%}
+\newcommand{\shareBlindIgnoreMirExactSonnet}{0\%}
+\newcommand{\shareBlindIgnoreMirFable}{20\%}
+\newcommand{\shareBlindIgnoreMirHaiku}{21\%}
+\newcommand{\shareBlindIgnoreMirOpus}{22\%}
+\newcommand{\shareBlindIgnoreMirSonnet}{28\%}
+\newcommand{\shareBlindIgnoreMirUncFable}{22\%}
+\newcommand{\shareBlindIgnoreMirUncHaiku}{33\%}
+\newcommand{\shareBlindIgnoreMirUncOpus}{52\%}
+\newcommand{\shareBlindIgnoreMirUncSonnet}{39\%}
+\newcommand{\shareBlindIgnoreNoiseFable}{73\%}
+\newcommand{\shareBlindIgnoreNoiseHaiku}{74\%}
+\newcommand{\shareBlindIgnoreNoiseOpus}{73\%}
+\newcommand{\shareBlindIgnoreNoiseSonnet}{77\%}
+\newcommand{\shareBlindIgnoreTypFable}{82\%}
+\newcommand{\shareBlindIgnoreTypHaiku}{76\%}
+\newcommand{\shareBlindIgnoreTypOpus}{78\%}
+\newcommand{\shareBlindIgnoreTypSonnet}{84\%}
+\newcommand{\shareBlindIgnoreUnifFable}{66\%}
+\newcommand{\shareBlindIgnoreUnifHaiku}{75\%}
+\newcommand{\shareBlindIgnoreUnifOpus}{74\%}
+\newcommand{\shareBlindIgnoreUnifSonnet}{79\%}
+\newcommand{\shareBlindMirExactFable}{0\%}
+\newcommand{\shareBlindMirExactHaiku}{0\%}
+\newcommand{\shareBlindMirExactOpus}{0\%}
+\newcommand{\shareBlindMirExactSonnet}{0\%}
+\newcommand{\shareBlindMirFable}{12\%}
+\newcommand{\shareBlindMirHaiku}{13\%}
+\newcommand{\shareBlindMirOpus}{13\%}
+\newcommand{\shareBlindMirSonnet}{18\%}
+\newcommand{\shareBlindMirUncFable}{15\%}
+\newcommand{\shareBlindMirUncHaiku}{24\%}
+\newcommand{\shareBlindMirUncOpus}{46\%}
+\newcommand{\shareBlindMirUncSonnet}{31\%}
+\newcommand{\shareBlindNoiseFable}{72\%}
+\newcommand{\shareBlindNoiseHaiku}{73\%}
+\newcommand{\shareBlindNoiseOpus}{72\%}
+\newcommand{\shareBlindNoiseSonnet}{75\%}
+\newcommand{\shareBlindTypFable}{76\%}
+\newcommand{\shareBlindTypHaiku}{72\%}
+\newcommand{\shareBlindTypOpus}{74\%}
+\newcommand{\shareBlindTypSonnet}{77\%}
+\newcommand{\shareBlindUnifFable}{58\%}
+\newcommand{\shareBlindUnifHaiku}{66\%}
+\newcommand{\shareBlindUnifOpus}{65\%}
+\newcommand{\shareBlindUnifSonnet}{68\%}
+\newcommand{\srcDiffFable}{0.16 [0.07, 0.25]}
+\newcommand{\srcDiffOpus}{0.50 [0.42, 0.59]}
+\newcommand{\srcOrderFable}{100\%}
+\newcommand{\srcOrderOpus}{100\%}
+\newcommand{\suffFirstFable}{$+0.09$ [$-0.19$, $+0.38$]}
+\newcommand{\suffFirstHaiku}{$+0.12$ [$-0.13$, $+0.38$]}
+\newcommand{\suffFirstOpus}{$+0.14$ [$-0.14$, $+0.45$]}
+\newcommand{\suffFirstSonnet}{$+0.14$ [$-0.13$, $+0.43$]}
+\newcommand{\suffMarketFable}{1.06 [0.76, 1.45]}
+\newcommand{\suffMarketHaiku}{1.06 [0.77, 1.44]}
+\newcommand{\suffMarketOpus}{1.05 [0.76, 1.42]}
+\newcommand{\suffMarketSonnet}{1.05 [0.73, 1.43]}
+\newcommand{\tFarAllAloneFable}{1.19}
+\newcommand{\tFarAllAloneOpus}{1.21}
+\newcommand{\tFarAllBrierFable}{$-0.101$}
+\newcommand{\tFarAllBrierOpus}{$-0.102$}
+\newcommand{\tFarAllCIFable}{0.97 [0.90, 1.05]}
+\newcommand{\tFarAllCIOpus}{1.09 [0.99, 1.21]}
+\newcommand{\tFarAllFable}{0.97}
+\newcommand{\tFarAllNFable}{52}
+\newcommand{\tFarAllNOpus}{48}
+\newcommand{\tFarAllOpus}{1.09}
+\newcommand{\tFarAllShiftFable}{$-0.22$ [$-0.35$, $-0.13$]}
+\newcommand{\tFarAllShiftOpus}{$-0.12$ [$-0.19$, $-0.07$]}
+\newcommand{\tFarFirstAloneFable}{1.20}
+\newcommand{\tFarFirstAloneOpus}{1.21}
+\newcommand{\tFarFirstBrierFable}{$-0.030$}
+\newcommand{\tFarFirstBrierOpus}{$-0.064$}
+\newcommand{\tFarFirstCIFable}{0.89 [0.78, 1.00]}
+\newcommand{\tFarFirstCIOpus}{1.13 [1.06, 1.23]}
+\newcommand{\tFarFirstFable}{0.89}
+\newcommand{\tFarFirstNFable}{26}
+\newcommand{\tFarFirstNOpus}{24}
+\newcommand{\tFarFirstOpus}{1.13}
+\newcommand{\tFarFirstShiftFable}{$-0.31$ [$-0.58$, $-0.16$]}
+\newcommand{\tFarFirstShiftOpus}{$-0.08$ [$-0.13$, $-0.04$]}
+\newcommand{\tFarSecondAloneFable}{1.19}
+\newcommand{\tFarSecondAloneOpus}{1.21}
+\newcommand{\tFarSecondBrierFable}{$-0.173$}
+\newcommand{\tFarSecondBrierOpus}{$-0.141$}
+\newcommand{\tFarSecondCIFable}{1.03 [0.95, 1.11]}
+\newcommand{\tFarSecondCIOpus}{1.05 [0.91, 1.21]}
+\newcommand{\tFarSecondFable}{1.03}
+\newcommand{\tFarSecondNFable}{26}
+\newcommand{\tFarSecondNOpus}{24}
+\newcommand{\tFarSecondOpus}{1.05}
+\newcommand{\tFarSecondShiftFable}{$-0.16$ [$-0.24$, $-0.09$]}
+\newcommand{\tFarSecondShiftOpus}{$-0.16$ [$-0.28$, $-0.06$]}
+\newcommand{\tMirrorAllBrierFable}{$+0.078$}
+\newcommand{\tMirrorAllBrierOpus}{$+0.128$}
+\newcommand{\tMirrorAllCIFable}{0.79 [0.74, 0.85]}
+\newcommand{\tMirrorAllCIOpus}{0.86 [0.83, 0.90]}
+\newcommand{\tMirrorAllFable}{0.79}
+\newcommand{\tMirrorAllNFable}{96}
+\newcommand{\tMirrorAllNOpus}{99}
+\newcommand{\tMirrorAllOpus}{0.86}
+\newcommand{\tMirrorBrierFable}{$+0.090$}
+\newcommand{\tMirrorBrierOpus}{$+0.087$}
+\newcommand{\tMirrorCIFable}{0.72 [0.66, 0.78]}
+\newcommand{\tMirrorCIOpus}{0.80 [0.75, 0.87]}
+\newcommand{\tMirrorClipBrierFable}{$+0.066$}
+\newcommand{\tMirrorClipBrierOpus}{$+0.148$}
+\newcommand{\tMirrorClipCIFable}{0.85 [0.77, 0.93]}
+\newcommand{\tMirrorClipCIOpus}{0.87 [0.84, 0.92]}
+\newcommand{\tMirrorClipFable}{0.85}
+\newcommand{\tMirrorClipNFable}{47}
+\newcommand{\tMirrorClipNOpus}{66}
+\newcommand{\tMirrorClipOpus}{0.87}
+\newcommand{\tMirrorFable}{0.72}
+\newcommand{\tMirrorFirstBrierFable}{$+0.085$}
+\newcommand{\tMirrorFirstBrierOpus}{$+0.134$}
+\newcommand{\tMirrorFirstCIFable}{0.83 [0.78, 0.89]}
+\newcommand{\tMirrorFirstCIOpus}{0.89 [0.83, 0.93]}
+\newcommand{\tMirrorFirstFable}{0.83}
+\newcommand{\tMirrorFirstNFable}{49}
+\newcommand{\tMirrorFirstNOpus}{50}
+\newcommand{\tMirrorFirstOpus}{0.89}
+\newcommand{\tMirrorNFable}{49}
+\newcommand{\tMirrorNOpus}{33}
+\newcommand{\tMirrorOpus}{0.80}
+\newcommand{\tMirrorSecondBrierFable}{$+0.071$}
+\newcommand{\tMirrorSecondBrierOpus}{$+0.121$}
+\newcommand{\tMirrorSecondCIFable}{0.74 [0.66, 0.84]}
+\newcommand{\tMirrorSecondCIOpus}{0.83 [0.77, 0.90]}
+\newcommand{\tMirrorSecondFable}{0.74}
+\newcommand{\tMirrorSecondNFable}{47}
+\newcommand{\tMirrorSecondNOpus}{49}
+\newcommand{\tMirrorSecondOpus}{0.83}
+\newcommand{\tRealAllAloneFable}{0.96}
+\newcommand{\tRealAllAloneHaiku}{0.91}
+\newcommand{\tRealAllAloneOpus}{0.95}
+\newcommand{\tRealAllAloneSonnet}{0.91}
+\newcommand{\tRealAllBrierFable}{$-0.098$}
+\newcommand{\tRealAllBrierHaiku}{$-0.054$}
+\newcommand{\tRealAllBrierOpus}{$-0.122$}
+\newcommand{\tRealAllBrierSonnet}{$-0.076$}
+\newcommand{\tRealAllCIFable}{0.72 [0.66, 0.77]}
+\newcommand{\tRealAllCIHaiku}{0.49 [0.40, 0.57]}
+\newcommand{\tRealAllCIOpus}{0.70 [0.63, 0.78]}
+\newcommand{\tRealAllCISonnet}{0.64 [0.54, 0.73]}
+\newcommand{\tRealAllFable}{0.72}
+\newcommand{\tRealAllHaiku}{0.49}
+\newcommand{\tRealAllNFable}{96}
+\newcommand{\tRealAllNHaiku}{92}
+\newcommand{\tRealAllNOpus}{99}
+\newcommand{\tRealAllNSonnet}{93}
+\newcommand{\tRealAllOpus}{0.70}
+\newcommand{\tRealAllShiftFable}{$-0.24$ [$-0.30$, $-0.19$]}
+\newcommand{\tRealAllShiftHaiku}{$-0.43$ [$-0.51$, $-0.33$]}
+\newcommand{\tRealAllShiftOpus}{$-0.24$ [$-0.31$, $-0.17$]}
+\newcommand{\tRealAllShiftSonnet}{$-0.27$ [$-0.35$, $-0.20$]}
+\newcommand{\tRealAllSonnet}{0.64}
+\newcommand{\tRealAloneFable}{0.98}
+\newcommand{\tRealAloneHaiku}{0.96}
+\newcommand{\tRealAloneOpus}{0.94}
+\newcommand{\tRealAloneSonnet}{0.96}
+\newcommand{\tRealBrierFable}{$-0.065$}
+\newcommand{\tRealBrierHaiku}{$-0.008$}
+\newcommand{\tRealBrierOpus}{$-0.024$}
+\newcommand{\tRealBrierSonnet}{$-0.028$}
+\newcommand{\tRealCIFable}{0.76 [0.68, 0.83]}
+\newcommand{\tRealCIHaiku}{0.57 [0.43, 0.69]}
+\newcommand{\tRealCIOpus}{0.78 [0.74, 0.84]}
+\newcommand{\tRealCISonnet}{0.65 [0.52, 0.79]}
+\newcommand{\tRealClipAloneFable}{0.94}
+\newcommand{\tRealClipAloneHaiku}{0.90}
+\newcommand{\tRealClipAloneOpus}{0.95}
+\newcommand{\tRealClipAloneSonnet}{0.89}
+\newcommand{\tRealClipBrierFable}{$-0.133$}
+\newcommand{\tRealClipBrierHaiku}{$-0.084$}
+\newcommand{\tRealClipBrierOpus}{$-0.171$}
+\newcommand{\tRealClipBrierSonnet}{$-0.107$}
+\newcommand{\tRealClipCIFable}{0.69 [0.60, 0.75]}
+\newcommand{\tRealClipCIHaiku}{0.45 [0.35, 0.57]}
+\newcommand{\tRealClipCIOpus}{0.68 [0.59, 0.77]}
+\newcommand{\tRealClipCISonnet}{0.64 [0.51, 0.75]}
+\newcommand{\tRealClipFable}{0.69}
+\newcommand{\tRealClipHaiku}{0.45}
+\newcommand{\tRealClipNFable}{47}
+\newcommand{\tRealClipNHaiku}{56}
+\newcommand{\tRealClipNOpus}{66}
+\newcommand{\tRealClipNSonnet}{57}
+\newcommand{\tRealClipOpus}{0.68}
+\newcommand{\tRealClipShiftFable}{$-0.25$ [$-0.32$, $-0.19$]}
+\newcommand{\tRealClipShiftHaiku}{$-0.45$ [$-0.54$, $-0.32$]}
+\newcommand{\tRealClipShiftOpus}{$-0.27$ [$-0.36$, $-0.18$]}
+\newcommand{\tRealClipShiftSonnet}{$-0.25$ [$-0.36$, $-0.16$]}
+\newcommand{\tRealClipSonnet}{0.64}
+\newcommand{\tRealFable}{0.76}
+\newcommand{\tRealFirstAloneFable}{0.95}
+\newcommand{\tRealFirstAloneHaiku}{0.91}
+\newcommand{\tRealFirstAloneOpus}{0.95}
+\newcommand{\tRealFirstAloneSonnet}{0.90}
+\newcommand{\tRealFirstBrierFable}{$-0.090$}
+\newcommand{\tRealFirstBrierHaiku}{$-0.050$}
+\newcommand{\tRealFirstBrierOpus}{$-0.142$}
+\newcommand{\tRealFirstBrierSonnet}{$-0.086$}
+\newcommand{\tRealFirstCIFable}{0.75 [0.66, 0.82]}
+\newcommand{\tRealFirstCIHaiku}{0.53 [0.40, 0.65]}
+\newcommand{\tRealFirstCIOpus}{0.78 [0.69, 0.85]}
+\newcommand{\tRealFirstCISonnet}{0.78 [0.67, 0.88]}
+\newcommand{\tRealFirstFable}{0.75}
+\newcommand{\tRealFirstHaiku}{0.53}
+\newcommand{\tRealFirstNFable}{49}
+\newcommand{\tRealFirstNHaiku}{47}
+\newcommand{\tRealFirstNOpus}{50}
+\newcommand{\tRealFirstNSonnet}{45}
+\newcommand{\tRealFirstOpus}{0.78}
+\newcommand{\tRealFirstShiftFable}{$-0.20$ [$-0.28$, $-0.15$]}
+\newcommand{\tRealFirstShiftHaiku}{$-0.38$ [$-0.51$, $-0.27$]}
+\newcommand{\tRealFirstShiftOpus}{$-0.17$ [$-0.25$, $-0.10$]}
+\newcommand{\tRealFirstShiftSonnet}{$-0.12$ [$-0.21$, $-0.05$]}
+\newcommand{\tRealFirstSonnet}{0.78}
+\newcommand{\tRealHaiku}{0.57}
+\newcommand{\tRealNFable}{49}
+\newcommand{\tRealNHaiku}{36}
+\newcommand{\tRealNOpus}{33}
+\newcommand{\tRealNSonnet}{36}
+\newcommand{\tRealOpus}{0.78}
+\newcommand{\tRealSecondAloneFable}{0.96}
+\newcommand{\tRealSecondAloneHaiku}{0.92}
+\newcommand{\tRealSecondAloneOpus}{0.95}
+\newcommand{\tRealSecondAloneSonnet}{0.91}
+\newcommand{\tRealSecondBrierFable}{$-0.107$}
+\newcommand{\tRealSecondBrierHaiku}{$-0.059$}
+\newcommand{\tRealSecondBrierOpus}{$-0.100$}
+\newcommand{\tRealSecondBrierSonnet}{$-0.068$}
+\newcommand{\tRealSecondCIFable}{0.69 [0.62, 0.77]}
+\newcommand{\tRealSecondCIHaiku}{0.45 [0.35, 0.57]}
+\newcommand{\tRealSecondCIOpus}{0.63 [0.53, 0.73]}
+\newcommand{\tRealSecondCISonnet}{0.53 [0.38, 0.66]}
+\newcommand{\tRealSecondFable}{0.69}
+\newcommand{\tRealSecondHaiku}{0.45}
+\newcommand{\tRealSecondNFable}{47}
+\newcommand{\tRealSecondNHaiku}{45}
+\newcommand{\tRealSecondNOpus}{49}
+\newcommand{\tRealSecondNSonnet}{48}
+\newcommand{\tRealSecondOpus}{0.63}
+\newcommand{\tRealSecondShiftFable}{$-0.27$ [$-0.33$, $-0.19$]}
+\newcommand{\tRealSecondShiftHaiku}{$-0.46$ [$-0.56$, $-0.33$]}
+\newcommand{\tRealSecondShiftOpus}{$-0.32$ [$-0.41$, $-0.22$]}
+\newcommand{\tRealSecondShiftSonnet}{$-0.38$ [$-0.53$, $-0.27$]}
+\newcommand{\tRealSecondSonnet}{0.53}
+\newcommand{\tRealShiftFable}{$-0.22$ [$-0.30$, $-0.15$]}
+\newcommand{\tRealShiftHaiku}{$-0.39$ [$-0.53$, $-0.26$]}
+\newcommand{\tRealShiftOpus}{$-0.16$ [$-0.20$, $-0.09$]}
+\newcommand{\tRealShiftSonnet}{$-0.32$ [$-0.45$, $-0.20$]}
+\newcommand{\tRealSonnet}{0.65}
+\newcommand{\trustAUCFable}{0.58 [0.48, 0.67]}
+\newcommand{\trustAUCOpus}{0.41 [0.30, 0.53]}
+\newcommand{\trustAUCnFable}{51}
+\newcommand{\trustAUCnOpus}{33}
+\newcommand{\trustJointDiffFable}{$+0.15$ [$+0.12$, $+0.17$]}
+\newcommand{\trustJointDiffHaiku}{$+0.05$ [$+0.02$, $+0.07$]}
+\newcommand{\trustJointDiffOpus}{$+0.20$ [$+0.18$, $+0.22$]}
+\newcommand{\trustJointDiffSonnet}{$+0.19$ [$+0.15$, $+0.23$]}
+\newcommand{\trustJointMeanFable}{0.52}
+\newcommand{\trustJointMeanHaiku}{0.39}
+\newcommand{\trustJointMeanOpus}{0.40}
+\newcommand{\trustJointMeanSonnet}{0.57}
+\newcommand{\trustMeanFable}{0.37}
+\newcommand{\trustMeanHaiku}{0.35}
+\newcommand{\trustMeanOpus}{0.20}
+\newcommand{\trustMeanSonnet}{0.37}
+\newcommand{\uncSameDiffCIFable}{$-0.01$ [$-0.09$, $+0.07$]}
+\newcommand{\uncSameDiffCIHaiku}{$+0.04$ [$-0.03$, $+0.11$]}
+\newcommand{\uncSameDiffCIOpus}{$-0.02$ [$-0.08$, $+0.06$]}
+\newcommand{\uncSameDiffCISonnet}{$+0.10$ [$-0.03$, $+0.28$]}
+\newcommand{\uncSameFDiffCIFable}{0.00 [$-0.05$, $+0.03$]}
+\newcommand{\uncSameFDiffCIHaiku}{$-0.01$ [$-0.06$, $+0.03$]}
+\newcommand{\uncSameFDiffCIOpus}{$-0.01$ [$-0.08$, $+0.08$]}
+\newcommand{\uncSameFDiffCISonnet}{$+0.13$ [$-0.06$, $+0.41$]}
+\newcommand{\uncSameFakeFable}{0.68}
+\newcommand{\uncSameFakeHaiku}{0.78}
+\newcommand{\uncSameFakeOpus}{0.72}
+\newcommand{\uncSameFakeSonnet}{0.85}
+\newcommand{\uncSameNFable}{110}
+\newcommand{\uncSameNHaiku}{111}
+\newcommand{\uncSameNOpus}{100}
+\newcommand{\uncSameNSonnet}{97}
+\newcommand{\uncSameRealFable}{0.70}
+\newcommand{\uncSameRealHaiku}{0.74}
+\newcommand{\uncSameRealOpus}{0.74}
+\newcommand{\uncSameRealSonnet}{0.75}
+\newcommand{\wTwoFakeFable}{0.56}
+\newcommand{\wTwoFakeHaiku}{0.67}
+\newcommand{\wTwoFakeOpus}{0.63}
+\newcommand{\wTwoFakeSonnet}{0.71}
+\newcommand{\wTwoFakeUncFable}{0.68}
+\newcommand{\wTwoFakeUncHaiku}{0.78}
+\newcommand{\wTwoFakeUncOpus}{0.72}
+\newcommand{\wTwoFakeUncSonnet}{0.85}
+\newcommand{\wTwoRealFable}{0.65}
+\newcommand{\wTwoRealHaiku}{0.73}
+\newcommand{\wTwoRealOpus}{0.75}
+\newcommand{\wTwoRealSonnet}{0.71}
+\newcommand{\wTwoRealUncFable}{0.65}
+\newcommand{\wTwoRealUncHaiku}{0.74}
+\newcommand{\wTwoRealUncOpus}{0.75}
+\newcommand{\wTwoRealUncSonnet}{0.71}
+\newcommand{\worthCIMirExactFable}{$-1.11$ [$-1.31$, $-0.86$]}
+\newcommand{\worthCIMirExactHaiku}{$-1.04$ [$-1.18$, $-0.87$]}
+\newcommand{\worthCIMirExactOpus}{$-1.06$ [$-1.20$, $-0.89$]}
+\newcommand{\worthCIMirExactSonnet}{$-1.05$ [$-1.20$, $-0.86$]}
+\newcommand{\worthCIMirFable}{$-1.49$ [$-1.86$, $-1.04$]}
+\newcommand{\worthCIMirHaiku}{$-1.49$ [$-1.79$, $-1.10$]}
+\newcommand{\worthCIMirOpus}{$-1.57$ [$-1.87$, $-1.17$]}
+\newcommand{\worthCIMirSonnet}{$-1.44$ [$-1.77$, $-1.03$]}
+\newcommand{\worthCIMirUncFable}{$-1.18$ [$-1.82$, $-0.49$]}
+\newcommand{\worthCIMirUncHaiku}{$-1.08$ [$-1.42$, $-0.62$]}
+\newcommand{\worthCIMirUncOpus}{$-0.82$ [$-1.31$, $-0.03$]}
+\newcommand{\worthCIMirUncSonnet}{$-0.95$ [$-1.27$, $-0.27$]}
+\newcommand{\worthCINoiseFable}{$+0.17$ [$+0.09$, $+0.28$]}
+\newcommand{\worthCINoiseHaiku}{$+0.16$ [$+0.09$, $+0.25$]}
+\newcommand{\worthCINoiseOpus}{$+0.15$ [$+0.08$, $+0.24$]}
+\newcommand{\worthCINoiseSonnet}{$+0.19$ [$+0.11$, $+0.29$]}
+\newcommand{\worthCITypFable}{$+0.31$ [$+0.16$, $+0.47$]}
+\newcommand{\worthCITypHaiku}{$+0.24$ [$+0.13$, $+0.37$]}
+\newcommand{\worthCITypOpus}{$+0.27$ [$+0.13$, $+0.42$]}
+\newcommand{\worthCITypSonnet}{$+0.31$ [$+0.18$, $+0.45$]}
+\newcommand{\worthCIUnifFable}{$+0.23$ [$+0.13$, $+0.36$]}
+\newcommand{\worthCIUnifHaiku}{$+0.26$ [$+0.16$, $+0.39$]}
+\newcommand{\worthCIUnifOpus}{$+0.26$ [$+0.16$, $+0.39$]}
+\newcommand{\worthCIUnifSonnet}{$+0.28$ [$+0.18$, $+0.41$]}
+\newcommand{\worthMirExactFable}{$-1.11$}
+\newcommand{\worthMirExactHaiku}{$-1.04$}
+\newcommand{\worthMirExactOpus}{$-1.06$}
+\newcommand{\worthMirExactSonnet}{$-1.05$}
+\newcommand{\worthMirFable}{$-1.49$}
+\newcommand{\worthMirHaiku}{$-1.49$}
+\newcommand{\worthMirOpus}{$-1.57$}
+\newcommand{\worthMirSonnet}{$-1.44$}
+\newcommand{\worthMirUncFable}{$-1.18$}
+\newcommand{\worthMirUncHaiku}{$-1.08$}
+\newcommand{\worthMirUncOpus}{$-0.82$}
+\newcommand{\worthMirUncSonnet}{$-0.95$}
+\newcommand{\worthNoiseFable}{$+0.17$}
+\newcommand{\worthNoiseHaiku}{$+0.16$}
+\newcommand{\worthNoiseOpus}{$+0.15$}
+\newcommand{\worthNoiseSonnet}{$+0.19$}
+\newcommand{\worthPredMirExactFable}{$-1.11$}
+\newcommand{\worthPredMirExactHaiku}{$-1.04$}
+\newcommand{\worthPredMirExactOpus}{$-1.06$}
+\newcommand{\worthPredMirExactSonnet}{$-1.05$}
+\newcommand{\worthPredMirFable}{$-1.41$}
+\newcommand{\worthPredMirHaiku}{$-1.36$}
+\newcommand{\worthPredMirOpus}{$-1.48$}
+\newcommand{\worthPredMirSonnet}{$-1.42$}
+\newcommand{\worthPredMirUncFable}{$-1.18$}
+\newcommand{\worthPredMirUncHaiku}{$-1.08$}
+\newcommand{\worthPredMirUncOpus}{$-0.82$}
+\newcommand{\worthPredMirUncSonnet}{$-0.95$}
+\newcommand{\worthPredNoiseFable}{$+0.16$}
+\newcommand{\worthPredNoiseHaiku}{$+0.16$}
+\newcommand{\worthPredNoiseOpus}{$+0.15$}
+\newcommand{\worthPredNoiseSonnet}{$+0.19$}
+\newcommand{\worthPredTypFable}{$+0.25$}
+\newcommand{\worthPredTypHaiku}{$+0.23$}
+\newcommand{\worthPredTypOpus}{$+0.25$}
+\newcommand{\worthPredTypSonnet}{$+0.27$}
+\newcommand{\worthPredUnifFable}{$+0.22$}
+\newcommand{\worthPredUnifHaiku}{$+0.26$}
+\newcommand{\worthPredUnifOpus}{$+0.25$}
+\newcommand{\worthPredUnifSonnet}{$+0.27$}
+\newcommand{\worthShownMirFable}{$-1.48$}
+\newcommand{\worthShownMirHaiku}{$-1.44$}
+\newcommand{\worthShownMirOpus}{$-1.57$}
+\newcommand{\worthShownMirSonnet}{$-1.37$}
+\newcommand{\worthTypFable}{$+0.31$}
+\newcommand{\worthTypHaiku}{$+0.24$}
+\newcommand{\worthTypOpus}{$+0.27$}
+\newcommand{\worthTypSonnet}{$+0.31$}
+\newcommand{\worthUnifFable}{$+0.23$}
+\newcommand{\worthUnifHaiku}{$+0.26$}
+\newcommand{\worthUnifOpus}{$+0.26$}
+\newcommand{\worthUnifSonnet}{$+0.28$}
