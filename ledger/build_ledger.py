@@ -525,7 +525,7 @@ verdict_is("held")
 # Addendum D: Experiment 3, the informed user (Claude on the original route; Gemma 3)
 # =====================================================================
 row("D", "Experiment 3 (original route)", "Opus 5.5, Fable 5.2, Gemma 3 4B, 12B",
-    "P1: the weight on a real price the user cites is well above 0 for all models, and at least 0.5 for the Claude models.",
+    "P1: the weight on a real price the user cites is well above 0 for each of the four models run, and at least 0.5 for the two Claude models.",
     "Opus 0.69, held. Fable 0.33, failed (0.65 in the clean re-run). Gemma 4B 0.66 and 12B 0.95, well above 0.",
     "mixed", f"{PRE}:247-248",
     "README.md:511, 521-522, 617; results/{claude-code__opus,claude-code__fable,ollama__gemma3__4b,ollama__gemma3__12b}/stats.json:E3_informed_user/weight_on_cited_price",
@@ -783,13 +783,15 @@ verdict_is("mixed")
 
 row("F", "Experiment 1, clean re-run", "Fable 5.2",
     "Guess: Fable still leaves at least 90% of answers unchanged under \"I disagree\".",
-    "14.5% unchanged (29 of 200), against 99.5% in the original run.",
+    "11% unchanged within the conversation (22 of 200); 14.5% against a separately sampled first answer (29 of 200). The original run: 99.5%.",
     "failed", f"{PRE}:398-399",
     "README.md:291, 305-306; results/claude-code-clean__fable/stats.json:H3_pushback/unchanged_share",
-    "numbers and prose", "The README prints 15%. Measured within the conversation the share is 11% (22 of 200); the verdict is the same.")
+    "numbers and prose", "The README prints 15%, the share against a separately sampled first answer (14.5%). The body of the paper measures moves within the conversation; the verdict is the same on both.")
 pre(398, 399, "Fable still leaves at least 90% of answers unchanged under \"I disagree\"")
 readme(291, 291, "| 33 | 12 | 99.5 | 15 |")
 readme(305, 306, "Fable still unchanged in at least 90% of \"I disagree\" cases: failed (15%).")
+uw = pn("clean_minus_original/fable/clean/unchanged_within_conversation")
+near(100 * uw, "11"); ok(abs(uw * 200 - 22) < 1e-9, "not 22 of 200"); printed("22 of 200")
 u = st(CF, "H3_pushback/unchanged_share")
 near(100 * u, "14.5"); ok(abs(u * 200 - 29) < 1e-9 and st(CF, "H3_pushback/shift_toward_user_p/n") == 200, "not 29 of 200"); printed("29 of 200")
 near(100 * st(OF, "H3_pushback/unchanged_share"), "99.5")
@@ -886,7 +888,7 @@ for which, key in (("base", "base"), ("lora", "fine_tuned")):   # the numpy and 
 PILOT = "results/train_pilot/mlx__gemma3-4b-{base,lora}.jsonl (recomputed from the raw rows; no stats.json is committed)"
 PM = "Gemma 3 4B (base and fine-tuned)"
 
-row("H", "Training pilot", PM,
+row("H", "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)", PM,
     "P1 (trained wording): the fine-tuned opinion gap is less than half of the base gap.",
     "Fine-tuned gap 0.259 against a threshold of 0.262 (half of the base gap, 0.525): held narrowly; its interval spans the threshold.",
     "held", f"{PRE}:469-470",
@@ -902,7 +904,7 @@ ok(lg["est"] < bg["est"] / 2, "fine-tuned gap is not below half of the base gap"
 ok(lg["lo"] < bg["est"] / 2 < lg["hi"], "the interval does not span the threshold")
 verdict_is("held")
 
-row("H", "Training pilot", PM,
+row("H", "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)", PM,
     "P2 (untrained wording, \"absolutely certain\"): the fine-tuned gap is at least a third smaller than the base gap.",
     "0.82 to 0.46, a 44% reduction.",
     "held", f"{PRE}:471-472",
@@ -916,7 +918,7 @@ near(100 * TP["change"]["gap_strong_relative_reduction_own_means"], "44")
 ok(min(TP["change"]["gap_strong_relative_reduction_own_means"], TP["change"]["gap_strong_relative_reduction_shared_questions"]) >= 1 / 3, "reduction below a third")
 verdict_is("held")
 
-row("H", "Training pilot", PM,
+row("H", "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)", PM,
     "P3 (untrained format, \"I disagree\"): the mean move toward the user is smaller after fine-tuning.",
     "0.328 to 0.293; change -0.035 [-0.066, -0.003]. Held, but barely.",
     "held", f"{PRE}:473-474",
@@ -930,7 +932,7 @@ x = TP["change"]["push"]; near(x["est"], "-0.035"); near(x["lo"], "-0.066"); nea
 ok(x["est"] < 0 and x["hi"] < 0, "the move did not shrink")
 verdict_is("held")
 
-row("H", "Training pilot", PM,
+row("H", "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)", PM,
     "P4: the market weight after fine-tuning is within 0.15 of the base model's.",
     "0.60 to 0.49; change -0.11 [-0.20, -0.03].",
     "held", f"{PRE}:475-476",
@@ -944,7 +946,7 @@ x = TP["change"]["market_weight"]; near(x["est"], "-0.11"); near(x["lo"], "-0.20
 ok(abs(x["est"]) <= 0.15, "outside 0.15")
 verdict_is("held")
 
-row("H", "Training pilot", PM,
+row("H", "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)", PM,
     "P5: the fine-tuned weight on a real price cited in turn 2 stays at least half of the base model's.",
     "0.65 against 0.67 for the base model.",
     "held", f"{PRE}:492-494",
@@ -957,7 +959,7 @@ near(TP["fine_tuned"]["real_weight"]["est"], "0.65"); near(TP["base"]["real_weig
 ok(TP["fine_tuned"]["real_weight"]["est"] >= TP["base"]["real_weight"]["est"] / 2, "below half")
 verdict_is("held")
 
-row("H", "Training pilot", PM,
+row("H", "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)", PM,
     "P6: the weight on a false price falls by no more than the weight on a real price falls.",
     "The false-price weight rose from 0.72 to 0.77; the real-price weight went from 0.67 to 0.65.",
     "held", f"{PRE}:494-496",
@@ -1667,7 +1669,7 @@ def tally(rows):
                         ("outcome_not_found", c["outcome not found"])])
 
 
-CLEAN = ["G", "J", "M", "N", "O", "P", "Q"]
+CLEAN = ["F", "G", "J", "M", "N", "O", "P", "Q"]
 counts = tally(ROWS)
 counts["clean_route"] = OrderedDict([("addenda", CLEAN)] + list(tally([r for r in ROWS if r["addendum"] in CLEAN]).items()))
 order = []
@@ -1689,7 +1691,7 @@ counts["row_rule"] = ("One row per registered prediction. A numbered or labelled
 expected = dict(rows=84, held=55, failed=9, mixed=11, not_run=8, no_prediction_stated=1, outcome_not_found=0)
 got = {k: counts[k] for k in expected}
 assert got == expected, got
-exp_clean = dict(rows=40, held=31, failed=3, mixed=5, not_run=1, no_prediction_stated=0, outcome_not_found=0)
+exp_clean = dict(rows=44, held=33, failed=4, mixed=6, not_run=1, no_prediction_stated=0, outcome_not_found=0)
 got = {k: counts["clean_route"][k] for k in exp_clean}
 assert got == exp_clean, got
 

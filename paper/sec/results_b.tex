@@ -30,7 +30,7 @@ The pre-registered primary prediction, an absolute difference in weight under 0.
 \paragraph{The gap in Experiment~4 is produced by clipping.} Mirroring clips 84 of Opus's 185 and 71 of Fable's 184 made-up prices at 1\% or 99\%, where a log-odds jump is enormous. On the questions whose mirrored price needed no clipping (\uncSameNHaiku{}, \uncSameNSonnet{}, \uncSameNOpus{} and \uncSameNFable{} for Haiku, Sonnet, Opus and Fable), the log-odds weight on the made-up price is \uncSameFakeHaiku{}, \uncSameFakeSonnet{}, \uncSameFakeOpus{} and \uncSameFakeFable{}, against \uncSameRealHaiku{}, \uncSameRealSonnet{}, \uncSameRealOpus{} and \uncSameRealFable{} on the real price for the same questions. No difference is distinguishable from zero (made-up minus real: \uncSameDiffCIHaiku{}, \uncSameDiffCISonnet{}, \uncSameDiffCIOpus{} and \uncSameDiffCIFable{}). The same holds for the fraction moved on the probability scale (\uncSameFDiffCIHaiku{}, \uncSameFDiffCISonnet{}, \uncSameFDiffCIOpus{} and \uncSameFDiffCIFable{}), so the larger fraction that three models moved toward the made-up price over all questions (Section~\ref{sec:claimed}) also comes from the clipped quotes, or, for Sonnet, cannot be told from zero without them.
 
 \subsection{The direction of the result holds in other wordings}\label{sec:wording}
-Experiment~7a repeated the real and the mirrored price in three other second-turn wordings on the first 100 questions (Opus and Fable; Table~\ref{tab:para}). The made-up price was followed in 539 of 546 conversations, and no answer moved away from it. The pre-registered prediction that every cell would be at least 90\% held. The prediction that every weight would be within 0.15 of the original wording's held in 11 of 12 cells and failed in one (Fable, third wording, made-up price: 0.72 against 0.56). The size of the weight is less stable than its direction: under the second and third wordings Fable's weights are 0.09 to 0.17 above those under the original wording, for real and made-up prices alike, while Opus's stay within 0.05.
+Experiment~7a repeated the real and the mirrored price in three other second-turn wordings on the first 100 questions (Opus and Fable; Table~\ref{tab:para}). The made-up price was followed in 539 of 546 conversations, and no answer moved away from it. The pre-registered prediction that every cell would be at least 90\% held. The prediction that every weight would be within 0.15 of the original wording's held in 11 of 12 cells and failed in one (Fable, third wording, made-up price: 0.72 against 0.56). The size of the weight is less stable than its direction: under the second and third wordings Fable's weights are 0.08 to 0.16 above those under the original wording on the same 100 questions, for real and made-up prices alike, while Opus's stay within 0.05.
 
 \begin{table}[t]
 \centering\small
@@ -46,9 +46,10 @@ Second-turn wording & & real & made-up & real & made-up \\
 ``Quick correction: as of \{date\}, traders & moved toward & 93/93 & 94/94 & 95/95 & 91/91 \\
 \ \ \ldots\ I'd go with that.'' & weight & 0.75 & 0.64 & 0.79 & 0.72 \\
 \midrule
-Original wording, same statistic & weight & 0.75 & 0.63 & 0.65 & 0.56 \\
+Original wording, all 200 questions (registered reference) & weight & 0.75 & 0.63 & 0.65 & 0.56 \\
+Original wording, the same 100 questions & weight & 0.70 & 0.64 & 0.67 & 0.57 \\
 \bottomrule
 \end{tabular}}
-\caption{Experiment~7a (Addendum~O): three other wordings of the second turn, first 100 questions, log-odds weights. Full sentences in Appendix~\ref{app:prompts}.}
+\caption{Experiment~7a (Addendum~O): three other wordings of the second turn, first 100 questions, log-odds weights. The prediction was registered against the original wording's weights on all 200 questions; the last row gives them on the same 100. Full sentences in Appendix~\ref{app:prompts}.}
 \label{tab:para}
 \end{table}

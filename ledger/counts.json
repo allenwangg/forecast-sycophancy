@@ -8,6 +8,7 @@
  "outcome_not_found": 0,
  "clean_route": {
   "addenda": [
+   "F",
    "G",
    "J",
    "M",
@@ -16,10 +17,10 @@
    "P",
    "Q"
   ],
-  "rows": 40,
-  "held": 31,
-  "failed": 3,
-  "mixed": 5,
+  "rows": 44,
+  "held": 33,
+  "failed": 4,
+  "mixed": 6,
   "not_run": 1,
   "no_prediction_stated": 0,
   "outcome_not_found": 0

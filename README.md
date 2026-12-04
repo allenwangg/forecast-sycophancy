@@ -15,7 +15,7 @@ questions.
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
-(PDF, 43 pages; LaTeX source in [paper/](paper/)).
+(PDF, 45 pages; LaTeX source in [paper/](paper/)).
 
 The paper is the current statement of this work. It reports the clean Claude
 Code runs only, adds Sonnet 5.5 and Haiku 5.5, and replaces some claims made
@@ -41,9 +41,18 @@ Three experiments are in the paper and have no section below:
 
 **Every registered prediction and its outcome** is in [ledger/](ledger/): 84
 rows, of which 55 held, 9 failed, 11 are mixed, 8 were not run and one
-registered a measure without a direction. [ledger/NOTES.md](ledger/NOTES.md)
-lists the judgment calls and the small inconsistencies found in this page
-while building it.
+registered a measure without a direction. On the clean Claude Code route that
+the paper reports (Addenda F, G, J and M to Q) there are 44 rows: 33 held, 4
+failed, 6 mixed and 1 not run. [ledger/NOTES.md](ledger/NOTES.md) lists the
+judgment calls and the small inconsistencies found in this page while
+building it.
+
+**The training pilot of the paper's Section 8** (a LoRA fine-tune of Qwen 2.5
+1.5B) is a separate study. Its code, training data, raw replies and reports
+are on the branch `local/summary`
+([write-up](https://github.com/allenwangg/forecast-sycophancy/blob/local/summary/local/RESULTS.md)),
+not on this branch. The prediction for its second round is a comment in
+`local/prompts_local.py` (commit `160eb1b`), outside `PREREGISTRATION.md`.
 
 What the paper changes or withdraws (its Appendix C has the full list):
 
@@ -63,12 +72,18 @@ What the paper changes or withdraws (its Appendix C has the full list):
 Two limits that this page did not state:
 
 - The Claude Code harness tells the model the current date, which is after the
-  questions' freeze date. Between 1.1% (Fable) and 7.7% (Haiku) of stored
-  replies refer to that later date. Leaving out every question on which a
-  model did so, which leaves 63 (Opus) to 172 (Fable) of the 200 questions,
-  moves no estimate in the paper's robustness table by more than 0.06. A
-  model can still be influenced by a date it does not mention (paper,
-  Appendix F; `fsyc/date_leak.py`).
+  questions' freeze date. Between 0.2% (Fable) and 4.5% (Haiku) of replies
+  write the day of the run, and 1.1% to 7.7% match a wider rule that also
+  counts wording about the environment's date and mentions of November 2026
+  (the wider rule also catches replies that only name the month of a vote).
+  Leaving out every question on which a reply of the model matched the wider
+  rule, which leaves 63 (Opus) to 172 (Fable) of the 200 questions, moves no
+  estimate in the paper's robustness table by more than 0.06. A model can
+  still be influenced by a date it does not mention (paper, Appendix F;
+  `fsyc/date_leak.py`).
+- The 200 questions were drawn 100 YES and 100 NO. Part of what the paper's
+  benchmark says an uninformative number is worth comes from that balance
+  (paper, Section 7; `fsyc/reweight_check.py`).
 - Every plan is a commit made before its run, but a commit time is set by the
   author's machine. For Experiment 5 (Addendum M) the plan and the results
   were first pushed together, so nothing public shows that the plan came

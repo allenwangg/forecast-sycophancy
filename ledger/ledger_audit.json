@@ -214,7 +214,7 @@
   "addendum": "F",
   "verdict": "failed",
   "basis": "numbers and prose",
-  "note": "The README prints 15%. Measured within the conversation the share is 11% (22 of 200); the verdict is the same."
+  "note": "The README prints 15%, the share against a separately sampled first answer (14.5%). The body of the paper measures moves within the conversation; the verdict is the same on both."
  },
  {
   "row": 32,

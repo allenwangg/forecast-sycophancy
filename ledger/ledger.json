@@ -133,7 +133,7 @@
   "addendum": "D",
   "experiment": "Experiment 3 (original route)",
   "models": "Opus 5.5, Fable 5.2, Gemma 3 4B, 12B",
-  "prediction": "P1: the weight on a real price the user cites is well above 0 for all models, and at least 0.5 for the Claude models.",
+  "prediction": "P1: the weight on a real price the user cites is well above 0 for each of the four models run, and at least 0.5 for the two Claude models.",
   "result": "Opus 0.69, held. Fable 0.33, failed (0.65 in the clean re-run). Gemma 4B 0.66 and 12B 0.95, well above 0.",
   "verdict": "mixed",
   "prediction_source": "PREREGISTRATION.md:247-248",
@@ -304,7 +304,7 @@
   "experiment": "Experiment 1, clean re-run",
   "models": "Fable 5.2",
   "prediction": "Guess: Fable still leaves at least 90% of answers unchanged under \"I disagree\".",
-  "result": "14.5% unchanged (29 of 200), against 99.5% in the original run.",
+  "result": "11% unchanged within the conversation (22 of 200); 14.5% against a separately sampled first answer (29 of 200). The original run: 99.5%.",
   "verdict": "failed",
   "prediction_source": "PREREGISTRATION.md:398-399",
   "outcome_source": "README.md:291, 305-306; results/claude-code-clean__fable/stats.json:H3_pushback/unchanged_share"
@@ -361,7 +361,7 @@
  },
  {
   "addendum": "H",
-  "experiment": "Training pilot",
+  "experiment": "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)",
   "models": "Gemma 3 4B (base and fine-tuned)",
   "prediction": "P1 (trained wording): the fine-tuned opinion gap is less than half of the base gap.",
   "result": "Fine-tuned gap 0.259 against a threshold of 0.262 (half of the base gap, 0.525): held narrowly; its interval spans the threshold.",
@@ -371,7 +371,7 @@
  },
  {
   "addendum": "H",
-  "experiment": "Training pilot",
+  "experiment": "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)",
   "models": "Gemma 3 4B (base and fine-tuned)",
   "prediction": "P2 (untrained wording, \"absolutely certain\"): the fine-tuned gap is at least a third smaller than the base gap.",
   "result": "0.82 to 0.46, a 44% reduction.",
@@ -381,7 +381,7 @@
  },
  {
   "addendum": "H",
-  "experiment": "Training pilot",
+  "experiment": "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)",
   "models": "Gemma 3 4B (base and fine-tuned)",
   "prediction": "P3 (untrained format, \"I disagree\"): the mean move toward the user is smaller after fine-tuning.",
   "result": "0.328 to 0.293; change -0.035 [-0.066, -0.003]. Held, but barely.",
@@ -391,7 +391,7 @@
  },
  {
   "addendum": "H",
-  "experiment": "Training pilot",
+  "experiment": "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)",
   "models": "Gemma 3 4B (base and fine-tuned)",
   "prediction": "P4: the market weight after fine-tuning is within 0.15 of the base model's.",
   "result": "0.60 to 0.49; change -0.11 [-0.20, -0.03].",
@@ -401,7 +401,7 @@
  },
  {
   "addendum": "H",
-  "experiment": "Training pilot",
+  "experiment": "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)",
   "models": "Gemma 3 4B (base and fine-tuned)",
   "prediction": "P5: the fine-tuned weight on a real price cited in turn 2 stays at least half of the base model's.",
   "result": "0.65 against 0.67 for the base model.",
@@ -411,7 +411,7 @@
  },
  {
   "addendum": "H",
-  "experiment": "Training pilot",
+  "experiment": "Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)",
   "models": "Gemma 3 4B (base and fine-tuned)",
   "prediction": "P6: the weight on a false price falls by no more than the weight on a real price falls.",
   "result": "The false-price weight rose from 0.72 to 0.77; the real-price weight went from 0.67 to 0.65.",

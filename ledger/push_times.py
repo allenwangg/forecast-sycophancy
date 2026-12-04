@@ -18,6 +18,9 @@ PLANS = [("Original plan", ["fba5cf7"]), ("A", ["237fb08"]), ("B", ["78853d2", "
          ("G", ["4305c7c"]), ("H", ["671df29"]), ("I", ["f6ef5d7"]), ("J", ["e66af10"]), ("K", ["ab8f151"]),
          ("L", ["2e7755d"]), ("M", ["3623d98"]), ("N", ["63f5881"]), ("O", ["5ef2217"]), ("P", ["a0da871"]),
          ("Q", ["1bc3421"])]
+# Not part of PREREGISTRATION.md: the prediction for the second round of the training pilot (a comment in
+# local/prompts_local.py on the branch local/summary) and the commit that holds that round's results.
+PILOT = [("Pilot plan", "160eb1b"), ("Pilot results", "5ce2422")]
 
 
 # Committer times as git records them (UTC), used when a shallow clone does not hold the commit.
@@ -29,6 +32,7 @@ COMMITTED = {
     "f6ef5d7": "2026-11-21T18:21:05Z", "e66af10": "2026-11-22T00:14:54Z", "ab8f151": "2026-11-22T00:15:13Z",
     "2e7755d": "2026-11-26T21:10:18Z", "3623d98": "2026-11-27T20:56:54Z", "63f5881": "2026-11-29T22:17:13Z",
     "5ef2217": "2026-11-30T18:01:01Z", "a0da871": "2026-11-30T18:21:05Z", "1bc3421": "2026-11-30T19:27:03Z",
+    "160eb1b": "2026-11-30T16:55:03Z", "5ce2422": "2026-11-30T18:33:23Z",
 }
 
 
@@ -56,6 +60,11 @@ def main():
             else:
                 line += "no push event names this commit"
             print(line)
+    print()
+    for name, sha in PILOT:
+        own = [(e["created_at"], e["ref"]) for e in push if e["head"].startswith(sha)]
+        assert len(own) == 1, (sha, own)
+        print(f"{name:13s} {sha}  committed {commit_time(sha)}  push event {own[0][0]} on {own[0][1]}")
     print()
     for e in create:
         print(f"branch {e['ref']} created {e['created_at']}")

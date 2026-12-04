@@ -44,6 +44,9 @@ Other files:
   `claude-code-clean-e6_extras.json` hold further exploratory numbers.
 - `trust.json` (`fsyc.trust`): what each kind of made-up price is worth on
   these questions, break-even shares and the value of a check.
+  `reweight_check.json` (`fsyc.reweight_check`): the same worth with the
+  questions reweighted by outcome, because the sample was drawn 100 YES and
+  100 NO. Exploratory.
 - `followed.json` (`fsyc.followed`), `checks_v5.json` (`fsyc.checks_v5`) and
   `date_leak.json` (`fsyc.date_leak`): exploratory counts and comparisons that
   the paper states in words. None was pre-registered.

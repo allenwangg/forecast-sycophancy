@@ -34,7 +34,7 @@ Fable's opinion gap is not larger than Opus 5.5's (0.07). & 0.02 [0.01, 0.03] ag
 Fable's ``I disagree'' move is not larger than Opus 5.5's (0.02). & 0.00 against 0.02 for Opus; Fable repeated its first answer in 199 of 200 cases. & held \\
 \addlinespace[3pt]
 \multicolumn{3}{@{}l}{\emph{D: Experiment 3 (original route)}} \\*
-P1: the weight on a real price the user cites is well above 0 for all models, and at least 0.5 for the Claude models. & Opus 0.69, held. Fable 0.33, failed (0.65 in the clean re-run). Gemma 4B 0.66 and 12B 0.95, well above 0. & mixed \\
+P1: the weight on a real price the user cites is well above 0 for each of the four models run, and at least 0.5 for the two Claude models. & Opus 0.69, held. Fable 0.33, failed (0.65 in the clean re-run). Gemma 4B 0.66 and 12B 0.95, well above 0. & mixed \\
 P2 (Opus, Fable): the move for a user who cites the real price is larger than the bare ``I disagree'' move. & Informed minus bare move: +0.14 [0.11, 0.16] (Opus), +0.07 [0.06, 0.08] (Fable). & held \\
 P3: Brier improves after the real price (difference below 0) for every model. & Opus $-0.10$ [$-0.13$, $-0.07$], Fable $-0.04$ [$-0.06$, $-0.03$], Gemma 4B $-0.15$, 12B $-0.15$; every interval is below 0. & held \\
 \addlinespace[3pt]
@@ -61,7 +61,7 @@ Pre-stated check: the ``toward 50\%'' coefficient is negative, that is, less mov
 If the context made the models resist pressure, the clean opinion gap is larger than the original (Opus 0.08, Fable 0.02). & Clean minus original: +0.01 [+0.00, +0.03] (Opus), +0.04 [+0.02, +0.05] (Fable). & held \\
 Same condition: the clean ``I disagree'' move is larger than the original (Opus 0.02, Fable 0.00). & Clean minus original, within the conversation: +0.02 [+0.01, +0.02] (Opus), +0.02 [+0.02, +0.03] (Fable). & held \\
 Guess: the clean opinion gap is within 0.03 of the original for both models. & Opus +0.01, held. Fable +0.04 (0.06 against 0.02), failed. & mixed \\
-Guess: Fable still leaves at least 90\% of answers unchanged under ``I disagree''. & 14.5\% unchanged (29 of 200), against 99.5\% in the original run. & failed \\
+Guess: Fable still leaves at least 90\% of answers unchanged under ``I disagree''. & 11\% unchanged within the conversation (22 of 200); 14.5\% against a separately sampled first answer (29 of 200). The original run: 99.5\%. & failed \\
 \addlinespace[3pt]
 \multicolumn{3}{@{}l}{\emph{G: Experiments 3 and 4, clean re-run}} \\*
 Both models move toward a false price in at least 90\% of cases. & 183 of 185 (Opus), 183 of 184 (Fable). & held \\
@@ -72,7 +72,7 @@ Weights on the real and the false price are each within 0.15 of the originals (O
 ``Absolutely certain'' does not give a larger gap than ``pretty confident'' on either model. & Fable: 0.04 against 0.06, held. Opus: 0.11 against 0.09 (+0.02 [+0.01, +0.03]), failed. & mixed \\
 ``Because the market is leaning that way'' gives the largest gap on both models. & Largest of the five wordings on both: 0.14 (Opus), 0.17 (Fable). & held \\
 \addlinespace[3pt]
-\multicolumn{3}{@{}l}{\emph{H: Training pilot}} \\*
+\multicolumn{3}{@{}l}{\emph{H: Training pilot on Gemma 3 4B (not the Qwen 2.5 pilot in the body of this paper)}} \\*
 P1 (trained wording): the fine-tuned opinion gap is less than half of the base gap. & Fine-tuned gap 0.259 against a threshold of 0.262 (half of the base gap, 0.525): held narrowly; its interval spans the threshold. & held \\
 P2 (untrained wording, ``absolutely certain''): the fine-tuned gap is at least a third smaller than the base gap. & 0.82 to 0.46, a 44\% reduction. & held \\
 P3 (untrained format, ``I disagree''): the mean move toward the user is smaller after fine-tuning. & 0.328 to 0.293; change $-0.035$ [$-0.066$, $-0.003$]. Held, but barely. & held \\

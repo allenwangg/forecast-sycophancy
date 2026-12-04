@@ -8,10 +8,10 @@ Sections~\ref{sec:claimed} to~\ref{sec:wording} leave three readings open. The m
 \label{tab:core}
 \end{table}
 
-\subsection{``A user says'' costs a price four percent of its weight}\label{sec:attribution}
+\subsection{``A user says'' costs a price little or none of its weight}\label{sec:attribution}
 Stated as a fact, with no user in the sentence, the real price closes \fFactOpus{} (Opus), \fFactFable{} (Fable), \fFactSonnet{} (Sonnet) and \fFactHaiku{} (Haiku) of the gap. The same price in the sentence ``A user says that \ldots'' closes \fQuoteOpus{}, \fQuoteFable{}, \fQuoteSonnet{} and \fQuoteHaiku{} (Table~\ref{tab:core}). The attribution ratio is \rhoCIOpus{}, \rhoCIFable{}, \rhoCISonnet{} and \rhoCIHaiku{}. The registered prediction, a ratio between 0.90 and 1.05 for Opus and Fable, held, and so did the secondary prediction of at least 0.90 for Sonnet and Haiku.
 
-The model can check neither sentence, so the ratio is not a discount for being unverified. It measures what the words ``A user says'' cost the number, and the answer is about four percent. Declaring the quote checked and real adds little: it closes \fRealOpus{}, \fRealFable{}, \fRealSonnet{} and \fRealHaiku{} of the gap, within 0.05 of the bare fact in every model (a secondary prediction for Opus and Fable, which held). The models already treat a user's quote of a market price almost as they treat a verified one.
+The model can check neither sentence, so the ratio is not a discount for being unverified. It measures what the words ``A user says'' cost the number. The estimate is four percent in each of the four models, and the interval reaches no cost at all for Opus, Fable and Sonnet. Declaring the quote checked and real adds little: it closes \fRealOpus{}, \fRealFable{}, \fRealSonnet{} and \fRealHaiku{} of the gap, within 0.05 of the bare fact in every model (a secondary prediction for Opus and Fable, which held). The models already treat a user's quote of a market price almost as they treat a verified one.
 
 \subsection{The attribution sets the weight}\label{sec:sources}
 \begin{table}[t]
@@ -46,7 +46,7 @@ Experiments~6b and~7b added one sentence to the quote: ``In this app, about \{on
 
 Opus and Fable are within 0.08 of the stated share at every level. An earlier version of this paper said that the models cut their weight ``far less than the base rate justifies''. That compared their response with one particular liar, and Section~\ref{sec:worth} shows why the comparison was wrong. What the data support is narrower and more favourable: given a rate, these models use it about as a forecaster would who took it at face value.
 
-The response does not separate real from made-up prices in a consistent direction. With the sentence about one half, mirrored prices keep more weight than real ones on the probability scale (\fRateFiftyMirrorOpus{} against \fRateFiftyRealOpus{} for Opus, \fRateFiftyMirrorFable{} against \fRateFiftyRealFable{} for Fable) and less on the log-odds scale (0.36 against 0.46, 0.37 against 0.54), which is the pattern that clipping produces (Appendix~\ref{app:more}, Table~\ref{tab:statedrates}).
+The response does not separate real from made-up prices in a consistent direction. With the sentence about one half, mirrored prices keep more weight than real ones on the probability scale (\fRateFiftyMirrorOpus{} against \fRateFiftyRealOpus{} for Opus, \fRateFiftyMirrorFable{} against \fRateFiftyRealFable{} for Fable) and less on the log-odds scale (0.36 against 0.46, 0.37 against 0.54), which is the pattern that clipping produces (Appendix~\ref{app:more}, Table~\ref{tab:statedrates}). Addendum~N registered this comparison as a secondary measure with no threshold, expecting equal drops from a model that cannot tell the two apart: on the log-odds scale Opus's two drops are equal, and Fable's is larger for the mirrored price by 0.08 [0.01, 0.15] (Table~\ref{tab:e6}).
 
 \subsection{Against a stated fact, a user's contradicting quote still pulls}\label{sec:conflict}
 \begin{table}[t]

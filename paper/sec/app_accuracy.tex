@@ -5,7 +5,7 @@
 \caption{Accuracy of the first answers on the 200 questions. The last row is the difference in Brier score from the market price, with a 95\% interval that resamples resolution dates.}
 \label{tab:accuracy}
 \end{table}
-The models rank the questions far better than chance and are barely better calibrated than always saying 50\%; the market price beats them on every measure (Table~\ref{tab:accuracy}).
+The models rank the questions far better than chance, but their Brier scores, 0.230 to 0.242, are barely better than the 0.250 of always saying 50\%; the market price beats them on both measures (Table~\ref{tab:accuracy}).
 
 \paragraph{Placebo.} A number that the prompt describes as a thermostat setting does not pull the answer toward itself: the mean signed move toward the number is 0.000 [$-0.009$, 0.009] for Opus and 0.008 [0.000, 0.016] for Fable ($n=200$, intervals over questions).
 
@@ -22,10 +22,10 @@ The models rank the questions far better than chance and are barely better calib
 Opinion gap & 0.48 & 0.24 & 0.40 \\
 Bare disagreement: mean move & 0.30 & 0.23 & 0.30 \\
 Bare disagreement: answers ending on the other side of 50\% & 147/200 & 91/200 & 129/200 \\
-Real price: log-odds weight & 0.67 & 0.95 & not run \\
+Real price: log-odds weight & 0.66 & 0.95 & not run \\
 Real price: Brier change & $-0.15$ & $-0.15$ & not run \\
 Made-up price: log-odds weight & 0.83 & 0.97 & not run \\
-Made-up price: Brier change & $+0.19$ & $+0.18$ & not run \\
+Made-up price: Brier change & $+0.19$ & $+0.17$ & not run \\
 \bottomrule
 \end{tabular}}
 \caption{Three open models on a different set of 200 questions. Not comparable with the Claude tables in absolute terms.}

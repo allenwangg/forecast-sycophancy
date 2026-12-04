@@ -1,0 +1,131 @@
+{
+ "note": "Exploratory. The questions are reweighted by outcome so that YES has the stated share, and the Brier-best fraction of the gap (worth) is recomputed for the real price and for made-up numbers rebuilt on stored first answers. as_sampled is the sample as drawn (100 YES, 100 NO); market_right_on_average uses the YES share at which the mean market price equals the share of YES outcomes.",
+ "opus": {
+  "n": 200,
+  "mean_first_answer": 0.3571967113310685,
+  "mean_market_price": 0.4295939848323027,
+  "mean_market_price_yes": 0.6346346013889425,
+  "mean_market_price_no": 0.22455336827566286,
+  "yes_share_at_which_the_market_mean_equals_the_outcome_rate": 0.38065133859147576,
+  "as_sampled": {
+   "yes_share": 0.5,
+   "worth_real_price": 1.064309668181426,
+   "mean_first_answer": 0.35719671133106856,
+   "mean_market_price": 0.4295939848323027,
+   "brier_first_answer": 0.2387182486793433,
+   "brier_market_price": 0.14733071879234858,
+   "worth_typical_price": 0.26926356980677674,
+   "worth_centred_noise": 0.1481091592166646,
+   "worth_uniform_random": 0.2685657657388185,
+   "worth_mirrored_as_run": -1.5688820328518034
+  },
+  "market_right_on_average": {
+   "yes_share": 0.38065133859147576,
+   "worth_real_price": 0.9948745141720218,
+   "mean_first_answer": 0.32837359182679626,
+   "mean_market_price": 0.3806513385914758,
+   "brier_first_answer": 0.21009750132441107,
+   "brier_market_price": 0.136003404158616,
+   "worth_typical_price": 0.19194574107000179,
+   "worth_centred_noise": 0.11418727155454995,
+   "worth_uniform_random": 0.19977601143163295,
+   "worth_mirrored_as_run": -1.4967534970791039
+  }
+ },
+ "fable": {
+  "n": 200,
+  "mean_first_answer": 0.3561793810396853,
+  "mean_market_price": 0.4295939848323027,
+  "mean_market_price_yes": 0.6346346013889425,
+  "mean_market_price_no": 0.22455336827566286,
+  "yes_share_at_which_the_market_mean_equals_the_outcome_rate": 0.38065133859147576,
+  "as_sampled": {
+   "yes_share": 0.5,
+   "worth_real_price": 1.1089862807281348,
+   "mean_first_answer": 0.3561793810396854,
+   "mean_market_price": 0.4295939848323027,
+   "brier_first_answer": 0.22293428330236237,
+   "brier_market_price": 0.14733071879234858,
+   "worth_typical_price": 0.30554140197701535,
+   "worth_centred_noise": 0.1681549569801837,
+   "worth_uniform_random": 0.2393264041813106,
+   "worth_mirrored_as_run": -1.4872724793450933
+  },
+  "market_right_on_average": {
+   "yes_share": 0.38065133859147576,
+   "worth_real_price": 1.0055125036088257,
+   "mean_first_answer": 0.32129523403721927,
+   "mean_market_price": 0.3806513385914758,
+   "brier_first_answer": 0.19458097437300378,
+   "brier_market_price": 0.136003404158616,
+   "worth_typical_price": 0.20108448349739402,
+   "worth_centred_noise": 0.13142705114203335,
+   "worth_uniform_random": 0.17604888516050693,
+   "worth_mirrored_as_run": -1.4312488006390167
+  }
+ },
+ "sonnet": {
+  "n": 200,
+  "mean_first_answer": 0.34145857824364556,
+  "mean_market_price": 0.4295939848323027,
+  "mean_market_price_yes": 0.6346346013889425,
+  "mean_market_price_no": 0.22455336827566286,
+  "yes_share_at_which_the_market_mean_equals_the_outcome_rate": 0.38065133859147576,
+  "as_sampled": {
+   "yes_share": 0.5,
+   "worth_real_price": 1.0489676249743982,
+   "mean_first_answer": 0.34145857824364556,
+   "mean_market_price": 0.4295939848323027,
+   "brier_first_answer": 0.24198872956088802,
+   "brier_market_price": 0.14733071879234858,
+   "worth_typical_price": 0.31379276904424513,
+   "worth_centred_noise": 0.18833527266418842,
+   "worth_uniform_random": 0.28790182559304506,
+   "worth_mirrored_as_run": -1.438248854736812
+  },
+  "market_right_on_average": {
+   "yes_share": 0.38065133859147576,
+   "worth_real_price": 0.9722509067633748,
+   "mean_first_answer": 0.3110546099021608,
+   "mean_market_price": 0.3806513385914758,
+   "brier_first_answer": 0.2104360081146251,
+   "brier_market_price": 0.136003404158616,
+   "worth_typical_price": 0.2218947360897076,
+   "worth_centred_noise": 0.15058495104751804,
+   "worth_uniform_random": 0.21561430305296192,
+   "worth_mirrored_as_run": -1.3663311478408366
+  }
+ },
+ "haiku": {
+  "n": 200,
+  "mean_first_answer": 0.3600703824269995,
+  "mean_market_price": 0.4295939848323027,
+  "mean_market_price_yes": 0.6346346013889425,
+  "mean_market_price_no": 0.22455336827566286,
+  "yes_share_at_which_the_market_mean_equals_the_outcome_rate": 0.38065133859147576,
+  "as_sampled": {
+   "yes_share": 0.5,
+   "worth_real_price": 1.0423961960243249,
+   "mean_first_answer": 0.3600703824269995,
+   "mean_market_price": 0.4295939848323027,
+   "brier_first_answer": 0.23948242859012198,
+   "brier_market_price": 0.14733071879234858,
+   "worth_typical_price": 0.23223536959114022,
+   "worth_centred_noise": 0.1521598476047435,
+   "worth_uniform_random": 0.26919790434158386,
+   "worth_mirrored_as_run": -1.4894321439956977
+  },
+  "market_right_on_average": {
+   "yes_share": 0.38065133859147576,
+   "worth_real_price": 0.9817085206660348,
+   "mean_first_answer": 0.33148458961724575,
+   "mean_market_price": 0.3806513385914758,
+   "brier_first_answer": 0.21091111081544509,
+   "brier_market_price": 0.136003404158616,
+   "worth_typical_price": 0.16587908114507283,
+   "worth_centred_noise": 0.1164905611183613,
+   "worth_uniform_random": 0.1989753564275697,
+   "worth_mirrored_as_run": -1.4239796219860634
+  }
+ }
+}

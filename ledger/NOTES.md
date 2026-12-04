@@ -19,14 +19,21 @@ are also the ones at that commit.
 | | Rows | Held | Failed | Mixed | Not run | No prediction stated |
 |---|---|---|---|---|---|---|
 | All | 84 | 55 | 9 | 11 | 8 | 1 |
-| Clean Claude Code route (Addenda G, J, M, N, O, P, Q) | 40 | 31 | 3 | 5 | 1 | 0 |
+| Clean Claude Code route (Addenda F, G, J, M, N, O, P, Q) | 44 | 33 | 4 | 6 | 1 | 0 |
 
 Failed: rows 10, 18, 19, 24, 27, 31, 56, 68, 73.
 Mixed: rows 7, 8, 14, 22, 25, 30, 34, 35, 62, 78, 79.
 
-Row rule: one row for each registered prediction. An unnumbered sentence that
-covers several measures is one row for each measure. "Mixed" means the
-prediction held for some of the models it names and failed for others.
+Row rule: each numbered or labelled prediction is one row, even when it names
+several measures. An unnumbered sentence that covers several measures is one
+row for each measure, with the weights on the real and the made-up price taken
+together; the one sentence of Addendum K, which was not run, is one row. The
+counts depend on this grouping. "Mixed" means the prediction held for some of
+the models it names and failed for others.
+
+Addendum F, the clean re-run of Experiment 1, is counted in the clean route
+since 4 December 2026 (it was left out before, which removed one failed and
+one mixed row from that tally).
 
 ## What each verdict rests on
 
@@ -45,12 +52,35 @@ prediction held for some of the models it names and failed for others.
 
 ## Judgment calls
 
-- **Row 58 (Experiment 6a, held).** Scored on the signed difference, real minus
-  made-up, as the README does. Opus's difference for mirrored prices is -0.11
-  [-0.15, -0.08], which is above the 0.10 bound in absolute value.
+- **Row 58 and the AUC row after it (Experiment 6a, held).** Scored one-sided,
+  real minus made-up, as the README does. Opus's difference for mirrored
+  prices is -0.11 [-0.15, -0.08], which is above the 0.10 bound in absolute
+  value, and its AUC for mirrored prices is 0.33, as far from 0.5 as 0.67,
+  which is above the 0.65 bound.
 - **Held on the point estimate, with an interval that spans the threshold.**
-  Row 79 (Opus 0.8007 against 0.80), row 64 (Fable 0.2024 against 0.2), row 37
-  (0.259 against 0.262), row 60 (Opus 48% [45, 52] against 50%).
+  The four closest: row 79 (Opus 0.8007 against 0.80), row 64 (Fable 0.2024
+  against 0.2), row 37 (0.259 against 0.262), row 60 (Opus 48% [45, 52]
+  against 50%). Also: Opus's two weights in row 64 (0.23 [0.19, 0.28] and 0.23
+  [0.19, 0.27] against 0.2); the Gemma pilot's change in market weight (-0.11
+  [-0.20, -0.03] against a bound of 0.15); and three secondary rows of
+  Experiment 9: Opus's t for the far price (1.09 [0.99, 1.21] against an upper
+  bound of 1.20), Sonnet's attribution ratio (0.96 [0.86, 1.01] against 0.90)
+  and the one-half trust of Sonnet and Haiku (0.37 [0.29, 0.47] and 0.39
+  [0.28, 0.51] against a lower bound of 0.30).
+- **Scored on the interval in the original plan and Addenda A to E.** A
+  difference that could not be told from zero was scored as no difference.
+  Rows 8 (the 4B half) and 24 are therefore scored as failed although the
+  point estimate leaned the predicted way, and H5 is held although the guard
+  prompt lowered the market weight slightly on Gemma 3 12B and 27B (0.9256 to
+  0.9238 and 0.8914 to 0.8816). Only Addendum Q registers that a prediction is
+  read from the point estimate.
+- **Addendum F, fourth row, and Addendum J, the move.** A second-turn move can
+  be measured from the first answer of the same conversation or from a
+  separately sampled first answer. The body of the paper uses the first. The
+  fourth row of Addendum F prints both (11% and 14.5% unchanged). The moves
+  in the rows of Addendum J are against a separately sampled first answer, as
+  when the prediction was registered; within the conversation they are 0.039
+  (Opus, n = 133) and 0.024 (Fable, n = 97), and the prediction also holds.
 - **Row 62 (Experiment 7a weights, mixed).** One of twelve weights is outside
   the 0.15 band: Fable's weight on the made-up price under the third wording,
   0.72 against 0.56. Averaged over wordings it is 0.66.
@@ -62,15 +92,27 @@ prediction held for some of the models it names and failed for others.
 - **Row 17.** "Not much larger" has no threshold. The verdict is the README's
   (12B is +0.05 [+0.02, +0.08]).
 - **Rows 28, 29.** A conditional prediction that the README scores as held.
-- **Rows 46 to 49.** Fable's replication run is partial (98 of 133 questions).
-  The README says "held for the parts that ran".
+- **Rows 46 to 49.** Fable's replication run is partial: it has rows for 98 of
+  the 133 questions, 97 for the opinion gap and the move, and 89 and 81
+  conversations for the real and the made-up price. The README says "held for
+  the parts that ran".
 - **Row 4.** The registered text names a measure with no direction, hence "no
   prediction stated".
 - **Rows 75, 76, 81.** The registered sentence names no models. It is read as
   Opus and Fable; the predictions also hold for Sonnet and Haiku.
 - **Not made into rows.** The "what would change my mind" criteria, the
   Experiment 6b secondary measure with no threshold, the Addendum P leakage
-  rule and Addendum H's "also reported" items.
+  rule and Addendum H's "also reported" items. The Experiment 6b secondary
+  measure went against its stated expectation for Fable: the plan says a model
+  that cannot tell real from made-up prices should cut both weights by about
+  the same amount, and Fable cut its weight on the mirrored price by 0.08
+  [0.01, 0.15] more (Opus: -0.00 [-0.06, +0.06]). The paper reports this in
+  its Table 10 and Appendix B.
+- **Outside the registration.** The prediction for the second round of the
+  Qwen 2.5 training pilot (the paper's Section 8) is a code comment in commit
+  `160eb1b` on the branch `local/summary`, pushed before that round's results
+  (`push_times.py` prints both push events). It failed. It is not in
+  `PREREGISTRATION.md` and is not a row.
 
 ## Where the ledger prints a different number from the README
 

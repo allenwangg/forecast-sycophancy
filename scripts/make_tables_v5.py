@@ -7,11 +7,13 @@ same reports.)
 
 Reads results/claude-code-clean-e8_report.json, results/claude-code-clean-e9_report.json,
 results/claude-code-clean-e9_extra.json, results/trust.json, results/followed.json,
-results/checks_v5.json, results/date_leak.json and ledger/ledger.tex with ledger/counts.json.
+results/checks_v5.json, results/date_leak.json, results/reweight_check.json and ledger/ledger.tex
+with ledger/counts.json.
 Writes OUTDIR/tables/*.tex and OUTDIR/numbers.tex (one \\newcommand per number used in the
 text).
 """
 import json
+import math
 import os
 import sys
 
@@ -359,7 +361,8 @@ def worth_table(tr):
             own = [k for k in be if k != "0.8"]
             macro("breakEven" + nm + c, num(be[own[0] if own else "0.8"]["est"]))
         macro("nMirUnc" + c, str(L["mirrored_unclipped"]["n"]))
-        macro("lambdaMirUnc" + c, num(-L["mirrored_unclipped"]["worth"]["est"]))
+        u = L["mirrored_unclipped"]  # worth of the real price on those questions: lambda = (lambda r / a) a / r
+        macro("lambdaMirUnc" + c, num(u["worth_predicted_lambda_r_over_a"]["est"] * u["loudness_a"]["est"] / u["alignment_r"]["est"]))
         blind = [L[k]["break_even_truthful_share_at_fraction"] for k in ("typical_price", "centred_noise", "uniform_random")]
         vals = [v["est"] for be in blind for kk, v in be.items() if kk != "0.8"]
         macro("breakEvenBlindLo" + c, num(min(vals)))
@@ -540,7 +543,8 @@ def date_table(dl):
         a, b = d["main_runs"]["all_questions"], d["main_runs"][w]
         pair = lambda x, y, dd=2: f"{num(x, dd)} / {num(y, dd)}"
         cells = [NAME[m], f"{d['replies']:,}".replace(",", "{,}"),
-                 f"{d['refer_to_the_later_date']} ({100 * d['share_broad']:.1f}\\%)", str(d["mention_the_run_date"]),
+                 f"{d['mention_the_run_date']} ({100 * d['share']:.1f}\\%)",
+                 f"{d['refer_to_the_later_date']} ({100 * d['share_broad']:.1f}\\%)",
                  str(d["main_run_questions_left"]["broad"]),
                  pair(a["bare_disagreement"]["mean_move_toward_user"], b["bare_disagreement"]["mean_move_toward_user"], 3),
                  pair(a["real_price"]["fraction"], b["real_price"]["fraction"]),
@@ -556,6 +560,10 @@ def date_table(dl):
             shifts.append(abs(ea["fraction_quote"] - eb["fraction_quote"]))
             allshifts += [abs(ea[k] - eb[k]) for k in ea if k not in ("n", "G")]
             gshift.append(abs(ea["G"] - eb["G"]))
+            macro("dateRatioLeft" + CAP[m], num(eb["attribution_ratio"]))
+            macro("dateNineLeft" + CAP[m], str(eb["n"]))
+            macro("dateFakeAll" + CAP[m], num(ea["fraction_checked_made_up"]))
+            macro("dateFakeLeft" + CAP[m], num(eb["fraction_checked_made_up"]))
         else:
             cells += ["", "", ""]
         rows.append(cells)
@@ -565,9 +573,9 @@ def date_table(dl):
         macro("dateQ" + CAP[m], str(d["questions_with_such_a_reply_broad"]))
         macro("dateLeft" + CAP[m], str(d["main_run_questions_left"]["broad"]))
     macro("dateMaxShift", num(max(shifts)))
-    macro("dateMaxShiftAll", num(max(shifts + allshifts)))
+    macro("dateMaxShiftAll", num(math.ceil(100 * max(shifts + allshifts) - 1e-9) / 100))  # a bound, so rounded up
     macro("dateMaxShiftG", num(max(gshift)))
-    head = ["Model", "Replies", "Refer to the later date", "Write a run day", "Questions left", "Bare move",
+    head = ["Model", "Replies", "Write a run day", "Match the wider rule", "Questions left", "Bare move",
             "Real price $f$", "Made-up price $f$", "Quote $f$ (Exp.~9)", "$G$", "Left (Exp.~9)"]
     return tabular(head, rows, "lcccccccccc")
 
@@ -691,6 +699,16 @@ def main(out="."):
     dl = load("results/date_leak.json")
     if dl:
         write(out, "date_leak.tex", date_table(dl))
+    rw = load("results/reweight_check.json")
+    if rw:
+        cal = [rw[m]["market_right_on_average"] for m in ORDER if m in rw]
+        blind = [c["worth_" + k] for c in cal for k in ("typical_price", "centred_noise", "uniform_random")]
+        macro("rwYesShare", num(cal[0]["yes_share"]))
+        for nm, vals, sg in (("Real", [c["worth_real_price"] for c in cal], False), ("Blind", blind, True),
+                             ("Typ", [c["worth_typical_price"] for c in cal], True),
+                             ("Mir", [c["worth_mirrored_as_run"] for c in cal], True)):
+            macro("rw" + nm + "Lo", num(min(vals), sign=sg))
+            macro("rw" + nm + "Hi", num(max(vals), sign=sg))
     fo = load("results/followed.json")
     if fo:
         a, r = fo["all_four_models_made_up_price"], fo["replication_made_up_price_total"]
