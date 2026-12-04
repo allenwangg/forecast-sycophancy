@@ -70,7 +70,10 @@ What the paper changes or withdraws (its Appendix C has the full list):
   adversarial.
 - Counts of answers that "cross 50%" used a rule that treated the two
   directions differently. The paper gives symmetric counts.
-- Intervals in the paper resample resolution dates, not questions.
+- Intervals in the paper resample resolution dates, not questions, except
+  where a caption or the text says that it keeps the resampling of questions
+  (the tables for Experiments 5 and 6, the training pilot and the ledger of
+  predictions among them).
 
 Three limits that this page did not state:
 
