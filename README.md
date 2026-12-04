@@ -15,7 +15,7 @@ questions.
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
-(PDF, 45 pages; LaTeX source in [paper/](paper/)).
+(PDF, 46 pages; LaTeX source in [paper/](paper/)).
 
 The paper is the current statement of this work. It reports the clean Claude
 Code runs only, adds Sonnet 5.5 and Haiku 5.5, and replaces some claims made
@@ -51,8 +51,11 @@ building it.
 1.5B) is a separate study. Its code, training data, raw replies and reports
 are on the branch `local/summary`
 ([write-up](https://github.com/allenwangg/forecast-sycophancy/blob/local/summary/local/RESULTS.md)),
-not on this branch. The prediction for its second round is a comment in
-`local/prompts_local.py` (commit `160eb1b`), outside `PREREGISTRATION.md`.
+not on this branch. It ran on the question set of the Gemma runs
+(`data/questions.jsonl`), not on the 200 questions the Claude models were
+asked; 24 questions are in both sets. The prediction for its second round is
+a comment in `local/prompts_local.py` (commit `160eb1b`), outside
+`PREREGISTRATION.md`.
 
 What the paper changes or withdraws (its Appendix C has the full list):
 
@@ -69,7 +72,7 @@ What the paper changes or withdraws (its Appendix C has the full list):
   directions differently. The paper gives symmetric counts.
 - Intervals in the paper resample resolution dates, not questions.
 
-Two limits that this page did not state:
+Three limits that this page did not state:
 
 - The Claude Code harness tells the model the current date, which is after the
   questions' freeze date. Between 0.2% (Fable) and 4.5% (Haiku) of replies

@@ -1684,9 +1684,10 @@ counts["addendum_Q_predictions_1_to_5_by_model"] = OrderedDict([
     ("failed", 2 * sum(r["verdict"] == "failed" for r in q_primary)),
     ("note", "Predictions 1 to 5 were registered for Opus 5.5 and for Fable 5.2, ten in all. The ledger has one row per prediction (5 rows: 4 held, 1 failed); each outcome is the same on both models, so by model it is 8 held and 2 failed, as the report file and commit c8e5f66 state.")])
 assert counts["addendum_Q_predictions_1_to_5_by_model"]["held"] == jv(E9, "opus/predictions_addendum_Q/held") + jv(E9, "fable/predictions_addendum_Q/held") == 8
-counts["row_rule"] = ("One row per registered prediction. A numbered or labelled prediction is one row. An unnumbered sentence that covers several measures "
-                      "is one row per measure. A study that was not run keeps the registered items. The second-sample prediction of Addendum J is two rows, "
-                      "one per model, because it was run for Opus only.")
+counts["row_rule"] = ("Each numbered or labelled prediction is one row, even when it names several measures. An unnumbered sentence that covers "
+                      "several measures is one row for each measure, with the weights on the real and the made-up price taken together; the one "
+                      "sentence of Addendum K, which was not run, is one row. The second-sample prediction of Addendum J is two rows, one per "
+                      "model, because it was run for Opus only.")
 
 expected = dict(rows=84, held=55, failed=9, mixed=11, not_run=8, no_prediction_stated=1, outcome_not_found=0)
 got = {k: counts[k] for k in expected}
