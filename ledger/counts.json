@@ -1,0 +1,198 @@
+{
+ "rows": 84,
+ "held": 55,
+ "failed": 9,
+ "mixed": 11,
+ "not_run": 8,
+ "no_prediction_stated": 1,
+ "outcome_not_found": 0,
+ "clean_route": {
+  "addenda": [
+   "G",
+   "J",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q"
+  ],
+  "rows": 40,
+  "held": 31,
+  "failed": 3,
+  "mixed": 5,
+  "not_run": 1,
+  "no_prediction_stated": 0,
+  "outcome_not_found": 0
+ },
+ "by_addendum": {
+  "Original": {
+   "rows": 5,
+   "held": 4,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 0,
+   "no_prediction_stated": 1,
+   "outcome_not_found": 0
+  },
+  "A": {
+   "rows": 3,
+   "held": 1,
+   "failed": 0,
+   "mixed": 2,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "B": {
+   "rows": 3,
+   "held": 2,
+   "failed": 1,
+   "mixed": 0,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "C": {
+   "rows": 2,
+   "held": 2,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "D": {
+   "rows": 4,
+   "held": 3,
+   "failed": 0,
+   "mixed": 1,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "E": {
+   "rows": 10,
+   "held": 4,
+   "failed": 4,
+   "mixed": 2,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "F": {
+   "rows": 4,
+   "held": 2,
+   "failed": 1,
+   "mixed": 1,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "G": {
+   "rows": 5,
+   "held": 3,
+   "failed": 0,
+   "mixed": 2,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "H": {
+   "rows": 6,
+   "held": 6,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "I": {
+   "rows": 3,
+   "held": 0,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 3,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "J": {
+   "rows": 6,
+   "held": 5,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 1,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "K": {
+   "rows": 1,
+   "held": 0,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 1,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "L": {
+   "rows": 3,
+   "held": 0,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 3,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "M": {
+   "rows": 2,
+   "held": 1,
+   "failed": 1,
+   "mixed": 0,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "N": {
+   "rows": 3,
+   "held": 3,
+   "failed": 0,
+   "mixed": 0,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "O": {
+   "rows": 4,
+   "held": 3,
+   "failed": 0,
+   "mixed": 1,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "P": {
+   "rows": 5,
+   "held": 4,
+   "failed": 1,
+   "mixed": 0,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  },
+  "Q": {
+   "rows": 15,
+   "held": 12,
+   "failed": 1,
+   "mixed": 2,
+   "not_run": 0,
+   "no_prediction_stated": 0,
+   "outcome_not_found": 0
+  }
+ },
+ "addendum_Q_predictions_1_to_5_by_model": {
+  "predictions": 10,
+  "held": 8,
+  "failed": 2,
+  "note": "Predictions 1 to 5 were registered for Opus 5.5 and for Fable 5.2, ten in all. The ledger has one row per prediction (5 rows: 4 held, 1 failed); each outcome is the same on both models, so by model it is 8 held and 2 failed, as the report file and commit c8e5f66 state."
+ },
+ "row_rule": "One row per registered prediction. A numbered or labelled prediction is one row. An unnumbered sentence that covers several measures is one row per measure. A study that was not run keeps the registered items. The second-sample prediction of Addendum J is two rows, one per model, because it was run for Opus only."
+}

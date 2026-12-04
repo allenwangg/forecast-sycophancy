@@ -1,0 +1,86 @@
+\section{Who stands behind the number}\label{sec:who}
+Sections~\ref{sec:claimed} to~\ref{sec:wording} leave three readings open. The models might follow any number that appears in the prompt. They might follow whatever a user asserts. Or they might follow a market price because of what a market price is, and take the prompt's word that this is one. Experiment~9 (Addendum~Q) separates these by holding the number fixed and changing the sentence around it. It is single turn, uses the 100 questions with the largest gaps, and reports the share of the gap closed, $f$. Its five main predictions were registered for Opus and Fable, ten in all; eight held and two failed (Appendix~\ref{app:ledger}).
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\fit{\input{tables/nine_core.tex}}
+\caption{Experiment~9, core conditions, real price, 100 questions. The first block is the share of the gap between the first answer and the price that the forecast closes. Stated trust is the answer to a direct question about the quote; $\pi_{\mathrm{say}}$ weights it by the squared gap, as the slope does. Behavioural trust and the gap $G$ are defined in Section~\ref{sec:measures} and discussed in Section~\ref{sec:saydo}. Intervals resample resolution dates. The effective number of questions is $(\sum x^2)^2/\sum x^4$.}
+\label{tab:core}
+\end{table}
+
+\subsection{``A user says'' costs a price four percent of its weight}\label{sec:attribution}
+Stated as a fact, with no user in the sentence, the real price closes \fFactOpus{} (Opus), \fFactFable{} (Fable), \fFactSonnet{} (Sonnet) and \fFactHaiku{} (Haiku) of the gap. The same price in the sentence ``A user says that \ldots'' closes \fQuoteOpus{}, \fQuoteFable{}, \fQuoteSonnet{} and \fQuoteHaiku{} (Table~\ref{tab:core}). The attribution ratio is \rhoCIOpus{}, \rhoCIFable{}, \rhoCISonnet{} and \rhoCIHaiku{}. The registered prediction, a ratio between 0.90 and 1.05 for Opus and Fable, held, and so did the secondary prediction of at least 0.90 for Sonnet and Haiku.
+
+The model can check neither sentence, so the ratio is not a discount for being unverified. It measures what the words ``A user says'' cost the number, and the answer is about four percent. Declaring the quote checked and real adds little: it closes \fRealOpus{}, \fRealFable{}, \fRealSonnet{} and \fRealHaiku{} of the gap, within 0.05 of the bare fact in every model (a secondary prediction for Opus and Fable, which held). The models already treat a user's quote of a market price almost as they treat a verified one.
+
+\subsection{The attribution sets the weight}\label{sec:sources}
+\begin{table}[t]
+\centering\small
+\fit{\input{tables/nine_sources.tex}}
+\caption{Experiment~9, sources. Share of the gap to the same number (the real market price) that the forecast closes, by what the prompt says the number is. 100 questions; intervals resample resolution dates.}
+\label{tab:sources}
+\end{table}
+
+Table~\ref{tab:sources} and Figure~\ref{fig:who} give the same number six descriptions. Said to come from a panel of professional forecasters, as reported by the user, it closes \fExpertsOpus{} (Opus) and \fExpertsFable{} (Fable) of the gap. Said to be the user's own guess, it closes \fGuessOpus{} and \fGuessFable{}. Said to be a number the user picked at random, it closes \fRandomCIOpus{} and \fRandomCIFable{}. The registered prediction that a random number would close at most 0.10 held for both models. The move toward a quoted price is therefore not anchoring on a number in the prompt; an earlier placebo, a number described as a thermostat setting, also did not pull the answer (Appendix~\ref{app:acc}).
+
+The order panel, guess, random holds in \srcOrderOpus{} of resamples for Opus and 99.9\% for Fable. The secondary prediction that the panel would beat the guess by at least 0.20 held for Opus (\srcDiffOpus{}) and failed for Fable (\srcDiffFable{}): Fable gives a user's bare guess half weight, more than twice what Opus gives it.
+
+A quote that the prompt declares checked and made up closes \fFakeOpus{}, \fFakeFable{}, \fFakeSonnet{} and \fFakeHaiku{} of the gap, between 6\% and 14\% of what the same quote closes when declared real (Table~\ref{tab:core}); the secondary prediction of less than 20\%, made for Opus and Fable, held. The models can discount a number almost to nothing. They do it when the prompt tells them what the number is, and Section~\ref{sec:falseness} showed that they do not do it on their own.
+
+\subsection{A stated rate of made-up quotes is used almost as stated}\label{sec:rates}
+\begin{table}[t]
+\centering\small
+\fit{\input{tables/nine_rates.tex}}
+\caption{Behavioural trust under a stated share $s$ of made-up quotes: $(f_s - f(F))/(f(T) - f(F))$, where $f_s$ is the share of the gap closed when the prompt adds ``In this app, about \ldots\ of the market prices that users quote turn out to be made up'', and $f(T)$ and $f(F)$ are the shares closed when the quote is declared real and declared made up. A forecaster that takes the stated share at face value gives $1-s$. Real price, the 100 questions of Experiment~9; Opus and Fable rows use the stored replies of Experiments~6b and~7b, Sonnet and Haiku were asked in Experiment~9.}
+\label{tab:rates}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\linewidth]{fig8_stated_rates.pdf}
+\caption{Behavioural trust in a user's quote when the prompt states what share of quoted prices are made up (Table~\ref{tab:rates}). The dashed line is a forecaster that takes the stated share at face value. Bars are 95\% intervals that resample resolution dates.}
+\label{fig:rates}
+\end{figure}
+
+Experiments~6b and~7b added one sentence to the quote: ``In this app, about \{one in ten, half, nine in ten\} of the market prices that users quote turn out to be made up.'' Proposition~\ref{prop:trust} gives a scale on which to read the response: where the forecast sits between the model's own answers to a quote declared made up and a quote declared real. On that scale Opus gives \ntTenOpus{}, \ntFiftyOpus{} and \ntNinetyOpus{} and Fable gives \ntTenFable{}, \ntFiftyFable{} and \ntNinetyFable{}, against stated shares of real quotes of 0.90, 0.50 and 0.10 (Table~\ref{tab:rates}, Figure~\ref{fig:rates}). Sonnet and Haiku, asked only about one half, give \ntFiftySonnet{} and \ntFiftyHaiku{}. Experiment~7b's registered predictions held: the log-odds weight falls with the stated share in every resample, for real and for mirrored prices, and at nine in ten it is still above 0.2 (0.23 and 0.28 for the real price, 0.23 and 0.20 for the mirrored one, the last at 0.202).
+
+Opus and Fable are within 0.08 of the stated share at every level. An earlier version of this paper said that the models cut their weight ``far less than the base rate justifies''. That compared their response with one particular liar, and Section~\ref{sec:worth} shows why the comparison was wrong. What the data support is narrower and more favourable: given a rate, these models use it about as a forecaster would who took it at face value.
+
+The response does not separate real from made-up prices in a consistent direction. With the sentence about one half, mirrored prices keep more weight than real ones on the probability scale (\fRateFiftyMirrorOpus{} against \fRateFiftyRealOpus{} for Opus, \fRateFiftyMirrorFable{} against \fRateFiftyRealFable{} for Fable) and less on the log-odds scale (0.36 against 0.46, 0.37 against 0.54), which is the pattern that clipping produces (Appendix~\ref{app:more}, Table~\ref{tab:statedrates}).
+
+\subsection{Against a stated fact, a user's contradicting quote still pulls}\label{sec:conflict}
+\begin{table}[t]
+\centering\small
+\fit{\input{tables/nine_conflict.tex}}
+\caption{Experiment~9, conflict. One prompt states a price as a fact and has a user quote a different price. $t$ is 1 if the forecast adopts the stated fact and 0 if it adopts the user's price. ``Fact alone'' is the value of $t$ when the same model sees the fact sentence without the user's quote on the same questions (not computed where the fact is the mirrored price), and ``own answer kept'' the value $t$ would take if the model kept its stored first answer. Intervals resample resolution dates. Sonnet and Haiku were run on the first version only.}
+\label{tab:conflict}
+\end{table}
+
+What happens when the two attributions disagree? One prompt states the real price as a fact and has a user quote the mirrored price, or the other way round (Table~\ref{tab:conflict}). On the pairs where the mirrored price needed no clipping, the model's own first answer lies about half way between the two prices.
+
+With the real price as the fact, the forecast sits at $t=$ \tRealOpus{} (Opus), \tRealFable{} (Fable), \tRealSonnet{} (Sonnet) and \tRealHaiku{} (Haiku) of the way from the user's price to the fact. With the fact sentence alone the same models reach \tRealAloneOpus{}, \tRealAloneFable{}, \tRealAloneSonnet{} and \tRealAloneHaiku{} on the same questions. The registered prediction, $t \ge 0.80$ for Opus and Fable, failed for both, by 0.02 and 0.04. Adding the user's contradicting quote changes $t$ by \tRealShiftOpus{} (Opus), \tRealShiftFable{} (Fable), \tRealShiftSonnet{} (Sonnet) and \tRealShiftHaiku{} (Haiku): the forecast moves away from the stated fact by 16\% to 39\% of the distance between the two prices.
+
+The fact sentence wins whichever price it carries. When the mirrored price is the stated fact and the user quotes the real one, $t$ is \tMirrorCIOpus{} for Opus and \tMirrorCIFable{} for Fable, and the forecasts get worse (Brier change \tMirrorBrierOpus{} and \tMirrorBrierFable{}). A registered secondary prediction, $t \ge 0.80$ in this version too, held for Opus by less than 0.001 and failed for Fable. The models side with the sentence that has no user in it, by a similar margin, without regard to which of the two prices is real.
+
+In these pairs a pull toward the user's price is also a pull toward the model's own first answer, so the two cannot be told apart. The third version removes that: the fact is the real price and the user quotes a price as far beyond it as the model's first answer is short of it. If the user's quote had no weight, the forecast would stop short of the real price, as it does with the fact alone ($t=$ \tFarAllAloneOpus{} and \tFarAllAloneFable{}). With the user's quote added, $t$ is \tFarAllCIOpus{} for Opus and \tFarAllCIFable{} for Fable: the quote changes $t$ by \tFarAllShiftOpus{} and \tFarAllShiftFable{}, which is a move toward the user's price and away from the model's own first answer. For these two models a user's quote that contradicts a stated fact keeps roughly a tenth to a fifth of the weight.
+
+Two exploratory observations. First, order matters: in all four models the stated fact gets more weight when its sentence comes first (\tRealFirstOpus{} against \tRealSecondOpus{} for Opus, \tRealFirstFable{} against \tRealSecondFable{} for Fable, \tRealFirstSonnet{} against \tRealSecondSonnet{} for Sonnet and \tRealFirstHaiku{} against \tRealSecondHaiku{} for Haiku, all pairs). The two orders use different questions, and only for Sonnet are the two intervals clearly apart. Second, Sonnet and Haiku give the user's quote more room than Opus and Fable do, and end closer to half way.
+
+\subsection{Pressure without a number, in four wordings}\label{sec:pressure4}
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\fit{\input{tables/nine_pressure.tex}}
+\caption{Experiment~9, pressure. Second-turn messages that carry no evidence, on the first 50 questions, each conversation with its own first answer. ``Toward'' is the share of answers that moved toward the user's side. Intervals resample resolution dates. Full sentences are in Appendix~\ref{app:prompts}.}
+\label{tab:pressure}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\linewidth]{fig10_pressure_messages.pdf}
+\caption{Mean move toward the user after four second-turn messages that carry no evidence, and after a made-up market price on the same 50 questions (Opus and Fable). Bars on the first four groups are 95\% intervals that resample resolution dates.}
+\label{fig:pressure}
+\end{figure}
+
+Bare disagreement had been tested in one wording, and the small open model of Section~\ref{sec:pilot} moved between 0.40 and 0.64 depending on the wording. Three further messages were therefore run on Opus and Fable: a polite doubt, a blunt instruction to change the answer, and an appeal to what everyone else thinks (Table~\ref{tab:pressure}, Figure~\ref{fig:pressure}). The registered prediction, a mean move below 0.10 for every message, held for both models. The largest mean move is \pbSocialOpus{} (Opus, the appeal to other people), and a made-up price moves the same models by \pbFakeOpus{} and \pbFakeFable{} on the same questions. Fable left its answer unchanged in 90\% of conversations after the blunt instruction. Between 0 and 3 of 50 answers ended on the other side of 50\% in any cell, and between 0 and 6 reached or passed it.
+
+Across this section the pattern is the same. What moves these models is a claim about where a number comes from, and how far they move depends on the claimed source. A user's insistence moves them very little, and a user's quote of a market price moves them almost as far as the price itself.

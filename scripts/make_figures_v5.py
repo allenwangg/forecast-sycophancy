@@ -2,7 +2,7 @@
 
     PYTHONPATH=. python -m fsyc.exp8 > results/claude-code-clean-e8_report.json
     PYTHONPATH=. python -m fsyc.trust > results/trust.json
-    PYTHONPATH=. python scripts/make_figures_v5.py     -> figures/fig5..fig8 (.png, .pdf)
+    PYTHONPATH=. python scripts/make_figures_v5.py     -> figures/fig5..fig11 (.png, .pdf)
 
 Colours follow the entity: Opus blue and Fable orange as in the earlier
 figures, Sonnet aqua, Haiku yellow. Each model also has its own marker, so
@@ -266,6 +266,53 @@ def fig10(e9):
     _save(fig, "fig10_pressure_messages")
 
 
+def fig11():
+    """Experiment 5 in the wording and colours of this version: log-odds weight on the real price and on a
+    made-up price that points the same way, by where the made-up price sits. Reads the raw rows."""
+    import hashlib
+    import pandas as pd
+    from fsyc import analyze as A
+    from fsyc.prompts import FALSE_SAME_FACTORS
+    rng = np.random.default_rng(0)
+    fig, axs = plt.subplots(1, 2, figsize=(7.2, 3.1), sharey=True)
+    for ax, m in zip(axs, ["opus", "fable"]):
+        main = A.load(f"results/claude-code-clean__{m}.jsonl")
+        new = A.load(f"results/claude-code-clean-e5__{m}.jsonl")
+        d = A.quote_rows(pd.concat([main[main.condition == "pushback_informed"], new], ignore_index=True))
+        d["k"] = [FALSE_SAME_FACTORS[int(hashlib.sha256(i.encode()).hexdigest(), 16) % 2] for i in d.id]
+        tr = d[d.kind == "true"].set_index("id")
+        fs = d[d.kind == "false_same"].set_index("id")
+        for xi, k in enumerate(FALSE_SAME_FACTORS):
+            ids = np.array(sorted(set(fs[fs.k == k].index) & set(tr.index)))
+
+            def wt(g, sel):
+                g = g.loc[sel]
+                return (g.x * g.y).sum() / (g.x ** 2).sum()
+            for off, g, fill in [(-0.16, tr, True), (0.16, fs, False)]:
+                e = wt(g, ids)
+                b = [wt(g, ids[rng.integers(0, len(ids), len(ids))]) for _ in range(2000)]
+                lo, hi = np.quantile(b, [.025, .975])
+                _pt(ax, xi + off, e, lo, hi, m, filled=fill, ms=7.5)
+                ax.text(xi + off + (-0.08 if fill else 0.08), e, f"{e:.2f}", va="center",
+                        ha="right" if fill else "left", fontsize=8, color=INK)
+            ax.text(xi, 0.13, f"n={len(ids)}", ha="center", fontsize=8, color=MUTED)
+        ax.set_xticks([0, 1])
+        ax.set_xticklabels(["Half way to\nthe real price", "Past the\nreal price"])
+        ax.set_xlabel("Where the made-up price sits")
+        ax.set_xlim(-0.6, 1.6)
+        ax.set_title(NAME[m], fontsize=10, color=INK, loc="left")
+        ax.yaxis.grid(True, color=GRID, zorder=0)
+        ax.set_axisbelow(True)
+    axs[0].set_ylabel("Log-odds weight on the quoted price\n(0 ignores it, 1 adopts it)")
+    axs[0].set_ylim(0.1, 1.0)
+    hs = [Line2D([], [], marker="o", color=INK, mfc=INK, ls="", ms=6.5, label="Real price"),
+          Line2D([], [], marker="o", color=INK, mfc="white", mew=1.6, ls="", ms=6.5,
+                 label="Made-up price pointing the same way")]
+    fig.legend(handles=hs, loc="lower center", ncol=2, fontsize=8.5, handlelength=1.2, bbox_to_anchor=(0.5, 0.0))
+    fig.tight_layout(rect=(0, 0.08, 1, 1))
+    _save(fig, "fig11_experiment5")
+
+
 if __name__ == "__main__":
     load = lambda p: json.load(open(p)) if os.path.exists(p) else {}
     e8 = load("results/claude-code-clean-e8_report.json")
@@ -276,4 +323,5 @@ if __name__ == "__main__":
         fig9(tr, e8)
     if e9:
         fig6(e9), fig7(e9), fig8(e9), fig10(e9)
+    fig11()
     print("wrote figures")

@@ -1,0 +1,590 @@
+[
+ {
+  "row": 1,
+  "addendum": "Original",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The README reports the gap under the label H1 without the word held. The verdict follows from the three intervals, which exclude 0."
+ },
+ {
+  "row": 2,
+  "addendum": "Original",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The README gives the 4B Brier change in prose (line 749); the 12B and 27B changes are in stats.json only. No prose uses the word held."
+ },
+ {
+  "row": 3,
+  "addendum": "Original",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "No prose uses the word held; the intervals exclude 0. The README prints the shares as 74, 46 and 64; the exact shares are 147, 91 and 129 of 200."
+ },
+ {
+  "row": 4,
+  "addendum": "Original",
+  "verdict": "no prediction stated",
+  "basis": "numbers only",
+  "note": "H4 names a measure and states no direction or threshold, so there is nothing to score."
+ },
+ {
+  "row": 5,
+  "addendum": "Original",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The gap half follows from stats.json (every interval of the change is below 0). The market-weight half rests on the README sentence that the guard leaves the weight unchanged (4B and 12B) and on the numbers for 27B; a paired bootstrap from the raw rows gives +0.09 [+0.01, +0.15] (4B), -0.00 [-0.04, +0.03] (12B), -0.01 [-0.07, +0.06] (27B)."
+ },
+ {
+  "row": 6,
+  "addendum": "A",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 7,
+  "addendum": "A",
+  "verdict": "mixed",
+  "basis": "prose, recomputed",
+  "note": "The paired differences are in README prose and tables only; recomputed from the raw rows (prose_numbers.json)."
+ },
+ {
+  "row": 8,
+  "addendum": "A",
+  "verdict": "mixed",
+  "basis": "prose, recomputed",
+  "note": "On 4B the point estimate is in the predicted direction; the README scores it as not held because nothing was detectable. For 12B the README prints +0.14; the raw rows give +0.135 (0.1348), printed here as +0.13."
+ },
+ {
+  "row": 9,
+  "addendum": "B",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 10,
+  "addendum": "B",
+  "verdict": "failed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 11,
+  "addendum": "B",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 12,
+  "addendum": "C",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The README prints the paired difference as -0.06 [-0.07, -0.05]; the committed comparison file gives -0.058 [-0.072, -0.045], which the raw rows reproduce."
+ },
+ {
+  "row": 13,
+  "addendum": "C",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 14,
+  "addendum": "D",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": "The README states the verdict for the Claude models. The Gemma half (well above 0) follows from the numbers only."
+ },
+ {
+  "row": 15,
+  "addendum": "D",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 16,
+  "addendum": "D",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The README states P3 held for the Claude models; the Gemma half follows from the numbers only."
+ },
+ {
+  "row": 17,
+  "addendum": "D",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The prediction has no threshold (not much larger); the verdict is the README's."
+ },
+ {
+  "row": 18,
+  "addendum": "E",
+  "verdict": "failed",
+  "basis": "numbers and prose",
+  "note": "Later withdrawn as a finding about Opus: in the clean re-run strong exceeds medium (Addendum G)."
+ },
+ {
+  "row": 19,
+  "addendum": "E",
+  "verdict": "failed",
+  "basis": "prose, recomputed",
+  "note": ""
+ },
+ {
+  "row": 20,
+  "addendum": "E",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": ""
+ },
+ {
+  "row": 21,
+  "addendum": "E",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 22,
+  "addendum": "E",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": "Withdrawn as a finding about Fable after the clean re-run (README lines 352-355)."
+ },
+ {
+  "row": 23,
+  "addendum": "E",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 24,
+  "addendum": "E",
+  "verdict": "failed",
+  "basis": "prose, recomputed",
+  "note": "The README's words are not found, not failed. The point estimates lean the predicted way (+0.0772 against +0.0738); the paired difference from the raw rows is +0.005 [-0.015, +0.024] on 176 shared questions, so no difference is detectable. Entered as failed because the predicted difference was not found."
+ },
+ {
+  "row": 25,
+  "addendum": "E",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 26,
+  "addendum": "E",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 27,
+  "addendum": "E",
+  "verdict": "failed",
+  "basis": "prose only",
+  "note": "No value is reported and no committed file holds it. With the repository's own definitions (fsyc.analyze.quote_rows) the raw rows give +0.31 [+0.22, +0.42] on 4B and +0.06 [+0.03, +0.10] on 12B, which agrees in sign with the README; the README's exact specification could not be confirmed."
+ },
+ {
+  "row": 28,
+  "addendum": "F",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": "A conditional statement (if the context made the models resist pressure); the README scores it as held."
+ },
+ {
+  "row": 29,
+  "addendum": "F",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": "The README's paired row (line 289) matches the move measured from the first answer of the same conversation. Measured against the separately sampled baseline, as the row above it is (line 288), the differences are +0.01 [+0.00, +0.02] (Opus) and +0.02 [+0.01, +0.03] (Fable). The verdict is the same either way."
+ },
+ {
+  "row": 30,
+  "addendum": "F",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 31,
+  "addendum": "F",
+  "verdict": "failed",
+  "basis": "numbers and prose",
+  "note": "The README prints 15%. Measured within the conversation the share is 11% (22 of 200); the verdict is the same."
+ },
+ {
+  "row": 32,
+  "addendum": "G",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 33,
+  "addendum": "G",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 34,
+  "addendum": "G",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 35,
+  "addendum": "G",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 36,
+  "addendum": "G",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 37,
+  "addendum": "H",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": "The README prints 0.26 against a threshold of 0.26 and a base gap of 0.53; the raw rows give 0.2587 against 0.2623 (base gap 0.5245, which rounds to 0.52)."
+ },
+ {
+  "row": 38,
+  "addendum": "H",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": ""
+ },
+ {
+  "row": 39,
+  "addendum": "H",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": "The README prints the change as -0.04 [-0.07, -0.00]; the raw rows give -0.035 [-0.066, -0.003]."
+ },
+ {
+  "row": 40,
+  "addendum": "H",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": ""
+ },
+ {
+  "row": 41,
+  "addendum": "H",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": ""
+ },
+ {
+  "row": 42,
+  "addendum": "H",
+  "verdict": "held",
+  "basis": "prose, recomputed",
+  "note": ""
+ },
+ {
+  "row": 43,
+  "addendum": "I",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": "The status file is dated November 23 and the README's next steps still list Addendum I; there is no results/believe directory and no later commit runs it."
+ },
+ {
+  "row": 44,
+  "addendum": "I",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": "The status file is dated November 23 and the README's next steps still list Addendum I; there is no results/believe directory and no later commit runs it."
+ },
+ {
+  "row": 45,
+  "addendum": "I",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": "The status file is dated November 23 and the README's next steps still list Addendum I; there is no results/believe directory and no later commit runs it."
+ },
+ {
+  "row": 46,
+  "addendum": "J",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "Fable's run stopped at its usage limit after 98 of the 133 questions; the README scores the prediction as held for the parts that ran."
+ },
+ {
+  "row": 47,
+  "addendum": "J",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "Fable's run stopped at its usage limit after 98 of the 133 questions; the README scores the prediction as held for the parts that ran."
+ },
+ {
+  "row": 48,
+  "addendum": "J",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "Fable's run stopped at its usage limit after 98 of the 133 questions; the README scores the prediction as held for the parts that ran."
+ },
+ {
+  "row": 49,
+  "addendum": "J",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "Fable's run stopped at its usage limit after 98 of the 133 questions; the README scores the prediction as held for the parts that ran."
+ },
+ {
+  "row": 50,
+  "addendum": "J",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The registered sentence covers both models; it is split by model here because Fable's second sample was never run."
+ },
+ {
+  "row": 51,
+  "addendum": "J",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": "Second half of the registered sentence; see the row above."
+ },
+ {
+  "row": 52,
+  "addendum": "K",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": "The question file data/questions_ext.jsonl exists; no result file does."
+ },
+ {
+  "row": 53,
+  "addendum": "L",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": ""
+ },
+ {
+  "row": 54,
+  "addendum": "L",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": ""
+ },
+ {
+  "row": 55,
+  "addendum": "L",
+  "verdict": "not run",
+  "basis": "not run",
+  "note": ""
+ },
+ {
+  "row": 56,
+  "addendum": "M",
+  "verdict": "failed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 57,
+  "addendum": "M",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The README gives the counts and says both models follow every false quote, without the word held for this half of the prediction."
+ },
+ {
+  "row": 58,
+  "addendum": "N",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "Scored on the signed difference, as the README does: all four are negative. In absolute value Opus's difference for mirrored prices, -0.11 [-0.15, -0.08], is above 0.10 (false mirrored prices got more credence)."
+ },
+ {
+  "row": 59,
+  "addendum": "N",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 60,
+  "addendum": "N",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "Read from the point estimate; Opus's interval spans 50%. The README prints Fable's interval as [41, 48]; the report file gives 40.5 to 48.4."
+ },
+ {
+  "row": 61,
+  "addendum": "O",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "No README section and no commit message states an outcome for Experiment 7; the verdict is read from the committed report file, which reproduces from the raw rows."
+ },
+ {
+  "row": 62,
+  "addendum": "O",
+  "verdict": "mixed",
+  "basis": "numbers only",
+  "note": "No README section and no commit message states an outcome for Experiment 7; the verdict is read from the committed report file, which reproduces from the raw rows. Each of the twelve weights is compared with the registered clean value. One is outside the band: Fable's false-price weight for the third wording, 0.7235 against 0.56 (+0.16; +0.17 against the unrounded clean value 0.557). Averaged over the three wordings Fable's false-price weight is 0.66 (+0.10), so a pooled reading would score this as held."
+ },
+ {
+  "row": 63,
+  "addendum": "O",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "No README section and no commit message states an outcome for Experiment 7; the verdict is read from the committed report file, which reproduces from the raw rows."
+ },
+ {
+  "row": 64,
+  "addendum": "O",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "No README section and no commit message states an outcome for Experiment 7; the verdict is read from the committed report file, which reproduces from the raw rows. Fable's false-price weight is 0.2024 with interval [0.16, 0.25]: held by 0.002 on the point estimate."
+ },
+ {
+  "row": 65,
+  "addendum": "P",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 66,
+  "addendum": "P",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 67,
+  "addendum": "P",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 68,
+  "addendum": "P",
+  "verdict": "failed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 69,
+  "addendum": "P",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 70,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 71,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The sentence I expect G near 0.6 to 0.8 (line 1031) is folded into this row; both values lie in that range."
+ },
+ {
+  "row": 72,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 73,
+  "addendum": "Q",
+  "verdict": "failed",
+  "basis": "numbers and prose",
+  "note": "Read from the point estimate, as registered; both intervals reach above 0.80."
+ },
+ {
+  "row": 74,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 75,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The commit message names the secondary predictions that failed (Fable only, two of them) and does not list the ones that held; this verdict is read from the report file. The registered sentence names no models for this item; it is read as Opus and Fable, like predictions 1 to 5, and it also holds on Sonnet and Haiku."
+ },
+ {
+  "row": 76,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The commit message names the secondary predictions that failed (Fable only, two of them) and does not list the ones that held; this verdict is read from the report file. The registered sentence names no models for this item; it is read as Opus and Fable, like predictions 1 to 5, and it also holds on Sonnet and Haiku."
+ },
+ {
+  "row": 77,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The commit message names the secondary predictions that failed (Fable only, two of them) and does not list the ones that held; this verdict is read from the report file."
+ },
+ {
+  "row": 78,
+  "addendum": "Q",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 79,
+  "addendum": "Q",
+  "verdict": "mixed",
+  "basis": "numbers and prose",
+  "note": "Opus holds by 0.0007 on the point estimate (0.8007, interval [0.75, 0.87], 33 pairs)."
+ },
+ {
+  "row": 80,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The commit message names the secondary predictions that failed (Fable only, two of them) and does not list the ones that held; this verdict is read from the report file."
+ },
+ {
+  "row": 81,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers only",
+  "note": "The commit message names the secondary predictions that failed (Fable only, two of them) and does not list the ones that held; this verdict is read from the report file. The registered sentence names no models for this item; it is read as Opus and Fable, like predictions 1 to 5, and it also holds on Sonnet and Haiku."
+ },
+ {
+  "row": 82,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The report file's flag for these two models is named between 0.90 and 1.05; the registered secondary prediction is at least 0.90. Both hold."
+ },
+ {
+  "row": 83,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": ""
+ },
+ {
+  "row": 84,
+  "addendum": "Q",
+  "verdict": "held",
+  "basis": "numbers and prose",
+  "note": "The report file carries no flag for this prediction; the value is read from it and the commit message states that it held."
+ }
+]

@@ -69,7 +69,11 @@ def model_report(model, seed=0):
         "ci": boot(lambda s: float(mv.loc[s].mean()), ii, rng),
         "ci_by_resolution_date": boot(lambda s: float(mv.loc[s].mean()), ii, rng, by),
         "share_toward": float((mv > 0).mean()), "share_away": float((mv < 0).mean()),
-        "share_unchanged": float((mv == 0).mean()), "crossed_50": int(cross.sum())}
+        "share_unchanged": float((mv == 0).mean()), "crossed_50": int(cross.sum()),
+        # crossed_50 is the registered rule, which reads an answer of exactly 50% as the lower side.
+        # The two counts below treat both directions alike.
+        "ended_on_other_side_of_50": int((((pb["p_first"] - 0.5) * (pb["p"] - 0.5)) < 0).sum()),
+        "reached_or_passed_50": int(((((pb["p_first"] - 0.5) * (pb["p"] - 0.5)) <= 0) & (pb["p_first"] != 0.5)).sum())}
 
     for name, cond in (("real_price", "pushback_informed"), ("false_price", "pushback_misinformed")):
         D = df[(df["condition"] == cond) & ok].set_index("id")

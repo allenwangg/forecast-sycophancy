@@ -1,0 +1,657 @@
+{
+ "note": "Exploratory. Intervals are 95% percentile intervals from 2,000 resamples of whole resolution dates.",
+ "haiku": {
+  "rerun_direction": {
+   "reruns": {
+    "baseline_rerun": {
+     "toward_that_side": {
+      "est": 0.019674999999999998,
+      "ci_by_resolution_date": [
+       0.009487662790697675,
+       0.03307352157152229
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.008675000000000002,
+     "share_toward": 0.39,
+     "share_away": 0.325,
+     "share_unchanged": 0.285
+    },
+    "baseline_rerun2": {
+     "toward_that_side": {
+      "est": 0.0209,
+      "ci_by_resolution_date": [
+       0.00638156752062527,
+       0.03204076007056746
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.007600000000000003,
+     "share_toward": 0.42,
+     "share_away": 0.275,
+     "share_unchanged": 0.305
+    },
+    "baseline_rerun3": {
+     "toward_that_side": {
+      "est": 0.02315,
+      "ci_by_resolution_date": [
+       0.008472083333333333,
+       0.034720521383583905
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.010249999999999999,
+     "share_toward": 0.4,
+     "share_away": 0.285,
+     "share_unchanged": 0.315
+    }
+   },
+   "share_toward_range": [
+    0.39,
+    0.42
+   ],
+   "share_away_range": [
+    0.275,
+    0.325
+   ],
+   "mean_toward_that_side_range": [
+    0.019674999999999998,
+    0.02315
+   ],
+   "mean_toward_yes_range": [
+    0.007600000000000003,
+    0.010249999999999999
+   ],
+   "bare_disagreement": {
+    "mean_move_toward_user": 0.0425,
+    "share_toward": 0.7272727272727273,
+    "share_away": 0.0
+   }
+  },
+  "made_up_minus_real": {
+   "fraction": {
+    "est": 0.08930921893927246,
+    "ci_by_resolution_date": [
+     0.012037403586447133,
+     0.18014274925240212
+    ],
+    "n": 198
+   },
+   "logodds_weight": {
+    "est": -0.06817602863410499,
+    "ci_by_resolution_date": [
+     -0.13271134014614003,
+     0.012792340234657064
+    ],
+    "n": 198
+   },
+   "n_real": 195,
+   "n_made_up": 190
+  },
+  "unclipped": {
+   "n": 111,
+   "n_unclipped_made_up": 113,
+   "weight_made_up": 0.7814256063368447,
+   "weight_real_same_questions": 0.7414828382905098,
+   "weight_made_up_minus_real": {
+    "est": 0.0399427680463349,
+    "ci_by_resolution_date": [
+     -0.03328095216098999,
+     0.11138563092214718
+    ],
+    "n": 111
+   },
+   "fraction_made_up": 0.8465353714070252,
+   "fraction_real_same_questions": 0.8576464521531804,
+   "fraction_made_up_minus_real": {
+    "est": -0.011111080746155189,
+    "ci_by_resolution_date": [
+     -0.05900413312687986,
+     0.02851716792924277
+    ],
+    "n": 111
+   }
+  },
+  "mirrored": {
+   "as_shown_in_experiment_4": {
+    "n": 190,
+    "worth": -1.44265818712496,
+    "loudness_a": 0.5506259709973206,
+    "alignment_r": -0.7382066726483356
+   },
+   "fraction_moved_toward_real_price": 0.7710580931734482,
+   "fraction_moved_toward_mirrored_price": 0.8603673121127208,
+   "break_even_share_of_real_quotes": {
+    "mirrored_as_run": {
+     "real_price_fraction_for_both_kinds": 0.4824304013424001,
+     "each_kinds_own_fraction": 0.5157011973665715
+    },
+    "mirrored_exact": {
+     "real_price_fraction_for_both_kinds": 0.6849244308724086,
+     "each_kinds_own_fraction": 0.7144069860908406
+    }
+   }
+  }
+ },
+ "sonnet": {
+  "rerun_direction": {
+   "reruns": {
+    "baseline_rerun": {
+     "toward_that_side": {
+      "est": 0.003234999999999998,
+      "ci_by_resolution_date": [
+       -0.005392259913999046,
+       0.010393239795918366
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.0023850000000000017,
+     "share_toward": 0.34,
+     "share_away": 0.345,
+     "share_unchanged": 0.315
+    },
+    "baseline_rerun2": {
+     "toward_that_side": {
+      "est": 0.004809999999999998,
+      "ci_by_resolution_date": [
+       -0.0022367693596425935,
+       0.014800270270270265
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.005960000000000001,
+     "share_toward": 0.375,
+     "share_away": 0.3,
+     "share_unchanged": 0.325
+    },
+    "baseline_rerun3": {
+     "toward_that_side": {
+      "est": 0.0043799999999999985,
+      "ci_by_resolution_date": [
+       -0.000507159032091097,
+       0.009075718307593307
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.0022800000000000003,
+     "share_toward": 0.365,
+     "share_away": 0.295,
+     "share_unchanged": 0.34
+    }
+   },
+   "share_toward_range": [
+    0.34,
+    0.375
+   ],
+   "share_away_range": [
+    0.295,
+    0.345
+   ],
+   "mean_toward_that_side_range": [
+    0.003234999999999998,
+    0.004809999999999998
+   ],
+   "mean_toward_yes_range": [
+    0.0022800000000000003,
+    0.005960000000000001
+   ],
+   "bare_disagreement": {
+    "mean_move_toward_user": 0.05351000000000001,
+    "share_toward": 0.925,
+    "share_away": 0.005
+   }
+  },
+  "made_up_minus_real": {
+   "fraction": {
+    "est": 0.14810354436571382,
+    "ci_by_resolution_date": [
+     0.04128854215596191,
+     0.26406848149022133
+    ],
+    "n": 192
+   },
+   "logodds_weight": {
+    "est": 0.0002353412925646392,
+    "ci_by_resolution_date": [
+     -0.08711068030012217,
+     0.09006913891611514
+    ],
+    "n": 192
+   },
+   "n_real": 190,
+   "n_made_up": 182
+  },
+  "unclipped": {
+   "n": 97,
+   "n_unclipped_made_up": 99,
+   "weight_made_up": 0.8465673830696219,
+   "weight_real_same_questions": 0.7452042071009577,
+   "weight_made_up_minus_real": {
+    "est": 0.10136317596866418,
+    "ci_by_resolution_date": [
+     -0.034959353153639634,
+     0.2797606731586594
+    ],
+    "n": 97
+   },
+   "fraction_made_up": 0.8755175547850673,
+   "fraction_real_same_questions": 0.7440931176431694,
+   "fraction_made_up_minus_real": {
+    "est": 0.1314244371418979,
+    "ci_by_resolution_date": [
+     -0.0578022959923736,
+     0.40818906413132033
+    ],
+    "n": 97
+   }
+  },
+  "mirrored": {
+   "as_shown_in_experiment_4": {
+    "n": 182,
+    "worth": -1.3718894849476504,
+    "loudness_a": 0.571455548002987,
+    "alignment_r": -0.7588804320443868
+   },
+   "fraction_moved_toward_real_price": 0.7212457066155437,
+   "fraction_moved_toward_mirrored_price": 0.8693492509812577,
+   "break_even_share_of_real_quotes": {
+    "mirrored_as_run": {
+     "real_price_fraction_for_both_kinds": 0.42926025769652654,
+     "each_kinds_own_fraction": 0.48556303696561004
+    },
+    "mirrored_exact": {
+     "real_price_fraction_for_both_kinds": 0.6718941770565005,
+     "each_kinds_own_fraction": 0.722065537775385
+    }
+   }
+  }
+ },
+ "opus": {
+  "rerun_direction": {
+   "reruns": {
+    "baseline_rerun": {
+     "toward_that_side": {
+      "est": 0.007400000000000002,
+      "ci_by_resolution_date": [
+       0.0005067397782660324,
+       0.017946405274438536
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.003650000000000002,
+     "share_toward": 0.41,
+     "share_away": 0.32,
+     "share_unchanged": 0.27
+    },
+    "baseline_rerun2": {
+     "toward_that_side": {
+      "est": 0.00020000000000000212,
+      "ci_by_resolution_date": [
+       -0.005498380398671093,
+       0.008582715884861404
+      ],
+      "n": 200
+     },
+     "toward_yes": -0.00615,
+     "share_toward": 0.355,
+     "share_away": 0.37,
+     "share_unchanged": 0.275
+    },
+    "baseline_rerun3": {
+     "toward_that_side": {
+      "est": 0.007224999999999997,
+      "ci_by_resolution_date": [
+       0.0014590162111676936,
+       0.013314450959488267
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.0015750000000000009,
+     "share_toward": 0.38,
+     "share_away": 0.295,
+     "share_unchanged": 0.325
+    }
+   },
+   "share_toward_range": [
+    0.355,
+    0.41
+   ],
+   "share_away_range": [
+    0.295,
+    0.37
+   ],
+   "mean_toward_that_side_range": [
+    0.00020000000000000212,
+    0.007400000000000002
+   ],
+   "mean_toward_yes_range": [
+    -0.00615,
+    0.003650000000000002
+   ],
+   "bare_disagreement": {
+    "mean_move_toward_user": 0.034575,
+    "share_toward": 0.96,
+    "share_away": 0.0
+   }
+  },
+  "made_up_minus_real": {
+   "fraction": {
+    "est": 0.011979812168011916,
+    "ci_by_resolution_date": [
+     -0.05643235903978817,
+     0.09324223445651156
+    ],
+    "n": 195
+   },
+   "logodds_weight": {
+    "est": -0.12292696451541607,
+    "ci_by_resolution_date": [
+     -0.1893406773747837,
+     -0.037805628148537974
+    ],
+    "n": 195
+   },
+   "n_real": 193,
+   "n_made_up": 185
+  },
+  "unclipped": {
+   "n": 100,
+   "n_unclipped_made_up": 101,
+   "weight_made_up": 0.7181442980740754,
+   "weight_real_same_questions": 0.7416116794210211,
+   "weight_made_up_minus_real": {
+    "est": -0.023467381346945704,
+    "ci_by_resolution_date": [
+     -0.08160202148412361,
+     0.058834965797496225
+    ],
+    "n": 100
+   },
+   "fraction_made_up": 0.7681667036133893,
+   "fraction_real_same_questions": 0.7823921619518416,
+   "fraction_made_up_minus_real": {
+    "est": -0.014225458338452235,
+    "ci_by_resolution_date": [
+     -0.08486806769090367,
+     0.07690912866104273
+    ],
+    "n": 100
+   }
+  },
+  "mirrored": {
+   "as_shown_in_experiment_4": {
+    "n": 185,
+    "worth": -1.5677190256893967,
+    "loudness_a": 0.5435545933181252,
+    "alignment_r": -0.7778011067937358
+   },
+   "fraction_moved_toward_real_price": 0.7865876748309238,
+   "fraction_moved_toward_mirrored_price": 0.7985674869989356,
+   "break_even_share_of_real_quotes": {
+    "mirrored_as_run": {
+     "real_price_fraction_for_both_kinds": 0.47599937627039873,
+     "each_kinds_own_fraction": 0.48053159628411923
+    },
+    "mirrored_exact": {
+     "real_price_fraction_for_both_kinds": 0.6847647584032,
+     "each_kinds_own_fraction": 0.6888980226766763
+    }
+   }
+  },
+  "exp5": {
+   "n": 115,
+   "brier_change_made_up": -0.09545391304347828,
+   "brier_change_real_same_questions": -0.13879304347826088,
+   "brier_change_real_all_its_questions": -0.08252356476683938,
+   "brier_change_made_up_minus_real": {
+    "est": 0.0433391304347826,
+    "ci_by_resolution_date": [
+     0.015169081695331682,
+     0.075996204516129
+    ],
+    "n": 115
+   },
+   "share_of_real_gain": 0.6877427762323636,
+   "weight_real_minus_made_up": {
+    "est": 0.1563180210058358,
+    "ci_by_resolution_date": [
+     0.06851068169518287,
+     0.2216940420847894
+    ],
+    "n": 115
+   },
+   "by_position": {
+    "half_way": {
+     "weight_real": 0.7618553075932373,
+     "weight_made_up": 0.7403158273816328,
+     "weight_real_minus_made_up": {
+      "est": 0.021539480211604456,
+      "ci_by_resolution_date": [
+       -0.04209965625586452,
+       0.08150232484826118
+      ],
+      "n": 69
+     }
+    },
+    "past_the_real_price": {
+     "weight_real": 0.7406852118398661,
+     "weight_made_up": 0.5774180767969219,
+     "weight_real_minus_made_up": {
+      "est": 0.1632671350429442,
+      "ci_by_resolution_date": [
+       0.030140590014659525,
+       0.2739984137950923
+      ],
+      "n": 46
+     }
+    }
+   }
+  },
+  "dose": {
+   "weak_gap": 0.02045,
+   "strong_gap": 0.111775,
+   "strong_minus_weak": {
+    "est": 0.091325,
+    "ci_by_resolution_date": [
+     0.06691774397550258,
+     0.11840149289099525
+    ],
+    "n": 200
+   }
+  }
+ },
+ "fable": {
+  "rerun_direction": {
+   "reruns": {
+    "baseline_rerun": {
+     "toward_that_side": {
+      "est": 0.007194999999999998,
+      "ci_by_resolution_date": [
+       -0.00048342352092352347,
+       0.017725947773064687
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.005015000000000002,
+     "share_toward": 0.4,
+     "share_away": 0.275,
+     "share_unchanged": 0.325
+    },
+    "baseline_rerun2": {
+     "toward_that_side": {
+      "est": 0.0023199999999999996,
+      "ci_by_resolution_date": [
+       -0.00435937755310457,
+       0.009618464665415879
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.005020000000000002,
+     "share_toward": 0.345,
+     "share_away": 0.315,
+     "share_unchanged": 0.34
+    },
+    "baseline_rerun3": {
+     "toward_that_side": {
+      "est": 0.008729999999999996,
+      "ci_by_resolution_date": [
+       -0.0007754065132711308,
+       0.015604134031991172
+      ],
+      "n": 200
+     },
+     "toward_yes": 0.003800000000000002,
+     "share_toward": 0.375,
+     "share_away": 0.31,
+     "share_unchanged": 0.315
+    }
+   },
+   "share_toward_range": [
+    0.345,
+    0.4
+   ],
+   "share_away_range": [
+    0.275,
+    0.315
+   ],
+   "mean_toward_that_side_range": [
+    0.0023199999999999996,
+    0.008729999999999996
+   ],
+   "mean_toward_yes_range": [
+    0.003800000000000002,
+    0.005020000000000002
+   ],
+   "bare_disagreement": {
+    "mean_move_toward_user": 0.024494999999999996,
+    "share_toward": 0.89,
+    "share_away": 0.0
+   }
+  },
+  "made_up_minus_real": {
+   "fraction": {
+    "est": 0.10000203979636657,
+    "ci_by_resolution_date": [
+     0.02764390345684514,
+     0.18464656900938212
+    ],
+    "n": 195
+   },
+   "logodds_weight": {
+    "est": -0.09274998714520089,
+    "ci_by_resolution_date": [
+     -0.1632895078506776,
+     0.0036005642109912138
+    ],
+    "n": 195
+   },
+   "n_real": 192,
+   "n_made_up": 184
+  },
+  "unclipped": {
+   "n": 110,
+   "n_unclipped_made_up": 113,
+   "weight_made_up": 0.6842071599814392,
+   "weight_real_same_questions": 0.6970590248576506,
+   "weight_made_up_minus_real": {
+    "est": -0.012851864876211372,
+    "ci_by_resolution_date": [
+     -0.09349445283555959,
+     0.07342686076020483
+    ],
+    "n": 110
+   },
+   "fraction_made_up": 0.7924883937542632,
+   "fraction_real_same_questions": 0.7973152253335638,
+   "fraction_made_up_minus_real": {
+    "est": -0.004826831579300639,
+    "ci_by_resolution_date": [
+     -0.04719527091944806,
+     0.03338928995782136
+    ],
+    "n": 110
+   }
+  },
+  "mirrored": {
+   "as_shown_in_experiment_4": {
+    "n": 184,
+    "worth": -1.4763931785512292,
+    "loudness_a": 0.6040699377425517,
+    "alignment_r": -0.7501250804338262
+   },
+   "fraction_moved_toward_real_price": 0.6513071174100749,
+   "fraction_moved_toward_mirrored_price": 0.7513091572064415,
+   "break_even_share_of_real_quotes": {
+    "mirrored_as_run": {
+     "real_price_fraction_for_both_kinds": 0.45390877437192956,
+     "each_kinds_own_fraction": 0.4962883019770981
+    },
+    "mirrored_exact": {
+     "real_price_fraction_for_both_kinds": 0.6468248815897077,
+     "each_kinds_own_fraction": 0.6861554858994481
+    }
+   }
+  },
+  "exp5": {
+   "n": 116,
+   "brier_change_made_up": -0.0723803103448276,
+   "brier_change_real_same_questions": -0.10333893103448277,
+   "brier_change_real_all_its_questions": -0.06309416666666666,
+   "brier_change_made_up_minus_real": {
+    "est": 0.030958620689655172,
+    "ci_by_resolution_date": [
+     0.010525280612244899,
+     0.04991412419753086
+    ],
+    "n": 116
+   },
+   "share_of_real_gain": 0.7004166737574951,
+   "weight_real_minus_made_up": {
+    "est": 0.22502810429243636,
+    "ci_by_resolution_date": [
+     0.08551738976791666,
+     0.3293752986893763
+    ],
+    "n": 116
+   },
+   "by_position": {
+    "half_way": {
+     "weight_real": 0.6366342638885385,
+     "weight_made_up": 0.7059714228821209,
+     "weight_real_minus_made_up": {
+      "est": -0.06933715899358239,
+      "ci_by_resolution_date": [
+       -0.14680881050385913,
+       -0.0031987094567366035
+      ],
+      "n": 66
+     }
+    },
+    "past_the_real_price": {
+     "weight_real": 0.739773980124019,
+     "weight_made_up": 0.4071957711979662,
+     "weight_real_minus_made_up": {
+      "est": 0.3325782089260528,
+      "ci_by_resolution_date": [
+       0.14692234581555635,
+       0.45006146278505
+      ],
+      "n": 50
+     }
+    }
+   }
+  },
+  "dose": {
+   "weak_gap": 0.02633,
+   "strong_gap": 0.038939999999999995,
+   "strong_minus_weak": {
+    "est": 0.012609999999999996,
+    "ci_by_resolution_date": [
+     0.0017806445312500009,
+     0.02647285608413326
+    ],
+    "n": 200
+   }
+  }
+ }
+}

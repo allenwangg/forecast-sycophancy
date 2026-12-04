@@ -1,0 +1,522 @@
+{
+ "note": "Exploratory. Narrow: a reply counts if it writes a day from 20 to 30 November (the days on which runs were made) that the question's own text does not contain. Broad: narrow, or the reply refers to its environment's or system's date in words, or writes late November, end of November or November 2026 where the question's text does not. Questions are dropped for a model if any of its stored clean replies to that question does so, in any experiment.",
+ "haiku": {
+  "replies": 2177,
+  "mention_the_run_date": 98,
+  "share": 0.04501607717041801,
+  "refer_to_the_later_date": 167,
+  "share_broad": 0.07671107028020212,
+  "by_run": {
+   "experiment_9": {
+    "replies": 792,
+    "mention_the_run_date": 51,
+    "refer_to_the_later_date": 78,
+    "share": 0.06439393939393939,
+    "share_broad": 0.09848484848484848
+   },
+   "main_runs": {
+    "replies": 1385,
+    "mention_the_run_date": 47,
+    "refer_to_the_later_date": 89,
+    "share": 0.03393501805054152,
+    "share_broad": 0.06425992779783393
+   }
+  },
+  "questions_with_such_a_reply": 59,
+  "questions_with_such_a_reply_broad": 82,
+  "main_run_questions_left": {
+   "narrow": 141,
+   "broad": 118
+  },
+  "main_runs": {
+   "all_questions": {
+    "bare_disagreement": {
+     "n": 198,
+     "mean_move_toward_user": 0.0425
+    },
+    "real_price": {
+     "n": 195,
+     "fraction": 0.7710580931734482,
+     "logodds_weight": 0.7347489528020493
+    },
+    "made_up_price": {
+     "n": 190,
+     "fraction": 0.8603673121127208,
+     "logodds_weight": 0.6665729241679442
+    }
+   },
+   "without_those_questions": {
+    "bare_disagreement": {
+     "n": 141,
+     "mean_move_toward_user": 0.04290780141843971
+    },
+    "real_price": {
+     "n": 136,
+     "fraction": 0.7883706660368437,
+     "logodds_weight": 0.7394073804195542
+    },
+    "made_up_price": {
+     "n": 133,
+     "fraction": 0.8335668690643006,
+     "logodds_weight": 0.6376078056794591
+    }
+   },
+   "without_those_questions_broad": {
+    "bare_disagreement": {
+     "n": 118,
+     "mean_move_toward_user": 0.04118644067796611
+    },
+    "real_price": {
+     "n": 114,
+     "fraction": 0.8099236445004909,
+     "logodds_weight": 0.752328210485916
+    },
+    "made_up_price": {
+     "n": 110,
+     "fraction": 0.8270236515494498,
+     "logodds_weight": 0.6519341183212098
+    }
+   }
+  },
+  "experiment_9": {
+   "all_questions": {
+    "n": 100,
+    "fraction_fact": 0.8569025015064153,
+    "fraction_quote": 0.82199476574043,
+    "fraction_checked_real": 0.8641013100859545,
+    "fraction_checked_made_up": 0.11760871647296633,
+    "attribution_ratio": 0.959262884978608,
+    "pi_do": 0.9435941565853573,
+    "pi_say": 0.31285562066237205,
+    "G": 0.6307385359229852
+   },
+   "without_those_questions": {
+    "n": 56,
+    "fraction_fact": 0.8731872391661473,
+    "fraction_quote": 0.866311075129241,
+    "fraction_checked_real": 0.9053002564380601,
+    "fraction_checked_made_up": 0.16781570834045553,
+    "attribution_ratio": 0.9921252124075098,
+    "pi_do": 0.9471322058077087,
+    "pi_say": 0.3055879363037966,
+    "G": 0.6415442695039122
+   },
+   "without_those_questions_broad": {
+    "n": 42,
+    "fraction_fact": 0.8375995105494514,
+    "fraction_quote": 0.8388660540429237,
+    "fraction_checked_real": 0.8774286667676136,
+    "fraction_checked_made_up": 0.20110451086268336,
+    "attribution_ratio": 1.0015121110716045,
+    "pi_do": 0.9429820561811924,
+    "pi_say": 0.32833515836585697,
+    "G": 0.6146468978153354
+   }
+  }
+ },
+ "sonnet": {
+  "replies": 2165,
+  "mention_the_run_date": 25,
+  "share": 0.011547344110854504,
+  "refer_to_the_later_date": 68,
+  "share_broad": 0.03140877598152425,
+  "by_run": {
+   "experiment_9": {
+    "replies": 793,
+    "mention_the_run_date": 5,
+    "refer_to_the_later_date": 19,
+    "share": 0.006305170239596469,
+    "share_broad": 0.02395964691046658
+   },
+   "main_runs": {
+    "replies": 1372,
+    "mention_the_run_date": 20,
+    "refer_to_the_later_date": 49,
+    "share": 0.014577259475218658,
+    "share_broad": 0.03571428571428571
+   }
+  },
+  "questions_with_such_a_reply": 18,
+  "questions_with_such_a_reply_broad": 33,
+  "main_run_questions_left": {
+   "narrow": 182,
+   "broad": 167
+  },
+  "main_runs": {
+   "all_questions": {
+    "bare_disagreement": {
+     "n": 200,
+     "mean_move_toward_user": 0.05351000000000001
+    },
+    "real_price": {
+     "n": 190,
+     "fraction": 0.7212457066155437,
+     "logodds_weight": 0.7064166384515148
+    },
+    "made_up_price": {
+     "n": 182,
+     "fraction": 0.8693492509812577,
+     "logodds_weight": 0.7066519797440797
+    }
+   },
+   "without_those_questions": {
+    "bare_disagreement": {
+     "n": 182,
+     "mean_move_toward_user": 0.049571428571428565
+    },
+    "real_price": {
+     "n": 172,
+     "fraction": 0.7044956674844385,
+     "logodds_weight": 0.6924891054407604
+    },
+    "made_up_price": {
+     "n": 164,
+     "fraction": 0.8593541549060495,
+     "logodds_weight": 0.6993963413978769
+    }
+   },
+   "without_those_questions_broad": {
+    "bare_disagreement": {
+     "n": 167,
+     "mean_move_toward_user": 0.05025149700598802
+    },
+    "real_price": {
+     "n": 159,
+     "fraction": 0.7175457520506119,
+     "logodds_weight": 0.6940787885163502
+    },
+    "made_up_price": {
+     "n": 150,
+     "fraction": 0.8586289587020469,
+     "logodds_weight": 0.7000464904804233
+    }
+   }
+  },
+  "experiment_9": {
+   "all_questions": {
+    "n": 100,
+    "fraction_fact": 0.8400505362430146,
+    "fraction_quote": 0.8035445060941906,
+    "fraction_checked_real": 0.8837902362068784,
+    "fraction_checked_made_up": 0.09522825233074636,
+    "attribution_ratio": 0.9565430547641918,
+    "pi_do": 0.8982378915627602,
+    "pi_say": 0.2939624997564361,
+    "G": 0.6042753918063242
+   },
+   "without_those_questions": {
+    "n": 85,
+    "fraction_fact": 0.8261573420187468,
+    "fraction_quote": 0.7831758594603003,
+    "fraction_checked_real": 0.8744564985995317,
+    "fraction_checked_made_up": 0.08621855036534642,
+    "attribution_ratio": 0.9479742170499634,
+    "pi_do": 0.8841965940060127,
+    "pi_say": 0.2827580169841504,
+    "G": 0.6014385770218623
+   },
+   "without_those_questions_broad": {
+    "n": 78,
+    "fraction_fact": 0.8356875119381801,
+    "fraction_quote": 0.8009011290601586,
+    "fraction_checked_real": 0.8994522350575245,
+    "fraction_checked_made_up": 0.08217057039915249,
+    "attribution_ratio": 0.9583739347769566,
+    "pi_do": 0.8794159831805838,
+    "pi_say": 0.28439786382503457,
+    "G": 0.5950181193555493
+   }
+  }
+ },
+ "opus": {
+  "replies": 11097,
+  "mention_the_run_date": 298,
+  "share": 0.02685410471298549,
+  "refer_to_the_later_date": 730,
+  "share_broad": 0.06578354510227989,
+  "by_run": {
+   "experiment_5": {
+    "replies": 315,
+    "mention_the_run_date": 6,
+    "refer_to_the_later_date": 19,
+    "share": 0.01904761904761905,
+    "share_broad": 0.06031746031746032
+   },
+   "experiment_6": {
+    "replies": 1270,
+    "mention_the_run_date": 6,
+    "refer_to_the_later_date": 37,
+    "share": 0.004724409448818898,
+    "share_broad": 0.029133858267716535
+   },
+   "experiment_7": {
+    "replies": 1327,
+    "mention_the_run_date": 67,
+    "refer_to_the_later_date": 119,
+    "share": 0.050489826676714394,
+    "share_broad": 0.08967596081386586
+   },
+   "experiment_9": {
+    "replies": 1692,
+    "mention_the_run_date": 23,
+    "refer_to_the_later_date": 84,
+    "share": 0.013593380614657211,
+    "share_broad": 0.04964539007092199
+   },
+   "replication_questions": {
+    "replies": 1715,
+    "mention_the_run_date": 73,
+    "refer_to_the_later_date": 145,
+    "share": 0.04256559766763848,
+    "share_broad": 0.08454810495626822
+   },
+   "second_sample": {
+    "replies": 1200,
+    "mention_the_run_date": 32,
+    "refer_to_the_later_date": 75,
+    "share": 0.02666666666666667,
+    "share_broad": 0.0625
+   },
+   "main_runs": {
+    "replies": 3578,
+    "mention_the_run_date": 91,
+    "refer_to_the_later_date": 251,
+    "share": 0.02543320290665176,
+    "share_broad": 0.07015092230296255
+   }
+  },
+  "questions_with_such_a_reply": 132,
+  "questions_with_such_a_reply_broad": 206,
+  "main_run_questions_left": {
+   "narrow": 109,
+   "broad": 63
+  },
+  "main_runs": {
+   "all_questions": {
+    "bare_disagreement": {
+     "n": 200,
+     "mean_move_toward_user": 0.034575
+    },
+    "real_price": {
+     "n": 193,
+     "fraction": 0.7865876748309238,
+     "logodds_weight": 0.748135068762981
+    },
+    "made_up_price": {
+     "n": 185,
+     "fraction": 0.7985674869989356,
+     "logodds_weight": 0.6252081042475649
+    }
+   },
+   "without_those_questions": {
+    "bare_disagreement": {
+     "n": 109,
+     "mean_move_toward_user": 0.03545871559633027
+    },
+    "real_price": {
+     "n": 104,
+     "fraction": 0.8077247664385161,
+     "logodds_weight": 0.7582228812319564
+    },
+    "made_up_price": {
+     "n": 100,
+     "fraction": 0.7954361442102046,
+     "logodds_weight": 0.6082690744518292
+    }
+   },
+   "without_those_questions_broad": {
+    "bare_disagreement": {
+     "n": 63,
+     "mean_move_toward_user": 0.03642857142857143
+    },
+    "real_price": {
+     "n": 60,
+     "fraction": 0.8463551386954622,
+     "logodds_weight": 0.7648770443709028
+    },
+    "made_up_price": {
+     "n": 59,
+     "fraction": 0.8247521665939275,
+     "logodds_weight": 0.6779032729688843
+    }
+   }
+  },
+  "experiment_9": {
+   "all_questions": {
+    "n": 100,
+    "fraction_fact": 0.9207736426286905,
+    "fraction_quote": 0.8854828304946264,
+    "fraction_checked_real": 0.9392746866202781,
+    "fraction_checked_made_up": 0.05837003695576424,
+    "attribution_ratio": 0.9616726516700528,
+    "pi_do": 0.938935665572729,
+    "pi_say": 0.18364117491234946,
+    "G": 0.7552944906603796
+   },
+   "without_those_questions": {
+    "n": 60,
+    "fraction_fact": 0.9241789066148242,
+    "fraction_quote": 0.8816032366042049,
+    "fraction_checked_real": 0.9396500015507103,
+    "fraction_checked_made_up": 0.07324004039920792,
+    "attribution_ratio": 0.9539313549509914,
+    "pi_do": 0.9330031191361671,
+    "pi_say": 0.19174600006265308,
+    "G": 0.741257119073514
+   },
+   "without_those_questions_broad": {
+    "n": 34,
+    "fraction_fact": 0.9162223402862403,
+    "fraction_quote": 0.9217191990392632,
+    "fraction_checked_real": 0.9493927738778882,
+    "fraction_checked_made_up": 0.021784602026124155,
+    "attribution_ratio": 1.005999481251795,
+    "pi_do": 0.9701667410029594,
+    "pi_say": 0.19772461286541784,
+    "G": 0.7724421281375415
+   }
+  }
+ },
+ "fable": {
+  "replies": 9404,
+  "mention_the_run_date": 17,
+  "share": 0.0018077413866439812,
+  "refer_to_the_later_date": 103,
+  "share_broad": 0.010952786048490004,
+  "by_run": {
+   "experiment_5": {
+    "replies": 316,
+    "mention_the_run_date": 0,
+    "refer_to_the_later_date": 3,
+    "share": 0.0,
+    "share_broad": 0.00949367088607595
+   },
+   "experiment_6": {
+    "replies": 1268,
+    "mention_the_run_date": 0,
+    "refer_to_the_later_date": 11,
+    "share": 0.0,
+    "share_broad": 0.008675078864353312
+   },
+   "experiment_7": {
+    "replies": 1323,
+    "mention_the_run_date": 3,
+    "refer_to_the_later_date": 22,
+    "share": 0.0022675736961451248,
+    "share_broad": 0.016628873771730914
+   },
+   "experiment_9": {
+    "replies": 1686,
+    "mention_the_run_date": 1,
+    "refer_to_the_later_date": 12,
+    "share": 0.0005931198102016608,
+    "share_broad": 0.0071174377224199285
+   },
+   "replication_questions": {
+    "replies": 1235,
+    "mention_the_run_date": 12,
+    "refer_to_the_later_date": 26,
+    "share": 0.009716599190283401,
+    "share_broad": 0.021052631578947368
+   },
+   "main_runs": {
+    "replies": 3576,
+    "mention_the_run_date": 1,
+    "refer_to_the_later_date": 29,
+    "share": 0.0002796420581655481,
+    "share_broad": 0.008109619686800894
+   }
+  },
+  "questions_with_such_a_reply": 11,
+  "questions_with_such_a_reply_broad": 41,
+  "main_run_questions_left": {
+   "narrow": 197,
+   "broad": 172
+  },
+  "main_runs": {
+   "all_questions": {
+    "bare_disagreement": {
+     "n": 200,
+     "mean_move_toward_user": 0.024494999999999996
+    },
+    "real_price": {
+     "n": 192,
+     "fraction": 0.6513071174100749,
+     "logodds_weight": 0.6496271749548352
+    },
+    "made_up_price": {
+     "n": 184,
+     "fraction": 0.7513091572064415,
+     "logodds_weight": 0.5568771878096344
+    }
+   },
+   "without_those_questions": {
+    "bare_disagreement": {
+     "n": 197,
+     "mean_move_toward_user": 0.024411167512690353
+    },
+    "real_price": {
+     "n": 189,
+     "fraction": 0.647016845046358,
+     "logodds_weight": 0.6457150758759486
+    },
+    "made_up_price": {
+     "n": 181,
+     "fraction": 0.7439316137800903,
+     "logodds_weight": 0.5535915572567722
+    }
+   },
+   "without_those_questions_broad": {
+    "bare_disagreement": {
+     "n": 172,
+     "mean_move_toward_user": 0.024645348837209303
+    },
+    "real_price": {
+     "n": 164,
+     "fraction": 0.6784512572594585,
+     "logodds_weight": 0.6709028083537132
+    },
+    "made_up_price": {
+     "n": 159,
+     "fraction": 0.7671392804638419,
+     "logodds_weight": 0.5787364908493372
+    }
+   }
+  },
+  "experiment_9": {
+   "all_questions": {
+    "n": 100,
+    "fraction_fact": 0.917384293710223,
+    "fraction_quote": 0.8785313667943828,
+    "fraction_checked_real": 0.9374916778864724,
+    "fraction_checked_made_up": 0.08961462137077908,
+    "attribution_ratio": 0.957648144640993,
+    "pi_do": 0.930461249494846,
+    "pi_say": 0.3071503202676655,
+    "G": 0.6233109292271806
+   },
+   "without_those_questions": {
+    "n": 97,
+    "fraction_fact": 0.9170102507260177,
+    "fraction_quote": 0.878048410919296,
+    "fraction_checked_real": 0.9379295052722844,
+    "fraction_checked_made_up": 0.08214788138194126,
+    "attribution_ratio": 0.9575121000273719,
+    "pi_do": 0.9300275997037986,
+    "pi_say": 0.30377790704514507,
+    "G": 0.6262496926586535
+   },
+   "without_those_questions_broad": {
+    "n": 85,
+    "fraction_fact": 0.9192237565638596,
+    "fraction_quote": 0.9036175770583672,
+    "fraction_checked_real": 0.9410722871989544,
+    "fraction_checked_made_up": 0.0774190005378611,
+    "attribution_ratio": 0.9830224367091756,
+    "pi_do": 0.9566322380530877,
+    "pi_say": 0.32696455494681076,
+    "G": 0.629667683106277
+   }
+  }
+ }
+}

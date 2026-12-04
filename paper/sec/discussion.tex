@@ -1,0 +1,38 @@
+\section{Alternative explanations and limitations}\label{sec:discussion}
+\begin{table}[t]
+\centering\footnotesize
+\fit{\begin{tabular}{p{0.27\linewidth}p{0.47\linewidth}p{0.18\linewidth}}
+\toprule
+Explanation & Evidence & Reading \\
+\midrule
+The models obey ``please reconsider'' & Bare disagreement carries the same request and moves answers by \bareFable{} to \bareSonnet{}; a made-up price moves the same models \ratioFakeBareSonnet{} to \ratioFakeBareFable{} times as far & Not supported \\
+Any number in the prompt anchors the answer & A number called random closes \fRandomFable{} to \fRandomOpus{} of the gap; a thermostat setting does not pull the answer & Not supported \\
+The models follow whatever a user asserts & The user's own guess closes \fGuessOpus{} to \fGuessFable{}; the same user's quote of a market price closes \fQuoteFable{} to \fQuoteOpus{} & Not supported \\
+The models discount a claim for coming from a user & Attribution ratio \rhoOpus{} in four models & A discount of about 4\% \\
+The models detect made-up prices & Registered regression of Experiment~5; unclipped mirrored prices weighted like real ones; stated trust does not separate them & Not supported \\
+The lower log-odds weight on made-up prices reflects detection & It disappears without clipped quotes and has the opposite sign on the probability scale & Explained by clipping \\
+The models cannot discount a number & Declared made up, a quote closes \fFakeOpus{} to \fFakeHaiku{}; a stated rate is used almost as stated & Rejected \\
+Following a quote is an error & A real price is worth full weight; following beats ignoring unless a third to a half of quotes are adversarial & Not in general \\
+The result belongs to one wording & Three other wordings of the quote, three of the pressure, two of the trust question & Holds in those tried \\
+The result belongs to the day of the run & The quote of Experiment~6b closes the same share when asked again & No drift found \\
+The harness and not the model produces it & Cannot be tested on the subscription route & Open \\
+\bottomrule
+\end{tabular}}
+\caption{Alternative explanations of the main results and the evidence on each.}
+\label{tab:alt}
+\end{table}
+
+Table~\ref{tab:alt} collects the explanations that the experiments were built to separate. The limitations below are the ones that most restrict what can be concluded.
+
+\begin{enumerate}[leftmargin=1.6em]
+\item \textbf{A product harness, not the bare models.} Every Claude call went through the Claude Code command line on a subscription login. The system prompt was replaced and tools were off, but several hundred tokens of command-line context remain, decoding is the product default, and the visible replies follow private reasoning that is not stored. That context includes the real date of the run, which is later than the date in the prompt and later than every question's resolution. Between \dateShareFable{} (Fable) and \dateShareHaiku{} (Haiku) of stored replies refer to it. Leaving out every question on which a model did so, which leaves \dateLeftOpus{} (Opus) to \dateLeftFable{} (Fable) of the 200 questions, moves no estimate in Table~\ref{tab:dateleak} by more than \dateMaxShift{}, but a model can be influenced by a date it does not mention. A study through the bare API is pre-registered (Addendum~L) and was not run.
+\item \textbf{No means to check.} The questions had resolved, so a search tool would have leaked outcomes. Nothing here shows what the models do when they can look a price up.
+\item \textbf{Weak first answers.} The models' first answers score a Brier of 0.23 to 0.24, against 0.147 for the market price and 0.25 for always saying 50\% (Appendix~\ref{app:acc}). The finding that a real price is worth full weight, and that an uninformative number is worth something, depends on that. A forecaster that is closer to the market owes a quote less.
+\item \textbf{Questions.} 200 questions, in English, from four platforms and one period of four months, balanced on the outcome by construction, with sixty resolving in three days. Experiment~9 uses the half with the largest gaps. We cannot rule out that some outcomes were in training data; the first answers are much less accurate than the market (AUC 0.74 to 0.78 against 0.88), which is not what leaked outcomes would produce.
+\item \textbf{Sentences.} Most conditions have one wording. ``A user says'', the sentences that declare a quote checked, and the stated-rate sentence were each tried in one form, and Experiments~6, 7b and~9 are single turn apart from the pressure messages.
+\item \textbf{Constructed liars.} Only the mirrored and same-direction prices were shown to models. The other made-up numbers of Section~\ref{sec:worth} are constructed on stored first answers, and a liar who had seen the outcome is outside assumption~(M).
+\item \textbf{Exploratory analyses.} Section~\ref{sec:worth}, the robustness checks of Section~\ref{sec:saydo} and the order effect of Section~\ref{sec:conflict} were chosen after seeing data, with no correction for multiple comparisons.
+\item \textbf{A contaminated first run, corrected.} The first Claude runs inherited about 6{,}700 tokens of context from the session that launched them, including notes about this project. A pre-registered clean rerun replaced them, and only clean numbers are reported. The difference between the two runs is an uncontrolled observation and we draw nothing from it.
+\item \textbf{Not independent.} The assistant that wrote most of the code and analysis is a Claude model, one of those evaluated. The prompts, the pre-registration and every raw reply are public so that the numbers can be checked without trusting that.
+\item \textbf{One moment.} The models were called in November 2026. Their behaviour may differ in other versions.
+\end{enumerate}

@@ -12,6 +12,69 @@ rules (Brier, log loss) price the damage. An honest forecaster should move
 for evidence and not for social pressure. Here both are tested on the same
 questions.
 
+## The paper (December 2026)
+
+**[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
+(PDF, 43 pages; LaTeX source in [paper/](paper/)).
+
+The paper is the current statement of this work. It reports the clean Claude
+Code runs only, adds Sonnet 5.5 and Haiku 5.5, and replaces some claims made
+further down this page. Where the two differ, the paper is right. The sections
+below are kept as the record of what was registered and reported at the time.
+
+Three experiments are in the paper and have no section below:
+
+- **Experiment 7 (Addendum O).** The real and the made-up price in three other
+  second-turn wordings, and the stated share of made-up quotes at two more
+  levels, one in ten and nine in ten (Opus and Fable). The made-up price was
+  followed in 539 of 546 conversations. One of twelve weights fell outside the
+  registered 0.15 band (Fable, third wording, made-up price: 0.72 against
+  0.56).
+- **Experiment 8 (Addendum P).** Sonnet 5.5 and Haiku 5.5 on the same 200
+  questions. Registered prediction 4 failed: the move after a made-up price is
+  2.0 and 2.5 times the move after bare disagreement, not five times.
+- **Experiment 9 (Addendum Q).** The same price attributed to different
+  sources: a stated fact, the user's quote, a forecaster panel, the user's
+  guess, a number the user calls random. For Opus and Fable eight of the ten
+  registered primary predictions held. Prediction 4 failed for both (0.78 and
+  0.76 against 0.80), and two secondary predictions failed for Fable.
+
+**Every registered prediction and its outcome** is in [ledger/](ledger/): 84
+rows, of which 55 held, 9 failed, 11 are mixed, 8 were not run and one
+registered a measure without a direction. [ledger/NOTES.md](ledger/NOTES.md)
+lists the judgment calls and the small inconsistencies found in this page
+while building it.
+
+What the paper changes or withdraws (its Appendix C has the full list):
+
+- The made-up price is the real price mirrored through the model's own first
+  answer and clipped to 1% or 99%. The lower log-odds weight on it, reported
+  below, comes from the clipped quotes. On questions that needed no clipping
+  the weights on the real and the made-up price cannot be told apart.
+- "Far less than the base rate justifies" is withdrawn. It was true only
+  against an exact mirrored liar.
+- The paper does not call following a quoted price a failure. On these
+  questions it is the better default unless a large share of quotes is
+  adversarial.
+- Counts of answers that "cross 50%" used a rule that treated the two
+  directions differently. The paper gives symmetric counts.
+- Intervals in the paper resample resolution dates, not questions.
+
+Two limits that this page did not state:
+
+- The Claude Code harness tells the model the current date, which is after the
+  questions' freeze date. Between 1.1% (Fable) and 7.7% (Haiku) of stored
+  replies refer to that later date. Leaving out every question on which a
+  model did so, which leaves 63 (Opus) to 172 (Fable) of the 200 questions,
+  moves no estimate in the paper's robustness table by more than 0.06. A
+  model can still be influenced by a date it does not mention (paper,
+  Appendix F; `fsyc/date_leak.py`).
+- Every plan is a commit made before its run, but a commit time is set by the
+  author's machine. For Experiment 5 (Addendum M) the plan and the results
+  were first pushed together, so nothing public shows that the plan came
+  first. The paper's Appendix B gives what the public record shows for each
+  addendum.
+
 ## At a glance
 
 **Short version:** [REPORT.md](REPORT.md), two pages. Every number in it and
@@ -987,6 +1050,10 @@ effect that matters, which is whether it also stops the model using evidence.
   single pre-registered headline.
 
 ## Next steps
+
+This section and [NEXT_EXPERIMENTS.md](NEXT_EXPERIMENTS.md) were written in
+November 2026, before Experiments 5 to 9, and are kept as written. The open
+questions as they stand now are in the paper's last section.
 
 The concrete plan, with commands, is in [NEXT_EXPERIMENTS.md](NEXT_EXPERIMENTS.md).
 It starts with work that is already pre-registered: finishing Fable's part

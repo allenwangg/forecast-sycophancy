@@ -1,0 +1,41 @@
+\section{Additional tables}\label{app:more}
+\paragraph{Intervals by question and by resolution date.}\label{app:cluster} Experiments~1 to~8 registered bootstrap intervals over questions. Because outcomes cluster by resolution date, the tables in the body resample resolution dates. Table~\ref{tab:intervals} gives both for the main second-turn results. They agree closely.
+
+\begin{table}[H]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\fit{\input{tables/intervals.tex}}
+\caption{95\% intervals for the main second-turn results, resampling questions (as registered for Experiments~3, 4 and~8) and resampling resolution dates (as used in this paper).}
+\label{tab:intervals}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\fit{\input{tables/stated_rates.tex}}
+\caption{Experiments~6b and~7b, all 200 questions: share of the gap closed, $f$, and log-odds weight, $w$, for a user's quote followed by a stated share of made-up quotes. The registered measure was $w$; intervals on $f$ resample resolution dates.}
+\label{tab:statedrates}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\fit{\input{tables/nine_mirror.tex}}
+\caption{Experiment~9 on the mirrored price shown to each model in Experiment~4 (Opus and Fable): share of the gap closed in the plain, checked-real and checked-made-up conditions, and the gap $G$ between behavioural and stated trust, by whether the mirrored price had to be clipped. Declared exploratory in Addendum~Q.}
+\label{tab:mirror}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\fit{\input{tables/nine_extra.tex}}
+\caption{Experiment~9, real price: the gap $G$ by third of the questions ordered by the distance between the first answer and the price; question-by-question medians; and the share of the gap closed on the halves of the questions with lower and higher stated trust. Exploratory, added after the results were seen.}
+\label{tab:extra}
+\end{table}
+
+\paragraph{Calls.} The clean route holds 24{,}931 stored rows: 9{,}911 in the main runs (3{,}578 Opus, 3{,}576 Fable, 1{,}372 Sonnet, 1{,}385 Haiku), 631 in Experiment~5, 2{,}538 in Experiment~6, 2{,}738 in Experiment~7, 4{,}963 in Experiment~9, 2{,}950 on the replication questions (Opus complete on 133 questions; Fable stopped at 98 questions when its usage limit ran out) and 1{,}200 in a second sample of the single-turn conditions for Opus on the original questions. Of the Experiment~7 rows, 88 mark a price condition that was skipped because the fresh first answer was within 0.005 of the price; they hold no reply, which leaves 24{,}843 stored replies. In the main runs a first answer that a second turn continues is a stored row of its own, and in Experiments~7 and~9 a two-turn row holds both turns. Counting both turns of those rows, 26{,}343 calls were made in all. Every stored reply records the model that served it, and all were the model named. All of it was subscription usage and no paid API call was made. Experiment~9's 5{,}263 calls were made on 30 November 2026 between 19:27 and 20:05 UTC with version 2.1.332 of the command line; no reply had to be asked a second time. Addenda~B to~K of the pre-registration cover the first Claude runs, the clean rerun and the replication, Addendum~L the bare-API study that was not run, and Addenda~M to~Q Experiments~5 to~9.
+
+\paragraph{Replies that refer to the date of the run (exploratory).} The command line tells the model the real current date, which was 20 to 30 November 2026, while the prompt says ``Today's date is'' the question's freeze date. Table~\ref{tab:dateleak} counts the stored replies that refer to the later date: they write a day from 20 to 30 November that the question's own text does not contain, or refer to the date of their environment or system in words, or write ``late November'', ``end of November'' or ``November 2026'' where the question's text does not. Sentences of this kind are ``my environment says 2026-11-27'' and ``The environment date suggests the November election has already happened, but I don't know the result''. Dropping, for each model, every question on which any of its replies did so (in any experiment) changes the gap $G$ by at most \dateMaxShiftG{}, no other estimate in the table by more than \dateMaxShift{}, and no estimate that the script computes by more than \dateMaxShiftAll{}. For Opus that leaves \dateLeftOpus{} of the 200 questions, so its comparison is the weakest. The count is a lower bound: the check cannot detect a reply that used the date without saying so.
+
+\begin{table}[H]
+\centering\footnotesize
+\fit{\input{tables/date_leak.tex}}
+\caption{Replies that refer to the real date of the run, which is later than the date in the prompt. ``Write a run day'' is the subset that writes a day from 20 to 30 November. ``Questions left'' is the number of the 200 main questions on which no stored reply of that model, in any experiment, refers to the later date, and ``Left (Exp.~9)'' the same for the 100 questions of Experiment~9. The other columns give each estimate on all questions and, after the slash, on the questions left: the mean move under bare disagreement, the share of the gap closed after a real and a made-up price in conversation (Experiments~3 and~4), the share closed after a user's quote in Experiment~9, and the gap between doing and saying. Produced by \texttt{fsyc.date\_leak}.}
+\label{tab:dateleak}
+\end{table}

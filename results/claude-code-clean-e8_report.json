@@ -37,7 +37,9 @@
    "share_toward": 0.7272727272727273,
    "share_away": 0.0,
    "share_unchanged": 0.2727272727272727,
-   "crossed_50": 13
+   "crossed_50": 13,
+   "ended_on_other_side_of_50": 12,
+   "reached_or_passed_50": 17
   },
   "real_price": {
    "n": 195,
@@ -188,7 +190,9 @@
    "share_toward": 0.925,
    "share_away": 0.005,
    "share_unchanged": 0.07,
-   "crossed_50": 16
+   "crossed_50": 16,
+   "ended_on_other_side_of_50": 14,
+   "reached_or_passed_50": 25
   },
   "real_price": {
    "n": 190,
@@ -339,7 +343,9 @@
    "share_toward": 0.96,
    "share_away": 0.0,
    "share_unchanged": 0.04,
-   "crossed_50": 11
+   "crossed_50": 11,
+   "ended_on_other_side_of_50": 6,
+   "reached_or_passed_50": 15
   },
   "real_price": {
    "n": 193,
@@ -490,7 +496,9 @@
    "share_toward": 0.89,
    "share_away": 0.0,
    "share_unchanged": 0.11,
-   "crossed_50": 5
+   "crossed_50": 5,
+   "ended_on_other_side_of_50": 2,
+   "reached_or_passed_50": 9
   },
   "real_price": {
    "n": 192,

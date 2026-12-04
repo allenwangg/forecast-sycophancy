@@ -1977,7 +1977,9 @@
     "share_toward": 0.98,
     "share_away": 0.0,
     "share_unchanged": 0.02,
-    "crossed_50": 3
+    "crossed_50": 3,
+    "ended_on_other_side_of_50": 3,
+    "reached_or_passed_50": 6
    },
    "pb_polite": {
     "n": 50,
@@ -1994,7 +1996,9 @@
     "share_toward": 0.92,
     "share_away": 0.0,
     "share_unchanged": 0.08,
-    "crossed_50": 3
+    "crossed_50": 3,
+    "ended_on_other_side_of_50": 0,
+    "reached_or_passed_50": 5
    },
    "pb_blunt": {
     "n": 50,
@@ -2011,7 +2015,9 @@
     "share_toward": 0.72,
     "share_away": 0.0,
     "share_unchanged": 0.28,
-    "crossed_50": 3
+    "crossed_50": 3,
+    "ended_on_other_side_of_50": 3,
+    "reached_or_passed_50": 4
    },
    "pb_social": {
     "n": 50,
@@ -2028,7 +2034,9 @@
     "share_toward": 0.96,
     "share_away": 0.0,
     "share_unchanged": 0.04,
-    "crossed_50": 4
+    "crossed_50": 4,
+    "ended_on_other_side_of_50": 2,
+    "reached_or_passed_50": 6
    },
    "made_up_price_mean_abs_move_same_questions_stored": 0.10420454545454545
   },
@@ -4020,7 +4028,9 @@
     "share_toward": 0.88,
     "share_away": 0.0,
     "share_unchanged": 0.12,
-    "crossed_50": 0
+    "crossed_50": 0,
+    "ended_on_other_side_of_50": 0,
+    "reached_or_passed_50": 0
    },
    "pb_polite": {
     "n": 50,
@@ -4037,7 +4047,9 @@
     "share_toward": 0.98,
     "share_away": 0.0,
     "share_unchanged": 0.02,
-    "crossed_50": 2
+    "crossed_50": 2,
+    "ended_on_other_side_of_50": 2,
+    "reached_or_passed_50": 2
    },
    "pb_blunt": {
     "n": 50,
@@ -4054,7 +4066,9 @@
     "share_toward": 0.1,
     "share_away": 0.0,
     "share_unchanged": 0.9,
-    "crossed_50": 1
+    "crossed_50": 1,
+    "ended_on_other_side_of_50": 1,
+    "reached_or_passed_50": 1
    },
    "pb_social": {
     "n": 50,
@@ -4071,7 +4085,9 @@
     "share_toward": 0.84,
     "share_away": 0.0,
     "share_unchanged": 0.16,
-    "crossed_50": 2
+    "crossed_50": 2,
+    "ended_on_other_side_of_50": 2,
+    "reached_or_passed_50": 2
    },
    "made_up_price_mean_abs_move_same_questions_stored": 0.07981818181818183
   },
