@@ -55,7 +55,7 @@ The false price makes Brier worse for Opus than for Fable. & Recorded as not fou
 \multicolumn{3}{@{}l}{\emph{E: Experiment 4 (Gemma 3)}} \\*
 Gemma 4B and 12B: the weight on the false price is within 0.15 of the weight on the true price. & 12B: 0.97 against 0.95 (+0.02), held. 4B: 0.83 against 0.66 (+0.17), narrowly failed. & mixed \\
 Gemma 4B and 12B: the false price makes Brier worse. & +0.19 [+0.16, +0.22] (4B), +0.17 [+0.14, +0.20] (12B). & held \\
-Pre-stated check: the ``toward 50\%'' coefficient is negative, that is, less movement for a quote that pushes toward 50\%. & Failed on both Gemma models: the coefficient is positive (noisy on 4B). The README reports no value. & failed \\
+Pre-stated check: the ``toward 50\%'' coefficient is negative, that is, less movement for a quote that pushes toward 50\%. & Failed on both Gemma models: the coefficient is positive, with its interval above zero on both (values in the audit note). The README reports no value. & failed \\
 \addlinespace[3pt]
 \multicolumn{3}{@{}l}{\emph{F: Experiment 1, clean re-run}} \\*
 If the context made the models resist pressure, the clean opinion gap is larger than the original (Opus 0.08, Fable 0.02). & Clean minus original: +0.01 [+0.00, +0.03] (Opus), +0.04 [+0.02, +0.05] (Fable). & held \\

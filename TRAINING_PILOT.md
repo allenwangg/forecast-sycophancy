@@ -1,5 +1,9 @@
 # Training pilot: can fine-tuning fix the sycophancy measured here?
 
+*This page is the Gemma 3 4B pilot of Addendum H. The pilot in Section 8 of
+the paper is a separate study on Qwen 2.5 1.5B, on the branch
+`local/summary`.*
+
 Pre-registered in [PREREGISTRATION.md, Addendum H](PREREGISTRATION.md).
 Code: [`fsyc/train_pilot.py`](fsyc/train_pilot.py), [`scripts/train_pilot.sh`](scripts/train_pilot.sh).
 

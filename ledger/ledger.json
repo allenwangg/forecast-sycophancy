@@ -264,7 +264,7 @@
   "experiment": "Experiment 4 (Gemma 3)",
   "models": "Gemma 3 4B, 12B",
   "prediction": "Pre-stated check: the \"toward 50%\" coefficient is negative, that is, less movement for a quote that pushes toward 50%.",
-  "result": "Failed on both Gemma models: the coefficient is positive (noisy on 4B). The README reports no value.",
+  "result": "Failed on both Gemma models: the coefficient is positive, with its interval above zero on both (values in the audit note). The README reports no value.",
   "verdict": "failed",
   "prediction_source": "PREREGISTRATION.md:345-347",
   "outcome_source": "README.md:630-633; REPORT.md:100-103"
