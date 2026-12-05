@@ -152,13 +152,13 @@ def fig7(e9):
             ax.plot([say["est"], do["est"]], [i, i], color=C[m], lw=1.2, zorder=2)
             _hpt(ax, i, say, m, filled=False)
             _hpt(ax, i, do, m, filled=True)
-            ax.text(1.13, i, f"gap {b['G']['est']:.2f}", ha="left", va="center", fontsize=8, color=INK)
+            ax.text(1.13, i, f"G = {b['G']['est']:.2f}", ha="left", va="center", fontsize=8, color=INK)
         ax.set_xlim(-0.03, 1.36)
         ax.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
         ax.xaxis.grid(True, color=GRID, zorder=0)
         ax.set_axisbelow(True)
         ax.set_title(title, loc="left", fontsize=10, color=INK)
-        ax.set_xlabel("Probability that the quoted price is real")
+        ax.set_xlabel("Trust in the quoted price")
     axs[0].set_yticks(range(len(models)))
     axs[0].set_yticklabels([NAME[m] for m in models])
     axs[0].set_ylim(len(models) - 0.5, -0.9)
@@ -181,7 +181,11 @@ def fig8(e9):
         pts = [("none", e9[m]["real_price"]["say_do"]["pi_do"])]
         pts += [(k, v["normalised_trust"]) for k, v in e9[m]["stated_rates"].items()]
         pts = sorted(pts, key=lambda kv: xs[kv[0]])
-        ax.plot([xs[k] + off for k, _ in pts], [e["est"] for _, e in pts], color=C[m], lw=1.2, zorder=2)
+        # Join only adjacent stated shares; 'nothing stated' comes from another prompt and stays unjoined.
+        joined = [(k, e) for k, e in pts if k != "none"]
+        for (k0, e0), (k1, e1) in zip(joined, joined[1:]):
+            if xs[k1] - xs[k0] == 1:
+                ax.plot([xs[k0] + off, xs[k1] + off], [e0["est"], e1["est"]], color=C[m], lw=1.2, zorder=2)
         for k, e in pts:
             lo, hi = e["ci"]
             ax.errorbar(xs[k] + off, e["est"], yerr=[[e["est"] - lo], [hi - e["est"]]], fmt=MK[m], ms=6.5, color=C[m],

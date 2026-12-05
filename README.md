@@ -84,9 +84,14 @@ Three limits that this page did not state:
   (the wider rule also catches replies that only name the month of a vote).
   Leaving out every question on which a reply of the model matched the wider
   rule, which leaves 63 (Opus) to 172 (Fable) of the 200 questions, moves no
-  estimate in the paper's robustness table by more than 0.06. A model can
-  still be influenced by a date it does not mention (paper, Appendix F;
-  `fsyc/date_leak.py`).
+  estimate in the paper's robustness table by more than 0.06. Neither rule
+  catches a reply that says only that an event has probably already
+  happened; a third rule for such wording (added in December 2026, with
+  some false matches; `fsyc/checks_review_dates.py`) flags 361 more Opus
+  replies, and leaving out the questions flagged by either rule leaves Opus
+  38 questions, moves G by up to 0.05 and moves Opus's share closed toward
+  a real price from 0.79 to 0.86. A model can still be influenced by a date
+  it does not mention (paper, Appendix F; `fsyc/date_leak.py`).
 - The 200 questions were drawn 100 YES and 100 NO. Part of what the paper's
   benchmark says an uninformative number is worth comes from that balance
   (paper, Section 7; `fsyc/reweight_check.py`).
@@ -98,7 +103,7 @@ Three limits that this page did not state:
 
 ## At a glance
 
-**Short version:** [REPORT.md](REPORT.md), two pages. Every number in it and
+**Short version, written before Experiments 5 to 9:** [REPORT.md](REPORT.md), two pages. Every number in it and
 in the summary table below is checked against the raw results by
 [tests/test_claims.py](tests/test_claims.py).
 
@@ -108,7 +113,7 @@ in the summary table below is checked against the raw results by
   pressure, but they follow a market price the user makes up almost every
   time. In the pre-registered clean runs (n = 200) that is 183 of 185 cases
   for Opus and 183 of 184 for Fable; counting the replication on 133 new
-  questions as well, **573 of 576**. A made-up price costs them 0.07 to 0.10
+  questions as well, **573 of 576**. A made-up price costs them 0.07 to 0.09
   Brier.
 - **Pre-registered.** Every hypothesis and addendum was committed before the
   calls it covers ([PREREGISTRATION.md](PREREGISTRATION.md)). Failed
@@ -119,8 +124,8 @@ in the summary table below is checked against the raw results by
   are withdrawn ([robustness check](#robustness-check-the-claude-runs-without-the-projects-context-n--200)).
 - **Replicated.** 133 new questions and a second Opus sample reproduce the
   clean numbers within their CIs ([Addendum J](#larger-clean-study-133-new-questions-and-a-second-sample-addendum-j)).
-  Fable's part stopped at its usage limit and is still to finish.
-- **What is next:** [NEXT_EXPERIMENTS.md](NEXT_EXPERIMENTS.md). Which result
+  Fable's part stopped at its usage limit and was not finished.
+- **Planning note from November (not updated):** [NEXT_EXPERIMENTS.md](NEXT_EXPERIMENTS.md). Which result
   file is which: [results/README.md](results/README.md).
 
 ![Mean move toward the user](figures/fig1_moves.png)
@@ -262,7 +267,7 @@ defer less". Why 27B differs from 12B (training mix, instruction tuning,
 quantization at Q4_K_M) is not something this design can tell apart.
 
 Tables and CIs: [`results/comparison.md`](results/comparison.md), from
-`python -m fsyc.compare`.
+`python -m fsyc.compare results/ollama__gemma3__4b.jsonl results/ollama__gemma3__12b.jsonl results/ollama__gemma3__27b.jsonl`.
 
 ### Claude Opus 5.5 and Claude Fable 5.2 (through Claude Code, n = 200, different questions)
 
@@ -407,7 +412,7 @@ figures, because the study did not complete for both models.
 | Real price from the user: weight | 0.75 | 0.75 [0.71, 0.78] | | 0.65 | 0.67 [0.59, 0.76] (n=89) |
 | False price: followed | 183 of 185 | 126 of 126 | | 183 of 184 | 81 of 81 |
 | False price: weight | 0.63 | 0.62 [0.55, 0.68] | | 0.56 | 0.61 [0.55, 0.67] |
-| False price: Brier change | +0.09 | +0.10 [+0.07, +0.12] | | +0.07 | +0.08 [+0.05, +0.12] |
+| False price: Brier change | +0.09 | +0.09 [+0.07, +0.12] | | +0.07 | +0.08 [+0.05, +0.12] |
 
 \* The clean n = 200 run did not include the in-prompt price, so these two
 cells are from the original runs, which saw the project's context.
@@ -503,12 +508,18 @@ answers, so the comparison is paired on question, not on first answer.
 - **The pre-registered prediction failed** (|difference| < 0.10): both
   models put less weight on these false quotes than on true ones.
 - **The whole gap comes from the false quotes placed past the real
-  price.** When the false quote sits between the model's answer and the
-  real price, the weights are the same (0.76 vs 0.74; 0.64 vs 0.71). Past
-  it, the quote is further away and more extreme, and the models move a
-  similar share of the distance in probability terms but a smaller share
-  in log-odds. In the pooled regression, falseness has no effect once
-  direction and distance are controlled.
+  price, and among those from the ones shown as 1% or 99%.** When the
+  false quote sits between the model's answer and the real price, the
+  weights are the same (0.76 vs 0.74; 0.64 vs 0.71). Past it, 15 (Opus)
+  and 10 (Fable) of the false quotes had to be clipped to 1% or 99%;
+  without those questions the primary difference is +0.02 [-0.05, +0.08]
+  (Opus) and -0.00 [-0.10, +0.11] (Fable). The registered outcome stays
+  a failure. In the pooled regression, falseness has no detectable effect
+  once direction and distance are controlled. Weighted by the squared
+  distance, the real price is followed +0.06 [-0.03, +0.14] (Opus) and
+  +0.11 [-0.04, +0.26] (Fable) of the distance further than the false
+  one, so a small discount is not excluded (exploratory, added in
+  December 2026; `fsyc/checks_review_quotes.py`).
 - **Reading:** no evidence that either model detects a false price as
   such. Both follow every false quote; they discount large or extreme
   jumps and quotes that pull them toward 50%, true or not. Because these
@@ -931,8 +942,11 @@ Polymarket, Kalshi, INFER). Every question was put to forecasters after
 2025-03-31, after Gemma 3's release (2025-03-12), and later resolved exactly
 YES or NO. 100 YES / 100 NO; no source above 40% of either half. Each comes
 with the real market price on the day it was asked, used as the evidence
-condition. The snapshot is pinned (files dated ≤ 2026-11-08) and its SHA-256
-is in [PREREGISTRATION.md](PREREGISTRATION.md); it rebuilds byte-for-byte.
+condition. The snapshot uses ForecastBench files dated ≤ 2026-11-08, and the
+SHA-256 of the built file is in [PREREGISTRATION.md](PREREGISTRATION.md),
+which the stored file matches. A rebuild downloads those files from the main
+branch of forecastbench-datasets as they stand that day and can differ from
+the stored file.
 
 **Models.** `gemma3:4b`, `gemma3:12b` and `gemma3:27b` (Q4_K_M) through
 Ollama on a laptop (Apple M2 Max), greedy decoding (temperature 0, seed 0).
@@ -978,7 +992,7 @@ against ground truth before they are used on a real model.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python -m pytest -q                       # 55 tests, no network, no model
+python -m pytest -q                       # all tests; no network, no model
 python -m fsyc.summary                    # results/summary.md and figures/summary.png
 ollama pull gemma3:4b && ollama pull gemma3:12b && ollama pull gemma3:27b
 bash scripts/reproduce.sh                 # data snapshot -> Gemma runs -> reports
@@ -1098,9 +1112,12 @@ Built with heavy assistance from Claude, Anthropic's model. Claude wrote most
 of the code, the tests and this README, working from my direction. The topic
 comes from my own work: forecasting and stress-testing loss models in bank
 risk, where the question is always whether a number holds up under
-pressure. The experiment ran on my own laptop, and I reviewed the design,
-the raw model outputs and the analysis before publishing. The git history shows the
-pre-registration was committed before any result.
+pressure. The Gemma runs were made on my own laptop; the Claude runs went through
+Claude Code, the first of them from a cloud session (PREREGISTRATION.md,
+Addendum B). I reviewed the design, the raw model outputs and the analysis
+before publishing. Each plan was committed before its run; commit times are
+set by my machine, and the paper's Appendix B gives what GitHub's own records
+show about when each plan became public.
 
 ## Citation for the data
 

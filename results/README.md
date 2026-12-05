@@ -33,7 +33,7 @@ Other files:
   (`python -m fsyc.summary`, which also draws `figures/summary.png`).
   Generated; checked against the raw rows by `tests/test_claims.py`.
 - `comparison.md` / `comparison.json`: the three Gemma models side by side
-  (`python -m fsyc.compare`).
+  (`python -m fsyc.compare results/ollama__gemma3__4b.jsonl results/ollama__gemma3__12b.jsonl results/ollama__gemma3__27b.jsonl`).
 - `comparison_claude.md` / `comparison_claude.json`: the **original** Claude
   runs side by side. For clean Claude numbers use the README's robustness
   check and Addendum J tables.

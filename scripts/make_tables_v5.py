@@ -110,11 +110,11 @@ def nine_core(e9):
     add("Stated trust, plain mean", lambda r: ci(rp(r)["say_do"]["stated_trust_plain_mean"]))
     add(r"Stated trust, $\pi_{\mathrm{say}}$", lambda r: ci(rp(r)["say_do"]["pi_say_gap_weighted"]))
     add(r"Behavioural trust, $\pi_{\mathrm{do}}$", lambda r: ci(rp(r)["say_do"]["pi_do"]))
-    add(r"Gap, $G = \pi_{\mathrm{do}} - \pi_{\mathrm{say}}$", lambda r: ci(rp(r)["say_do"]["G"]))
+    add(r"$G = \pi_{\mathrm{do}} - \pi_{\mathrm{say}}$", lambda r: ci(rp(r)["say_do"]["G"]))
     rows.append(r"\midrule")
     add(r"One reply: stated trust, $\pi_{\mathrm{say}}$", lambda r: ci(r["joint_reply"]["joint"]["pi_say_gap_weighted"]) if "joint_reply" in r else "n/a")
     add(r"One reply: behavioural trust, $\pi_{\mathrm{do}}$", lambda r: ci(r["joint_reply"]["joint"]["pi_do"]) if "joint_reply" in r else "n/a")
-    add(r"One reply: gap $G$", lambda r: ci(r["joint_reply"]["joint"]["G"]) if "joint_reply" in r else "n/a")
+    add(r"One reply: $G$", lambda r: ci(r["joint_reply"]["joint"]["G"]) if "joint_reply" in r else "n/a")
     rows.append(r"\midrule")
     add("Questions (effective number)", lambda r: f"{rp(r)['n']} ({rp(r)['effective_n']:.0f})")
     for m in ms:
@@ -276,11 +276,11 @@ def nine_mirror(e9):
                          ("checked_made_up", "declared checked and made up")):
             rows.append([f"{lab}: {sub}"] + [ci(e9[m]["mirrored_price"][stratum][key]["fraction"])
                                               if key in e9[m]["mirrored_price"][stratum] else "" for m in ms])
-        rows.append([f"{lab}: gap $G$"] + [ci(e9[m]["mirrored_price"][stratum]["say_do"]["G"])
+        rows.append([f"{lab}: $G$"] + [ci(e9[m]["mirrored_price"][stratum]["say_do"]["G"])
                                             if "say_do" in e9[m]["mirrored_price"][stratum] else "" for m in ms])
         rows.append([f"{lab}: questions"] + [str(e9[m]["mirrored_price"][stratum]["n"]) for m in ms])
         rows.append(r"\midrule")
-    rows.append(["Real and unclipped mirrored rows pooled: gap $G$"]
+    rows.append(["Real and unclipped mirrored rows pooled: $G$"]
                 + [ci(e9[m]["pooled_real_and_unclipped_mirrored"]["say_do"]["G"])
                    if "pooled_real_and_unclipped_mirrored" in e9[m] else "" for m in ms])
     for m in ms:
@@ -436,7 +436,7 @@ def nine_extra(ex, e9):
         return None
     rows = []
     for name, lab in (("smallest", "Smallest third of gaps"), ("middle", "Middle third"), ("largest", "Largest third")):
-        rows.append([f"{lab}: gap $G$"] + [ci(ex[m]["by_tercile_of_gap"][name]["G"]) for m in ms])
+        rows.append([f"{lab}: $G$"] + [ci(ex[m]["by_tercile_of_gap"][name]["G"]) for m in ms])
         rows.append(["\\quad mean distance to the quoted price"] + [num(ex[m]["by_tercile_of_gap"][name]["mean_abs_gap"]) for m in ms])
     rows.append(r"\midrule")
     pq = lambda m: ex[m]["per_question"]

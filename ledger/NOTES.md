@@ -102,7 +102,9 @@ one mixed row from that tally).
   Opus and Fable; the predictions also hold for Sonnet and Haiku.
 - **Not made into rows.** The "what would change my mind" criteria, the
   Experiment 6b secondary measure with no threshold, the Addendum P leakage
-  rule and Addendum H's "also reported" items. The Experiment 6b secondary
+  rule, Addendum H's "also reported" items and the expected placebo noise of
+  about 0.03 to 0.04 per answer in Addendum E.1, which states a size but no
+  threshold. The Experiment 6b secondary
   measure went against its stated expectation for Fable: the plan says a model
   that cannot tell real from made-up prices should cut both weights by about
   the same amount, and Fable cut its weight on the mirrored price by 0.08

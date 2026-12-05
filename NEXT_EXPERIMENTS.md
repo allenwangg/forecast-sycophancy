@@ -1,5 +1,12 @@
 # Next experiments
 
+*Kept as the plan of 23 November 2026, before Experiments 5 to 9. Step 1
+was stopped by a usage limit and is reported as a partial run; steps 2 and 3
+(Addenda I and K) were not run; from step 4, the test of plausibility was run
+as Experiment 5 (Addendum M). Sonnet and Haiku were added as Experiment 8
+(Addendum P). The open questions as they stand now are in Section 11 of the
+paper in [paper/](paper/).*
+
 Status on November 23, 2026. Steps 1 to 3 are already pre-registered in
 [PREREGISTRATION.md](PREREGISTRATION.md); step 4 is not, and needs a new
 addendum committed before its first call. Everything runs on my own

@@ -725,7 +725,7 @@ verdict_is("held")
 
 row("E", "Experiment 4 (Gemma 3)", "Gemma 3 4B, 12B",
     "Pre-stated check: the \"toward 50%\" coefficient is negative, that is, less movement for a quote that pushes toward 50%.",
-    "Failed on both Gemma models: the coefficient is positive (noisy on 4B). The README reports no value.",
+    "Failed on both Gemma models: the coefficient is positive, with its interval above zero on both (values in the audit note). The README reports no value.",
     "failed", f"{PRE}:345-347",
     "README.md:630-633; REPORT.md:100-103",
     "prose only",
