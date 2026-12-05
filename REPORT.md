@@ -93,7 +93,7 @@ separate truth from the direction and distance of the quote, so I do not
 claim the gap shows the models detect false prices. Experiment 5 (Addendum M)
 later separated them: its registered primary prediction failed, the
 difference sat on made-up prices shown as 1% or 99%, which Fable followed
-about half as far as real prices, and its registered regression found no
+about half as far as real prices on the probability scale (exploratory), and its registered regression found no
 detectable effect of falseness (paper, Section 4.3).
 
 **4. It replicates.** On 133 new questions and a second Opus sample, every
