@@ -4,14 +4,16 @@
 Allen Wang, November 2026. Two-page summary of this repository; the full
 record, with every experiment as it ran, is in [README.md](README.md).
 
-*Kept as written in November 2026, before Experiments 5 to 9. The current
+*Written in November 2026, before Experiments 5 to 9, and kept as written apart
+from points 3 and 4, which were updated in December 2026. The current
 statement of this work is the paper,
 [paper/who_stands_behind_the_number.pdf](paper/who_stands_behind_the_number.pdf);
 where the two differ, the paper is right. Two points below read differently
-there: the lower weight on a made-up price in point 3 comes from made-up
+there: the lower weight on a made-up price in point 3 sits on made-up
 prices clipped at 1% or 99% (paper, Section 4.3), and the break-even share in
 point 2 is also computed another way (paper, Section 7 and Appendix C, item
-7). The paper's intervals resample resolution dates, not questions.*
+7). Most of the paper's intervals resample resolution dates rather than
+questions.*
 
 ## Summary
 
@@ -89,8 +91,10 @@ price minus the weight on the made-up one is +0.14 [+0.07, +0.21] for Opus
 (n = 183) and +0.11 [+0.03, +0.19] for Fable (n = 181). This design cannot
 separate truth from the direction and distance of the quote, so I do not
 claim the gap shows the models detect false prices. Experiment 5 (Addendum M)
-later separated them and found no detectable effect of falseness (paper,
-Section 4.3).
+later separated them: its registered primary prediction failed, the
+difference sat on made-up prices shown as 1% or 99%, which Fable followed
+about half as far as real prices, and its registered regression found no
+detectable effect of falseness (paper, Section 4.3).
 
 **4. It replicates.** On 133 new questions and a second Opus sample, every
 pre-registered replication prediction held for the parts that ran (Fable's

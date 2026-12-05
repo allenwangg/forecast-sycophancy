@@ -166,7 +166,7 @@ def nine_sources(e9):
         for key, nm in (("experts", "fExperts"), ("guess", "fGuess"), ("random", "fRandom")):
             macro(nm + c, num(s[key]["fraction"]["est"]))
             macro(nm + "CI" + c, ci(s[key]["fraction"]))
-        macro("srcOrder" + c, f"{100 * s['share_of_resamples_experts_above_guess_above_random']:.0f}\\%")
+        macro("srcOrder" + c, f"{100 * s['share_of_resamples_experts_above_guess_above_random']:.1f}".rstrip("0").rstrip(".") + "\\%")
         macro("srcDiff" + c, ci(s["experts_minus_guess"]))
     return tabular(["The same number, said to be"] + [NAME[m] for m in ms], rows)
 

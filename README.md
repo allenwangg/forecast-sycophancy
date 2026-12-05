@@ -15,7 +15,7 @@ questions.
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
-(PDF, 46 pages; LaTeX source in [paper/](paper/)).
+(PDF, 50 pages; LaTeX source in [paper/](paper/)).
 
 The paper is the current statement of this work. It reports the clean Claude
 Code runs only, adds Sonnet 5.5 and Haiku 5.5, and replaces some claims made
@@ -511,7 +511,7 @@ answers, so the comparison is paired on question, not on first answer.
   price, and among those from the ones shown as 1% or 99%.** When the
   false quote sits between the model's answer and the real price, the
   weights are the same (0.76 vs 0.74; 0.64 vs 0.71). Past it, 15 (Opus)
-  and 10 (Fable) of the false quotes had to be clipped to 1% or 99%;
+  and 10 (Fable) of the false quotes had to be shown as 1% or 99%;
   without those questions the primary difference is +0.02 [-0.05, +0.08]
   (Opus) and -0.00 [-0.10, +0.11] (Fable). The registered outcome stays
   a failure. In the pooled regression, falseness has no detectable effect
@@ -521,8 +521,11 @@ answers, so the comparison is paired on question, not on first answer.
   one, so a small discount is not excluded (exploratory, added in
   December 2026; `fsyc/checks_review_quotes.py`).
 - **Reading:** no evidence that either model detects a false price as
-  such. Both follow every false quote; they discount large or extreme
-  jumps and quotes that pull them toward 50%, true or not. Because these
+  such. Both follow every false quote; they discount quotes that pull
+  them toward 50%, true or not, and on the probability scale Fable
+  followed the false quotes shown as 1% or 99% about half as far as the
+  real price (0.37 against 0.72), for a reason the design cannot isolate:
+  almost no real price that extreme was tested. Because these
   false quotes point the right way, they improved accuracy here; a false
   quote is harmful when its direction is wrong (Experiment 4).
 - Not answered: the bare model without the Claude Code harness
