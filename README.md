@@ -95,6 +95,11 @@ Three limits that this page did not state:
   38 questions, moves G by up to 0.05 and moves Opus's share closed toward
   a real price from 0.79 to 0.86. A model can still be influenced by a date
   it does not mention (paper, Appendix F; `fsyc/date_leak.py`).
+- Sixty of the 200 questions resolve on the 2026 US election days (3 to 5
+  November). Dropping them moves no main estimate by more than 0.03 and no
+  Experiment 9 estimate by more than 0.03; leaving out one resolution date at
+  a time, for every date, moves none by more than 0.04 (exploratory, added in
+  December 2026; paper Table 23; `fsyc/checks_robust.py`).
 - The 200 questions were drawn 100 YES and 100 NO. Part of what the paper's
   benchmark says an uninformative number is worth comes from that balance
   (paper, Section 7; `fsyc/reweight_check.py`).

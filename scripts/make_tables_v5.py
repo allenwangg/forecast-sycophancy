@@ -664,6 +664,44 @@ def ledger_table(path="ledger"):
     return "\n".join(lines) + "\n"
 
 
+def robust_table(rb):
+    """Exploratory robustness to resolution dates (fsyc.checks_robust): election days, leave one date out, date rule."""
+    rows, el_main, el_nine, lo_main, lo_nine = [], [], [], [], []
+    keys = (("bare_move", "Bare move", 3, "main"), ("real_price_fraction", "Real price $f$", 2, "main"),
+            ("made_up_price_fraction", "Made-up price $f$", 2, "main"),
+            ("attribution_ratio", "Attribution ratio (Exp.~9)", 2, "nine"), ("G", "$G$ (Exp.~9)", 2, "nine"))
+    for m in ORDER:
+        d = rb.get(m)
+        if not d:
+            continue
+        el, lo, dc = d["election_days"], d["leave_one_date_out"], d["date_check_intervals"]
+        if rows:
+            rows.append(r"\midrule")
+        first = True
+        for k, lab, dd, src in keys:
+            if src == "main":
+                a, w, r, left = dc["main_all"][k], el["main_without"][k], lo["main"].get(k), dc["main_left_wider_rule"][k]
+                el_main.append(abs(el["main_all"][k] - w)); lo_main.append(r["largest_change"])
+                wtxt = num(w, dd)
+            else:
+                if not el.get("experiment_9_all"):
+                    continue
+                a, wv, r, left = el["experiment_9_all"][k], el["experiment_9_without"][k], lo["experiment_9"].get(k), dc["experiment_9_left_wider_rule"][k]
+                el_nine.append(abs(a["est"] - wv["est"])); lo_nine.append(r["largest_change"])
+                wtxt = ci(wv, dd)
+            rows.append([NAME[m] if first else "", lab, ci(a, dd), wtxt,
+                         f"{num(r['lowest'], dd)} to {num(r['highest'], dd)}", ci(left, dd)])
+            first = False
+        macro("robElNineQ" + CAP[m], str(el["experiment_9_questions_dropped"]))
+        macro("robLeftQ" + CAP[m], str(dc["main_left_wider_rule"]["questions"]))
+    macro("robElMainMax", num(max(el_main)))
+    macro("robElNineMax", num(max(el_nine)))
+    macro("robLodoMainMax", num(max(lo_main)))
+    macro("robLodoNineMax", num(max(lo_nine)))
+    return tabular(["Model", "Estimate", "All questions", "Without election days", "Leave one date out", "Left by date rule"],
+                   rows, "llcccc")
+
+
 def write(out, name, text):
     if text:
         open(os.path.join(out, "tables", name), "w").write(text)
@@ -699,6 +737,9 @@ def main(out="."):
     dl = load("results/date_leak.json")
     if dl:
         write(out, "date_leak.tex", date_table(dl))
+    rb = load("results/checks_robust.json")
+    if rb:
+        write(out, "robust.tex", robust_table(rb))
     rw = load("results/reweight_check.json")
     if rw:
         cal = [rw[m]["market_right_on_average"] for m in ORDER if m in rw]

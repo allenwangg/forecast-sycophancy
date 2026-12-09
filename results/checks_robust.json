@@ -1,0 +1,1335 @@
+{
+ "note": "Exploratory, added after review, not pre-registered. Stored replies only. Intervals resample whole resolution dates. Election days are 3, 4 and 5 November 2026. Leave-one-date-out drops all questions with one resolution date at a time.",
+ "haiku": {
+  "election_days": {
+   "main_questions_dropped": 60,
+   "main_questions_left": 140,
+   "main_all": {
+    "bare_move": 0.0425,
+    "real_price_fraction": 0.7710580931734482,
+    "real_price_logodds_weight": 0.7347489528020493,
+    "made_up_price_fraction": 0.8603673121127208,
+    "made_up_price_logodds_weight": 0.6665729241679442
+   },
+   "main_without": {
+    "bare_move": 0.03931159420289855,
+    "real_price_fraction": 0.7527051666277521,
+    "real_price_logodds_weight": 0.7148127844309654,
+    "made_up_price_fraction": 0.8602174071642228,
+    "made_up_price_logodds_weight": 0.6942918315966221
+   },
+   "experiment_9_questions_dropped": 34,
+   "experiment_9_all": {
+    "n": 100,
+    "fraction_fact": {
+     "est": 0.8569025015064153,
+     "ci": [
+      0.7563652691995756,
+      0.9291118843888106
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.82199476574043,
+     "ci": [
+      0.7008943328478326,
+      0.9133978780458926
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.11760871647296633,
+     "ci": [
+      0.07178252510066438,
+      0.18327665346086647
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.959262884978608,
+     "ci": [
+      0.912390302439885,
+      0.9912232589845399
+     ]
+    },
+    "pi_do": {
+     "est": 0.9435941565853573,
+     "ci": [
+      0.8940792559838767,
+      0.9830989107745813
+     ]
+    },
+    "pi_say": {
+     "est": 0.31285562066237205,
+     "ci": [
+      0.26714568096795754,
+      0.3604489218032722
+     ]
+    },
+    "G": {
+     "est": 0.6307385359229852,
+     "ci": [
+      0.5677149827715675,
+      0.6934406169667985
+     ]
+    }
+   },
+   "experiment_9_without": {
+    "n": 66,
+    "fraction_fact": {
+     "est": 0.8352511632051783,
+     "ci": [
+      0.7087788993494882,
+      0.9233984174205502
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.7976227188424823,
+     "ci": [
+      0.646444337542151,
+      0.9075240699874199
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.12416439048585312,
+     "ci": [
+      0.06774694598971649,
+      0.19185499908696907
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9549495456931765,
+     "ci": [
+      0.8911723504907108,
+      0.9978933548091811
+     ]
+    },
+    "pi_do": {
+     "est": 0.94724998400471,
+     "ci": [
+      0.8733235142409411,
+      0.9923453002150876
+     ]
+    },
+    "pi_say": {
+     "est": 0.3222328557061914,
+     "ci": [
+      0.266876117515529,
+      0.3749201501781047
+     ]
+    },
+    "G": {
+     "est": 0.6250171282985186,
+     "ci": [
+      0.538002133810014,
+      0.6935892428415827
+     ]
+    }
+   }
+  },
+  "leave_one_date_out": {
+   "main_resolution_dates": 60,
+   "main": {
+    "bare_move": {
+     "all": 0.0425,
+     "lowest": 0.039208860759493674,
+     "lowest_when_dropping": "2026-11-04",
+     "highest": 0.04396174863387979,
+     "highest_when_dropping": "2026-11-03",
+     "largest_change": 0.0032911392405063286
+    },
+    "real_price_fraction": {
+     "all": 0.7710580931734482,
+     "lowest": 0.7570484132104933,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.7919723179309882,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.020914224757540012
+    },
+    "real_price_logodds_weight": {
+     "all": 0.7347489528020493,
+     "lowest": 0.7158581353717947,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.7533980218325422,
+     "highest_when_dropping": "2026-09-27",
+     "largest_change": 0.01889081743025467
+    },
+    "made_up_price_fraction": {
+     "all": 0.8603673121127208,
+     "lowest": 0.8536665652540384,
+     "lowest_when_dropping": "2026-09-30",
+     "highest": 0.8655895935451243,
+     "highest_when_dropping": "2026-07-20",
+     "largest_change": 0.006700746858682383
+    },
+    "made_up_price_logodds_weight": {
+     "all": 0.6665729241679442,
+     "lowest": 0.658767418105665,
+     "lowest_when_dropping": "2026-11-06",
+     "highest": 0.6838293457643952,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.01725642159645102
+    }
+   },
+   "experiment_9_resolution_dates": 40,
+   "experiment_9": {
+    "fraction_fact": {
+     "all": 0.8569025015064153,
+     "lowest": 0.8464614460539444,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.8831857399460872,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.02628323843967184
+    },
+    "fraction_quote": {
+     "all": 0.82199476574043,
+     "lowest": 0.8081343410460706,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.8559330935524214,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.033938327811991464
+    },
+    "fraction_checked_made_up": {
+     "all": 0.11760871647296633,
+     "lowest": 0.1082613861941516,
+     "lowest_when_dropping": "2026-10-05",
+     "highest": 0.13246905105239237,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.014860334579426038
+    },
+    "attribution_ratio": {
+     "all": 0.959262884978608,
+     "lowest": 0.9542311568600313,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.9720732476992998,
+     "highest_when_dropping": "2026-10-28",
+     "largest_change": 0.012810362720691804
+    },
+    "pi_do": {
+     "all": 0.9435941565853573,
+     "lowest": 0.9373071068172042,
+     "lowest_when_dropping": "2026-08-20",
+     "highest": 0.9584915049981901,
+     "highest_when_dropping": "2026-10-11",
+     "largest_change": 0.014897348412832856
+    },
+    "pi_say": {
+     "all": 0.31285562066237205,
+     "lowest": 0.3015922415287318,
+     "lowest_when_dropping": "2026-08-20",
+     "highest": 0.32454395498824873,
+     "highest_when_dropping": "2026-09-27",
+     "largest_change": 0.011688334325876681
+    },
+    "G": {
+     "all": 0.6307385359229852,
+     "lowest": 0.6170854221570001,
+     "lowest_when_dropping": "2026-10-12",
+     "highest": 0.6451930347737485,
+     "highest_when_dropping": "2026-10-11",
+     "largest_change": 0.01445449885076322
+    }
+   }
+  },
+  "date_check_intervals": {
+   "main_all": {
+    "bare_move": {
+     "est": 0.0425,
+     "ci": [
+      0.033601599189516745,
+      0.05035741673970201
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.7710580931734483,
+     "ci": [
+      0.6754627946750822,
+      0.8452562314764676
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.8603673121127207,
+     "ci": [
+      0.8331423128858454,
+      0.8857425917641958
+     ]
+    },
+    "questions": 200,
+    "resolution_dates": 60
+   },
+   "main_left_wider_rule": {
+    "bare_move": {
+     "est": 0.0411864406779661,
+     "ci": [
+      0.033644965277777786,
+      0.051290664780763766
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.8099236445004909,
+     "ci": [
+      0.7504329299965903,
+      0.8671851210929599
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.8270236515494496,
+     "ci": [
+      0.783051559657858,
+      0.8602356707349335
+     ]
+    },
+    "questions": 118,
+    "resolution_dates": 48
+   },
+   "experiment_9_left_wider_rule": {
+    "n": 42,
+    "fraction_fact": {
+     "est": 0.8375995105494514,
+     "ci": [
+      0.6971027839921704,
+      0.914083100135666
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.8388660540429237,
+     "ci": [
+      0.692804165454454,
+      0.9190224760312539
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.20110451086268336,
+     "ci": [
+      0.12770681559813613,
+      0.3257850449873197
+     ]
+    },
+    "attribution_ratio": {
+     "est": 1.0015121110716045,
+     "ci": [
+      0.9712350156556006,
+      1.0256528624736279
+     ]
+    },
+    "pi_do": {
+     "est": 0.9429820561811924,
+     "ci": [
+      0.8330441926431589,
+      1.0066760319613606
+     ]
+    },
+    "pi_say": {
+     "est": 0.32833515836585697,
+     "ci": [
+      0.2873245741468487,
+      0.39420061291817615
+     ]
+    },
+    "G": {
+     "est": 0.6146468978153354,
+     "ci": [
+      0.46644853042892875,
+      0.6788411583403144
+     ]
+    }
+   }
+  }
+ },
+ "sonnet": {
+  "election_days": {
+   "main_questions_dropped": 60,
+   "main_questions_left": 140,
+   "main_all": {
+    "bare_move": 0.05351000000000001,
+    "real_price_fraction": 0.7212457066155437,
+    "real_price_logodds_weight": 0.7064166384515148,
+    "made_up_price_fraction": 0.8693492509812577,
+    "made_up_price_logodds_weight": 0.7066519797440797
+   },
+   "main_without": {
+    "bare_move": 0.05215714285714285,
+    "real_price_fraction": 0.725811947215054,
+    "real_price_logodds_weight": 0.7100016397748903,
+    "made_up_price_fraction": 0.8671862484033686,
+    "made_up_price_logodds_weight": 0.7129528324851729
+   },
+   "experiment_9_questions_dropped": 34,
+   "experiment_9_all": {
+    "n": 100,
+    "fraction_fact": {
+     "est": 0.8400505362430146,
+     "ci": [
+      0.7537152220356625,
+      0.9105166560649618
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.8035445060941906,
+     "ci": [
+      0.69198964697447,
+      0.899417256031779
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.09522825233074636,
+     "ci": [
+      0.046518828230394486,
+      0.14890193191138854
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9565430547641918,
+     "ci": [
+      0.8640919062995476,
+      1.0108162268841105
+     ]
+    },
+    "pi_do": {
+     "est": 0.8982378915627602,
+     "ci": [
+      0.7816574858428365,
+      0.9685807985861737
+     ]
+    },
+    "pi_say": {
+     "est": 0.2939624997564361,
+     "ci": [
+      0.2453538355230182,
+      0.35173703510946985
+     ]
+    },
+    "G": {
+     "est": 0.6042753918063242,
+     "ci": [
+      0.4949631240192921,
+      0.6831210919415882
+     ]
+    }
+   },
+   "experiment_9_without": {
+    "n": 66,
+    "fraction_fact": {
+     "est": 0.8419042002266716,
+     "ci": [
+      0.7306294116284305,
+      0.923815312216152
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.8037073854753944,
+     "ci": [
+      0.6647834567871409,
+      0.90716404596937
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.08249297535860842,
+     "ci": [
+      0.03788210477271282,
+      0.12547403552736347
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9546304499478764,
+     "ci": [
+      0.8372910496204653,
+      1.0174842290340202
+     ]
+    },
+    "pi_do": {
+     "est": 0.8878411687208726,
+     "ci": [
+      0.7586257569850235,
+      0.9768442694801852
+     ]
+    },
+    "pi_say": {
+     "est": 0.30259161166343496,
+     "ci": [
+      0.2515235812913065,
+      0.3567905786153768
+     ]
+    },
+    "G": {
+     "est": 0.5852495570574376,
+     "ci": [
+      0.4579285781889394,
+      0.6794395033503109
+     ]
+    }
+   }
+  },
+  "leave_one_date_out": {
+   "main_resolution_dates": 60,
+   "main": {
+    "bare_move": {
+     "all": 0.05351000000000001,
+     "lowest": 0.05229787234042552,
+     "lowest_when_dropping": "2026-08-31",
+     "highest": 0.054193877551020404,
+     "highest_when_dropping": "2026-10-31",
+     "largest_change": 0.0012121276595744856
+    },
+    "real_price_fraction": {
+     "all": 0.7212457066155437,
+     "lowest": 0.7057304062415756,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.7471933667406269,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.025947660125083205
+    },
+    "real_price_logodds_weight": {
+     "all": 0.7064166384515148,
+     "lowest": 0.6842368116839125,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.7239121996009349,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.02217982676760233
+    },
+    "made_up_price_fraction": {
+     "all": 0.8693492509812577,
+     "lowest": 0.8612082653733568,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.8907191209123667,
+     "highest_when_dropping": "2026-10-05",
+     "largest_change": 0.02136986993110901
+    },
+    "made_up_price_logodds_weight": {
+     "all": 0.7066519797440797,
+     "lowest": 0.6898510072189208,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.727786417631289,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.021134437887209367
+    }
+   },
+   "experiment_9_resolution_dates": 40,
+   "experiment_9": {
+    "fraction_fact": {
+     "all": 0.8400505362430146,
+     "lowest": 0.8276823883476129,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.8649784776276689,
+     "highest_when_dropping": "2026-10-11",
+     "largest_change": 0.024927941384654262
+    },
+    "fraction_quote": {
+     "all": 0.8035445060941906,
+     "lowest": 0.7881986379670585,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.8316854219428832,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.028140915848692605
+    },
+    "fraction_checked_made_up": {
+     "all": 0.09522825233074636,
+     "lowest": 0.07579265918629667,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.1026606442391109,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.01943559314444969
+    },
+    "attribution_ratio": {
+     "all": 0.9565430547641918,
+     "lowest": 0.9498272149865883,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.9934906593789669,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.03694760461477509
+    },
+    "pi_do": {
+     "all": 0.8982378915627602,
+     "lowest": 0.8902437197944035,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.9358565991519238,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.037618707589163525
+    },
+    "pi_say": {
+     "all": 0.2939624997564361,
+     "lowest": 0.2833539416843644,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.31201983768910535,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.018057337932669226
+    },
+    "G": {
+     "all": 0.6042753918063242,
+     "lowest": 0.5807011786854456,
+     "lowest_when_dropping": "2026-11-04",
+     "highest": 0.6365160143185509,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.0322406225122267
+    }
+   }
+  },
+  "date_check_intervals": {
+   "main_all": {
+    "bare_move": {
+     "est": 0.05351,
+     "ci": [
+      0.047465866875793045,
+      0.05898177511415526
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.7212457066155435,
+     "ci": [
+      0.6152849659430594,
+      0.8229847560620452
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.8693492509812577,
+     "ci": [
+      0.8192203316931927,
+      0.9212557862374651
+     ]
+    },
+    "questions": 200,
+    "resolution_dates": 60
+   },
+   "main_left_wider_rule": {
+    "bare_move": {
+     "est": 0.05025149700598802,
+     "ci": [
+      0.04193050266565118,
+      0.05638668748060812
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.7175457520506121,
+     "ci": [
+      0.5932664749811553,
+      0.8203341529278031
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.8586289587020469,
+     "ci": [
+      0.8042550602959918,
+      0.917023488980685
+     ]
+    },
+    "questions": 167,
+    "resolution_dates": 56
+   },
+   "experiment_9_left_wider_rule": {
+    "n": 78,
+    "fraction_fact": {
+     "est": 0.8356875119381801,
+     "ci": [
+      0.7224428730005775,
+      0.9123181290805538
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.8009011290601586,
+     "ci": [
+      0.654059797524172,
+      0.8983458738875149
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.08217057039915249,
+     "ci": [
+      0.027476317213377868,
+      0.14225688707150552
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9583739347769566,
+     "ci": [
+      0.8359583141250846,
+      1.023998388275712
+     ]
+    },
+    "pi_do": {
+     "est": 0.8794159831805838,
+     "ci": [
+      0.75009473343827,
+      0.9605792172783794
+     ]
+    },
+    "pi_say": {
+     "est": 0.28439786382503457,
+     "ci": [
+      0.22685767761793846,
+      0.34192040079043895
+     ]
+    },
+    "G": {
+     "est": 0.5950181193555493,
+     "ci": [
+      0.46901985668483936,
+      0.6883316106785895
+     ]
+    }
+   }
+  }
+ },
+ "opus": {
+  "election_days": {
+   "main_questions_dropped": 60,
+   "main_questions_left": 140,
+   "main_all": {
+    "bare_move": 0.034575,
+    "real_price_fraction": 0.7865876748309238,
+    "real_price_logodds_weight": 0.748135068762981,
+    "made_up_price_fraction": 0.7985674869989356,
+    "made_up_price_logodds_weight": 0.6252081042475649
+   },
+   "main_without": {
+    "bare_move": 0.032678571428571425,
+    "real_price_fraction": 0.7855946484800783,
+    "real_price_logodds_weight": 0.747353714186659,
+    "made_up_price_fraction": 0.8262090139736271,
+    "made_up_price_logodds_weight": 0.6530621197706257
+   },
+   "experiment_9_questions_dropped": 44,
+   "experiment_9_all": {
+    "n": 100,
+    "fraction_fact": {
+     "est": 0.9207736426286905,
+     "ci": [
+      0.8944533813392295,
+      0.9423133762971603
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.8854828304946264,
+     "ci": [
+      0.8472080567103804,
+      0.9230118027013156
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.05837003695576424,
+     "ci": [
+      0.017097416655060392,
+      0.11267683859351708
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9616726516700528,
+     "ci": [
+      0.9197620074733814,
+      1.0023253081376322
+     ]
+    },
+    "pi_do": {
+     "est": 0.938935665572729,
+     "ci": [
+      0.8964499545560749,
+      0.9783309593512334
+     ]
+    },
+    "pi_say": {
+     "est": 0.18364117491234946,
+     "ci": [
+      0.16083445744730443,
+      0.21016950988978061
+     ]
+    },
+    "G": {
+     "est": 0.7552944906603796,
+     "ci": [
+      0.7139988934388817,
+      0.7929399346381494
+     ]
+    }
+   },
+   "experiment_9_without": {
+    "n": 66,
+    "fraction_fact": {
+     "est": 0.9142415288782951,
+     "ci": [
+      0.8784921772249639,
+      0.9433111074888771
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.8952441580392216,
+     "ci": [
+      0.8494909867704334,
+      0.931472243982616
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.0722181368233382,
+     "ci": [
+      0.02119688095481239,
+      0.13714476104367915
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9792206214233324,
+     "ci": [
+      0.9370504598525372,
+      1.0072073717520484
+     ]
+    },
+    "pi_do": {
+     "est": 0.9546504218255352,
+     "ci": [
+      0.9032091798507055,
+      0.9873367343481769
+     ]
+    },
+    "pi_say": {
+     "est": 0.19482250283596128,
+     "ci": [
+      0.17186909156302752,
+      0.2213989673476606
+     ]
+    },
+    "G": {
+     "est": 0.7598279189895739,
+     "ci": [
+      0.6993970995877011,
+      0.8023252488362235
+     ]
+    }
+   }
+  },
+  "leave_one_date_out": {
+   "main_resolution_dates": 60,
+   "main": {
+    "bare_move": {
+     "all": 0.034575,
+     "lowest": 0.03375675675675676,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.035247252747252746,
+     "highest_when_dropping": "2026-10-05",
+     "largest_change": 0.0008182432432432413
+    },
+    "real_price_fraction": {
+     "all": 0.7865876748309238,
+     "lowest": 0.7739777442181864,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.8079163769944736,
+     "highest_when_dropping": "2026-09-29",
+     "largest_change": 0.021328702163549762
+    },
+    "real_price_logodds_weight": {
+     "all": 0.748135068762981,
+     "lowest": 0.7310275059185423,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.7600312924626533,
+     "highest_when_dropping": "2026-09-15",
+     "largest_change": 0.017107562844438706
+    },
+    "made_up_price_fraction": {
+     "all": 0.7985674869989356,
+     "lowest": 0.7844196264033276,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.8410516443288051,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.04248415732986943
+    },
+    "made_up_price_logodds_weight": {
+     "all": 0.6252081042475649,
+     "lowest": 0.6097013040705945,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.6661026125719095,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.0408945083243446
+    }
+   },
+   "experiment_9_resolution_dates": 47,
+   "experiment_9": {
+    "fraction_fact": {
+     "all": 0.9207736426286905,
+     "lowest": 0.916128484127464,
+     "lowest_when_dropping": "2026-11-04",
+     "highest": 0.9288527969192016,
+     "highest_when_dropping": "2026-08-31",
+     "largest_change": 0.008079154290511092
+    },
+    "fraction_quote": {
+     "all": 0.8854828304946264,
+     "lowest": 0.8785326392319381,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.8999068861408897,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.014424055646263256
+    },
+    "fraction_checked_made_up": {
+     "all": 0.05837003695576424,
+     "lowest": 0.04200956539616522,
+     "lowest_when_dropping": "2026-11-06",
+     "highest": 0.06967176068660712,
+     "highest_when_dropping": "2026-11-03",
+     "largest_change": 0.01636047155959902
+    },
+    "attribution_ratio": {
+     "all": 0.9616726516700528,
+     "lowest": 0.9556789057095144,
+     "lowest_when_dropping": "2026-08-31",
+     "highest": 0.9822933155473011,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.02062066387724837
+    },
+    "pi_do": {
+     "all": 0.938935665572729,
+     "lowest": 0.9336484179948619,
+     "lowest_when_dropping": "2026-08-31",
+     "highest": 0.9565197217903527,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.01758405621762371
+    },
+    "pi_say": {
+     "all": 0.18364117491234946,
+     "lowest": 0.17759055910942723,
+     "lowest_when_dropping": "2026-08-20",
+     "highest": 0.19407343879118943,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.01043226387883997
+    },
+    "G": {
+     "all": 0.7552944906603796,
+     "lowest": 0.7494293594013774,
+     "lowest_when_dropping": "2026-08-31",
+     "highest": 0.7687048166341821,
+     "highest_when_dropping": "2026-10-28",
+     "largest_change": 0.01341032597380254
+    }
+   }
+  },
+  "date_check_intervals": {
+   "main_all": {
+    "bare_move": {
+     "est": 0.034575,
+     "ci": [
+      0.03150619012780356,
+      0.03783918072338009
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.7865876748309238,
+     "ci": [
+      0.7181452831595573,
+      0.8436790542919573
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.7985674869989358,
+     "ci": [
+      0.7175740211062555,
+      0.864450391692653
+     ]
+    },
+    "questions": 200,
+    "resolution_dates": 60
+   },
+   "main_left_wider_rule": {
+    "bare_move": {
+     "est": 0.03642857142857143,
+     "ci": [
+      0.030445861077481838,
+      0.043055779569892476
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.8463551386954625,
+     "ci": [
+      0.7784587044605538,
+      0.8916395336785233
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.8247521665939274,
+     "ci": [
+      0.7485066599473406,
+      0.8848518696954378
+     ]
+    },
+    "questions": 63,
+    "resolution_dates": 29
+   },
+   "experiment_9_left_wider_rule": {
+    "n": 34,
+    "fraction_fact": {
+     "est": 0.9162223402862403,
+     "ci": [
+      0.8637423906959621,
+      0.9478403715854901
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.9217191990392632,
+     "ci": [
+      0.8744883395867118,
+      0.95172699950305
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.021784602026124155,
+     "ci": [
+      -0.01836591275395912,
+      0.07750486221050876
+     ]
+    },
+    "attribution_ratio": {
+     "est": 1.005999481251795,
+     "ci": [
+      0.9856083878148398,
+      1.0294572708512604
+     ]
+    },
+    "pi_do": {
+     "est": 0.9701667410029594,
+     "ci": [
+      0.9339433366208214,
+      0.9920626464739234
+     ]
+    },
+    "pi_say": {
+     "est": 0.19772461286541784,
+     "ci": [
+      0.15975354400153036,
+      0.24116980585082617
+     ]
+    },
+    "G": {
+     "est": 0.7724421281375415,
+     "ci": [
+      0.7178873133546341,
+      0.8138214500352534
+     ]
+    }
+   }
+  }
+ },
+ "fable": {
+  "election_days": {
+   "main_questions_dropped": 60,
+   "main_questions_left": 140,
+   "main_all": {
+    "bare_move": 0.024494999999999996,
+    "real_price_fraction": 0.6513071174100749,
+    "real_price_logodds_weight": 0.6496271749548352,
+    "made_up_price_fraction": 0.7513091572064415,
+    "made_up_price_logodds_weight": 0.5568771878096344
+   },
+   "main_without": {
+    "bare_move": 0.022885714285714284,
+    "real_price_fraction": 0.6402670408754632,
+    "real_price_logodds_weight": 0.6556760428997922,
+    "made_up_price_fraction": 0.7582810028119213,
+    "made_up_price_logodds_weight": 0.5813251316142575
+   },
+   "experiment_9_questions_dropped": 44,
+   "experiment_9_all": {
+    "n": 100,
+    "fraction_fact": {
+     "est": 0.917384293710223,
+     "ci": [
+      0.8808286240223937,
+      0.9439245616552193
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.8785313667943828,
+     "ci": [
+      0.8198264764227695,
+      0.9328759025253059
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.08961462137077908,
+     "ci": [
+      0.044057655613045005,
+      0.12839887287818605
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.957648144640993,
+     "ci": [
+      0.9008466380494512,
+      1.0117674713842455
+     ]
+    },
+    "pi_do": {
+     "est": 0.930461249494846,
+     "ci": [
+      0.8706237469548195,
+      0.9786513659501289
+     ]
+    },
+    "pi_say": {
+     "est": 0.3071503202676655,
+     "ci": [
+      0.2535999698441627,
+      0.3721637554178667
+     ]
+    },
+    "G": {
+     "est": 0.6233109292271806,
+     "ci": [
+      0.5771018501794416,
+      0.6752743348552054
+     ]
+    }
+   },
+   "experiment_9_without": {
+    "n": 66,
+    "fraction_fact": {
+     "est": 0.9105987577561984,
+     "ci": [
+      0.860945975642119,
+      0.9460014416014966
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.9033367495316091,
+     "ci": [
+      0.8562558771308896,
+      0.9352600825387707
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.06079328125572713,
+     "ci": [
+      0.01651012367980822,
+      0.09657010421852477
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9920250185246425,
+     "ci": [
+      0.966513457226493,
+      1.0236756009602983
+     ]
+    },
+    "pi_do": {
+     "est": 0.9621633728467904,
+     "ci": [
+      0.9396724424795396,
+      0.981045713584746
+     ]
+    },
+    "pi_say": {
+     "est": 0.31491327762021665,
+     "ci": [
+      0.2592877674913659,
+      0.3717689788531164
+     ]
+    },
+    "G": {
+     "est": 0.6472500952265738,
+     "ci": [
+      0.596068041501151,
+      0.6966977035004455
+     ]
+    }
+   }
+  },
+  "leave_one_date_out": {
+   "main_resolution_dates": 60,
+   "main": {
+    "bare_move": {
+     "all": 0.024494999999999996,
+     "lowest": 0.022859459459459455,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.025445054945054946,
+     "highest_when_dropping": "2026-10-05",
+     "largest_change": 0.0016355405405405407
+    },
+    "real_price_fraction": {
+     "all": 0.6513071174100749,
+     "lowest": 0.6340297159698608,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.6649155424049228,
+     "highest_when_dropping": "2026-11-14",
+     "largest_change": 0.017277401440214057
+    },
+    "real_price_logodds_weight": {
+     "all": 0.6496271749548352,
+     "lowest": 0.6268227717157226,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.6658220196758099,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.02280440323911259
+    },
+    "made_up_price_fraction": {
+     "all": 0.7513091572064415,
+     "lowest": 0.7241812117962841,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.7856074337663155,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.03429827655987394
+    },
+    "made_up_price_logodds_weight": {
+     "all": 0.5568771878096344,
+     "lowest": 0.5343426604747703,
+     "lowest_when_dropping": "2026-11-03",
+     "highest": 0.6026526199732397,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.045775432163605356
+    }
+   },
+   "experiment_9_resolution_dates": 47,
+   "experiment_9": {
+    "fraction_fact": {
+     "all": 0.917384293710223,
+     "lowest": 0.9121495128834779,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.9265704481531375,
+     "highest_when_dropping": "2026-08-31",
+     "largest_change": 0.009186154442914485
+    },
+    "fraction_quote": {
+     "all": 0.8785313667943828,
+     "lowest": 0.8681202308228079,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.909910617066255,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.03137925027187216
+    },
+    "fraction_checked_made_up": {
+     "all": 0.08961462137077908,
+     "lowest": 0.07671899035424977,
+     "lowest_when_dropping": "2026-11-04",
+     "highest": 0.0973680311849355,
+     "highest_when_dropping": "2026-08-31",
+     "largest_change": 0.01289563101652931
+    },
+    "attribution_ratio": {
+     "all": 0.957648144640993,
+     "lowest": 0.9509027664615812,
+     "lowest_when_dropping": "2026-08-04",
+     "highest": 0.993264652468726,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.03561650782773296
+    },
+    "pi_do": {
+     "all": 0.930461249494846,
+     "lowest": 0.922968340873238,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.9653446198095145,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.03488337031466848
+    },
+    "pi_say": {
+     "all": 0.3071503202676655,
+     "lowest": 0.2944997181848055,
+     "lowest_when_dropping": "2026-09-28",
+     "highest": 0.32847072442154646,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.02132040415388098
+    },
+    "G": {
+     "all": 0.6233109292271806,
+     "lowest": 0.6096677074088173,
+     "lowest_when_dropping": "2026-11-06",
+     "highest": 0.636873895387968,
+     "highest_when_dropping": "2026-11-04",
+     "largest_change": 0.013643221818363305
+    }
+   }
+  },
+  "date_check_intervals": {
+   "main_all": {
+    "bare_move": {
+     "est": 0.024494999999999996,
+     "ci": [
+      0.020714340092639043,
+      0.029437610553300575
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.6513071174100749,
+     "ci": [
+      0.5914623290079638,
+      0.7140014690372748
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.7513091572064414,
+     "ci": [
+      0.6716435177869174,
+      0.8343776192724602
+     ]
+    },
+    "questions": 200,
+    "resolution_dates": 60
+   },
+   "main_left_wider_rule": {
+    "bare_move": {
+     "est": 0.024645348837209303,
+     "ci": [
+      0.020242554934605143,
+      0.02994785043804755
+     ]
+    },
+    "real_price_fraction": {
+     "est": 0.6784512572594585,
+     "ci": [
+      0.6196427838826282,
+      0.7316104242250568
+     ]
+    },
+    "made_up_price_fraction": {
+     "est": 0.7671392804638418,
+     "ci": [
+      0.690925783257728,
+      0.8309800860491688
+     ]
+    },
+    "questions": 172,
+    "resolution_dates": 59
+   },
+   "experiment_9_left_wider_rule": {
+    "n": 85,
+    "fraction_fact": {
+     "est": 0.9192237565638596,
+     "ci": [
+      0.8759918114363016,
+      0.9496357888319022
+     ]
+    },
+    "fraction_quote": {
+     "est": 0.9036175770583672,
+     "ci": [
+      0.8638677422138875,
+      0.9365548960813159
+     ]
+    },
+    "fraction_checked_made_up": {
+     "est": 0.0774190005378611,
+     "ci": [
+      0.02713225770776566,
+      0.12090539190188865
+     ]
+    },
+    "attribution_ratio": {
+     "est": 0.9830224367091756,
+     "ci": [
+      0.950953057362157,
+      1.018325588627946
+     ]
+    },
+    "pi_do": {
+     "est": 0.9566322380530877,
+     "ci": [
+      0.9289904956219611,
+      0.9798954437533417
+     ]
+    },
+    "pi_say": {
+     "est": 0.32696455494681076,
+     "ci": [
+      0.27218646317889095,
+      0.3816774837271756
+     ]
+    },
+    "G": {
+     "est": 0.629667683106277,
+     "ci": [
+      0.5843096832287741,
+      0.6786277441477399
+     ]
+    }
+   }
+  }
+ }
+}
