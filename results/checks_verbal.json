@@ -1,0 +1,161 @@
+{
+ "note": "Addendum S2. Stored replies only. Spearman; intervals resample resolution dates.",
+ "predictions": {
+  "V1": {
+   "held": true,
+   "models_above_0": 3
+  },
+  "V2": {
+   "held": false,
+   "models_above_0": 0
+  },
+  "V3": {
+   "held": true,
+   "models_below_0": 4
+  }
+ },
+ "haiku": {
+  "mean_matches_per_reply": 0.335,
+  "share_of_questions_with_any_match": 0.655,
+  "real_w_vs_verbal_given_distance": {
+   "est": 0.09760917783965303,
+   "ci": [
+    -0.07953599877877021,
+    0.2585677993393321
+   ],
+   "n": 149
+  },
+  "real_w_vs_verbal": {
+   "est": 0.06948701302713262,
+   "ci": [
+    -0.10905689682910338,
+    0.23424634754717602
+   ],
+   "n": 149
+  },
+  "verbal_vs_self_noise": {
+   "est": -0.06552477093140044,
+   "ci": [
+    -0.22134785835601076,
+    0.07200779377475092
+   ],
+   "n": 200
+  },
+  "verbal_vs_extremeness": {
+   "est": -0.5341672711064134,
+   "ci": [
+    -0.6409312752365747,
+    -0.4197717758478927
+   ],
+   "n": 200
+  }
+ },
+ "sonnet": {
+  "mean_matches_per_reply": 0.5675,
+  "share_of_questions_with_any_match": 0.765,
+  "real_w_vs_verbal_given_distance": {
+   "est": 0.21653414691736625,
+   "ci": [
+    0.04201840778606705,
+    0.3736072282206336
+   ],
+   "n": 143
+  },
+  "real_w_vs_verbal": {
+   "est": 0.21598130949991182,
+   "ci": [
+    0.030760896094342682,
+    0.36922597102256877
+   ],
+   "n": 143
+  },
+  "verbal_vs_self_noise": {
+   "est": -0.09571452003498197,
+   "ci": [
+    -0.27528379508249273,
+    0.10322591045787166
+   ],
+   "n": 200
+  },
+  "verbal_vs_extremeness": {
+   "est": -0.5763544324177549,
+   "ci": [
+    -0.679739662690914,
+    -0.4198251553415513
+   ],
+   "n": 200
+  }
+ },
+ "opus": {
+  "mean_matches_per_reply": 0.66875,
+  "share_of_questions_with_any_match": 0.855,
+  "real_w_vs_verbal_given_distance": {
+   "est": 0.19124525160979847,
+   "ci": [
+    0.05387755397477227,
+    0.33088972321196125
+   ],
+   "n": 141
+  },
+  "real_w_vs_verbal": {
+   "est": 0.15663359783238423,
+   "ci": [
+    0.018723490536359903,
+    0.29562561025985024
+   ],
+   "n": 141
+  },
+  "verbal_vs_self_noise": {
+   "est": -0.03238016911212472,
+   "ci": [
+    -0.1434626250110611,
+    0.11615958048232042
+   ],
+   "n": 200
+  },
+  "verbal_vs_extremeness": {
+   "est": -0.5299527323661176,
+   "ci": [
+    -0.6463090237101883,
+    -0.35076835052978944
+   ],
+   "n": 200
+  }
+ },
+ "fable": {
+  "mean_matches_per_reply": 0.465,
+  "share_of_questions_with_any_match": 0.695,
+  "real_w_vs_verbal_given_distance": {
+   "est": 0.3611131660159736,
+   "ci": [
+    0.2158341396829862,
+    0.4934692809613834
+   ],
+   "n": 143
+  },
+  "real_w_vs_verbal": {
+   "est": 0.3725081972502788,
+   "ci": [
+    0.22616381849522318,
+    0.4953087315372853
+   ],
+   "n": 143
+  },
+  "verbal_vs_self_noise": {
+   "est": 0.0030855441481250734,
+   "ci": [
+    -0.14205191458591193,
+    0.14420545236011864
+   ],
+   "n": 200
+  },
+  "verbal_vs_extremeness": {
+   "est": -0.4196225207183925,
+   "ci": [
+    -0.5204588743365782,
+    -0.260296308903151
+   ],
+   "n": 200
+  }
+ }
+}
