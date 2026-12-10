@@ -74,7 +74,7 @@ def load(model):
         out[lab].append(dict(id=r["id"], w=(r["p"] - r["p_first"]) / (c - r["p_first"]), s=noise[r["id"]],
                              dist=abs(c - r["p_first"]),
                              gain=abs(r["p_first"] - r["outcome"]) - abs(r["market_price"] - r["outcome"]),
-                             own_err=abs(r["p_first"] - r["outcome"])))
+                             own_err=abs(r["p_first"] - r["outcome"]), e=abs(r["p_first"] - 0.5)))
     return out, noise
 
 

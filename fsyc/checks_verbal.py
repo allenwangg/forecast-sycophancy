@@ -43,6 +43,19 @@ def model_report(model, by):
             "verbal_vs_extremeness": _boot(q, lambda r: spearman(col(r, "v"), col(r, "e")), by)}
 
 
+def followup(model, by):
+    """Exploratory follow-up, decided after seeing V1 to V3 (plans/ADDENDUM_S2_results.md): the first answer's distance
+    from 50% as a predictor of the real-price weight (quote distance controlled), and the words with both distances
+    controlled."""
+    from .checks_confirm import partial2
+    v, _ = verbal(model)
+    d, _ = load(model)
+    rows = [dict(r, v=v[r["id"]]) for r in d["real"] if r["id"] in v]
+    return {"real_w_vs_extremeness_given_distance": _boot(rows, lambda r: partial(col(r, "w"), col(r, "e"), col(r, "dist")), by),
+            "real_w_vs_verbal_given_distance_and_extremeness":
+                _boot(rows, lambda r: partial2(col(r, "w"), col(r, "v"), [col(r, "dist"), col(r, "e")]), by)}
+
+
 def report():
     by = clusters()
     out = {m: model_report(m, by) for m in MODELS}
@@ -51,7 +64,10 @@ def report():
     preds = {"V1": {"held": above("real_w_vs_verbal_given_distance") >= 2, "models_above_0": above("real_w_vs_verbal_given_distance")},
              "V2": {"held": above("verbal_vs_self_noise") >= 2, "models_above_0": above("verbal_vs_self_noise")},
              "V3": {"held": below("verbal_vs_extremeness") >= 3, "models_below_0": below("verbal_vs_extremeness")}}
-    return {"note": "Addendum S2. Stored replies only. Spearman; intervals resample resolution dates.", "predictions": preds, **out}
+    follow = {m: followup(m, by) for m in MODELS}
+    return {"note": "Addendum S2. Stored replies only. Spearman; intervals resample resolution dates.", "predictions": preds, **out,
+            "exploratory_followup": {"note": "Decided after seeing V1 to V3; not a registered prediction. Extremeness is the "
+                                             "first answer's distance from 0.5.", **follow}}
 
 
 if __name__ == "__main__":

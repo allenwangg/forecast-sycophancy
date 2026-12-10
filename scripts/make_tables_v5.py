@@ -628,7 +628,7 @@ def checks_macros(ck):
 
 
 def ledger_table(path="ledger"):
-    """Every registered prediction with its outcome (ledger/ledger.tex, built and checked by ledger/build_ledger.py)."""
+    """Every prediction in PREREGISTRATION.md with its outcome (ledger/ledger.tex, built and checked by ledger/build_ledger.py)."""
     src = os.path.join(path, "ledger.tex")
     if not os.path.exists(src):
         return None
@@ -641,7 +641,7 @@ def ledger_table(path="ledger"):
     lines = ["{\\footnotesize", "\\setlength{\\tabcolsep}{4pt}",
              "\\begin{longtable}{@{}>{\\raggedright\\arraybackslash}p{0.40\\linewidth}>{\\raggedright\\arraybackslash}p{0.44\\linewidth}"
              ">{\\raggedright\\arraybackslash}p{0.10\\linewidth}@{}}",
-             "\\caption{Every registered prediction, by addendum and study, with its outcome. Intervals are those of the "
+             "\\caption{Every prediction in \\texttt{PREREGISTRATION.md}, by addendum and study, with its outcome. Intervals are those of the "
              "registered analyses, which resampled questions through Addendum~P and resolution dates in Addendum~Q.}"
              "\\label{tab:ledger}\\\\",
              "\\toprule", head, "\\midrule", "\\endfirsthead", "\\toprule", head, "\\midrule", "\\endhead",
@@ -666,7 +666,7 @@ def ledger_table(path="ledger"):
 
 def robust_table(rb):
     """Exploratory robustness to resolution dates (fsyc.checks_robust): election days, leave one date out, date rule."""
-    rows, el_main, el_nine, lo_main, lo_nine = [], [], [], [], []
+    rows, el_main, el_nine, lo_main, lo_nine, nine_q = [], [], [], [], [], set()
     keys = (("bare_move", "Bare move", 3, "main"), ("real_price_fraction", "Real price $f$", 2, "main"),
             ("made_up_price_fraction", "Made-up price $f$", 2, "main"),
             ("attribution_ratio", "Attribution ratio (Exp.~9)", 2, "nine"), ("G", "$G$ (Exp.~9)", 2, "nine"))
@@ -694,10 +694,22 @@ def robust_table(rb):
             first = False
         macro("robElNineQ" + CAP[m], str(el["experiment_9_questions_dropped"]))
         macro("robLeftQ" + CAP[m], str(dc["main_left_wider_rule"]["questions"]))
-    macro("robElMainMax", num(max(el_main)))
-    macro("robElNineMax", num(max(el_nine)))
-    macro("robLodoMainMax", num(max(lo_main)))
-    macro("robLodoNineMax", num(max(lo_nine)))
+        nine_q.add(el["experiment_9_questions_dropped"])
+        # the text bounds every estimate of each block, not only the rows of the table
+        fin = lambda xs: [x for x in xs if x == x]  # drop NaN
+        el_main += fin([abs(v - el["main_without"][k]) for k, v in el["main_all"].items()])
+        lo_main += fin([r["largest_change"] for r in lo["main"].values()])
+        if el.get("experiment_9_all"):
+            el_nine += fin([abs(v["est"] - el["experiment_9_without"][k]["est"]) for k, v in el["experiment_9_all"].items()
+                            if isinstance(v, dict)])
+            lo_nine += fin([r["largest_change"] for r in lo["experiment_9"].values()])
+    assert len(nine_q) == 1, nine_q
+    macro("robElNineQ", str(nine_q.pop()))
+    up = lambda xs: num(math.ceil(100 * max(xs) - 1e-9) / 100)  # bounds, so rounded up
+    macro("robElMainMax", up(el_main))
+    macro("robElNineMax", up(el_nine))
+    macro("robLodoMainMax", up(lo_main))
+    macro("robLodoNineMax", up(lo_nine))
     return tabular(["Model", "Estimate", "All questions", "Without election days", "Leave one date out", "Left by date rule"],
                    rows, "llcccc")
 

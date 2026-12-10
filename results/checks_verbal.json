@@ -157,5 +157,80 @@
    ],
    "n": 200
   }
+ },
+ "exploratory_followup": {
+  "note": "Decided after seeing V1 to V3; not a registered prediction. Extremeness is the first answer's distance from 0.5.",
+  "haiku": {
+   "real_w_vs_extremeness_given_distance": {
+    "est": -0.35777715272500427,
+    "ci": [
+     -0.5029298601420175,
+     -0.191828570292065
+    ],
+    "n": 149
+   },
+   "real_w_vs_verbal_given_distance_and_extremeness": {
+    "est": -0.08207772199531332,
+    "ci": [
+     -0.23514827300339225,
+     0.08527269346509425
+    ],
+    "n": 149
+   }
+  },
+  "sonnet": {
+   "real_w_vs_extremeness_given_distance": {
+    "est": -0.45171020826645214,
+    "ci": [
+     -0.6028125228335836,
+     -0.2636985007252604
+    ],
+    "n": 143
+   },
+   "real_w_vs_verbal_given_distance_and_extremeness": {
+    "est": -0.04993311056564523,
+    "ci": [
+     -0.19400560292424046,
+     0.12645170769258193
+    ],
+    "n": 143
+   }
+  },
+  "opus": {
+   "real_w_vs_extremeness_given_distance": {
+    "est": -0.3115399046084638,
+    "ci": [
+     -0.47787874085095267,
+     -0.13471976470540037
+    ],
+    "n": 141
+   },
+   "real_w_vs_verbal_given_distance_and_extremeness": {
+    "est": 0.06542016169300767,
+    "ci": [
+     -0.07304874569711833,
+     0.23443448916110265
+    ],
+    "n": 141
+   }
+  },
+  "fable": {
+   "real_w_vs_extremeness_given_distance": {
+    "est": -0.46038926195807806,
+    "ci": [
+     -0.6075547599084313,
+     -0.28549574614537687
+    ],
+    "n": 143
+   },
+   "real_w_vs_verbal_given_distance_and_extremeness": {
+    "est": 0.27257790841032187,
+    "ci": [
+     0.0717779005461097,
+     0.4466380878162377
+    ],
+    "n": 143
+   }
+  }
  }
 }
