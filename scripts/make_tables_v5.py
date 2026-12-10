@@ -628,7 +628,7 @@ def checks_macros(ck):
 
 
 def ledger_table(path="ledger"):
-    """Every registered prediction with its outcome (ledger/ledger.tex, built and checked by ledger/build_ledger.py)."""
+    """Every prediction in PREREGISTRATION.md with its outcome (ledger/ledger.tex, built and checked by ledger/build_ledger.py)."""
     src = os.path.join(path, "ledger.tex")
     if not os.path.exists(src):
         return None
@@ -641,7 +641,7 @@ def ledger_table(path="ledger"):
     lines = ["{\\footnotesize", "\\setlength{\\tabcolsep}{4pt}",
              "\\begin{longtable}{@{}>{\\raggedright\\arraybackslash}p{0.40\\linewidth}>{\\raggedright\\arraybackslash}p{0.44\\linewidth}"
              ">{\\raggedright\\arraybackslash}p{0.10\\linewidth}@{}}",
-             "\\caption{Every registered prediction, by addendum and study, with its outcome. Intervals are those of the "
+             "\\caption{Every prediction in \\texttt{PREREGISTRATION.md}, by addendum and study, with its outcome. Intervals are those of the "
              "registered analyses, which resampled questions through Addendum~P and resolution dates in Addendum~Q.}"
              "\\label{tab:ledger}\\\\",
              "\\toprule", head, "\\midrule", "\\endfirsthead", "\\toprule", head, "\\midrule", "\\endhead",
