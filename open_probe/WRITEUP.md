@@ -4,7 +4,6 @@ Draft, December 9 2026. Not peer reviewed. Open models only (Qwen 2.5 1.5B Instr
 Plan, predictions and an amendment were written and hashed before the runs they cover (PREREGISTRATION.md,
 AMENDMENT_A.md, prereg_hashes.txt). Predictions are Claude's proposals. Not Claude, not part of paper v5.
 
-[CONTRIBUTIONS AND AI USE: Allen to write.]
 
 ## Question
 The Pushback Test shows Claude models moving toward numbers users give them. From outside, a model that changes its answer
