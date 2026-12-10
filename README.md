@@ -15,7 +15,7 @@ questions.
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
-(PDF, 50 pages; LaTeX source in [paper/](paper/)).
+(PDF, 55 pages; LaTeX source in [paper/](paper/)).
 
 The paper is the current statement of this work. It reports the clean Claude
 Code runs only, adds Sonnet 5.5 and Haiku 5.5, and replaces some claims made
@@ -87,19 +87,24 @@ Three limits that this page did not state:
   (the wider rule also catches replies that only name the month of a vote).
   Leaving out every question on which a reply of the model matched the wider
   rule, which leaves 63 (Opus) to 172 (Fable) of the 200 questions, moves no
-  estimate in the paper's robustness table by more than 0.06. Neither rule
+  estimate in the paper's table of date references (Table 23) by more than
+  0.06. Neither rule
   catches a reply that says only that an event has probably already
   happened; a third rule for such wording (added in December 2026, with
   some false matches; `fsyc/checks_review_dates.py`) flags 361 more Opus
   replies, and leaving out the questions flagged by either rule leaves Opus
   38 questions, moves G by up to 0.05 and moves Opus's share closed toward
   a real price from 0.79 to 0.86. A model can still be influenced by a date
-  it does not mention (paper, Appendix F; `fsyc/date_leak.py`).
+  it does not mention (paper, Appendix H; `fsyc/date_leak.py`).
 - Sixty of the 200 questions resolve on the 2026 US election days (3 to 5
-  November). Dropping them moves no main estimate by more than 0.03 and no
-  Experiment 9 estimate by more than 0.04; leaving out one resolution date at
-  a time, for every date, moves none by more than 0.05 (exploratory, added in
-  December 2026; paper Table 23; `fsyc/checks_robust.py`).
+  November). Dropping them moves none of the estimates that the check
+  recomputes (five from the main runs, seven from Experiment 9) by more than
+  0.03 in the main runs or 0.04 in Experiment 9; leaving out one resolution
+  date at a time, for every date, moves none of them by more than 0.05.
+  Estimates on smaller subsets can move more: without the election days,
+  Fable's share closed toward mirrored prices shown as 1% or 99% in
+  Experiment 9 goes from 0.79 to 0.91 (exploratory, added in December 2026;
+  paper Table 24 and Appendix H; `fsyc/checks_robust.py`).
 - The 200 questions were drawn 100 YES and 100 NO. Part of what the paper's
   benchmark says an uninformative number is worth comes from that balance
   (paper, Section 7; `fsyc/reweight_check.py`).

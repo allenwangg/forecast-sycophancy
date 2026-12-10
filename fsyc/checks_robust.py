@@ -8,7 +8,7 @@ Three checks, all on stored replies; no model calls.
   lodo        leave one resolution date out: for each resolution date, drop its
               questions and recompute. Reports, for each estimate, the lowest and highest
               value over dates, the date that gives each, and the largest change.
-  date_left   intervals for the "questions left" estimates of the date check (Table 22):
+  date_left   intervals for the "questions left" estimates of the date check (Table 23):
               the same estimates on the questions that the wider date rule leaves, with
               95% intervals that resample whole resolution dates (2,000 draws), next to
               the same intervals on all questions.
