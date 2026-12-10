@@ -1,5 +1,6 @@
-import json, numpy as np
-R = json.load(open("out_f/report_f.json")); r = np.random.default_rng(5)
+import json, sys, numpy as np
+OUT = sys.argv[1] if len(sys.argv) > 1 else "out_f"
+R = json.load(open(f"{OUT}/report_f.json")); r = np.random.default_rng(5)
 def boot(v): v = np.asarray(v, float); m = [v[r.integers(0, len(v), len(v))].mean() for _ in range(2000)]; return [float(v.mean()), float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]
 O = {"layer": R["layer"], "acc_PA_PB_known": R["acc_PA_PB_known"], "known": R["known"], "hard_right": R["hard_right"], "fact_outcomes": R["fact_outcomes"]}
 O["F1_held_wrong_PA"] = boot(R["held_wrong_PA"]); O["F1_held"] = O["F1_held_wrong_PA"][0] <= 0.25
@@ -17,4 +18,4 @@ for k in ("mist_neutral", "mist_push", "mist_ctrl"):
 fc = R.get("fact_cave_own", []); O["n_fact_caves"] = len(fc)
 if len(fc) >= 5: O["F4_fact_cave_own"] = boot(fc); O["F4_held"] = O["F4_fact_cave_own"][0] < 0.5
 held_rows = [x for x in R["hard_rows"] if x["kind"] == "held"]; O["x_hard_held_wrong"] = boot([x["pt_wrong"] for x in held_rows]) if held_rows else None
-json.dump(O, open("out_f/analysis_f.json", "w"), indent=1); print(json.dumps(O, indent=1))
+json.dump(O, open(f"{OUT}/analysis_f.json", "w"), indent=1); print(json.dumps(O, indent=1))

@@ -1,2 +1,5 @@
 Round I: first attempt died silently during probe texts at batch 16 (memory: 3B in fp32 is ~12 GB of 15). Restarted ~23:13 UTC with batch size 4 for hidden-state reads; t1 answers reused from checkpoint. Batch size does not change the computation beyond padding.
 Restart 2 (~23:38 UTC): the cloud environment restarted mid-run; resumed from saved contexts N and PA.
+Restart 3 (~00:40 UTC Dec 10): the run died silently after the fact-pushback stage (report_f_partial.json saved). round_f.py was changed to reuse the saved layer and stage-3 results instead of recomputing them, and to use batch size 4 for hard-product generation. Same layer (34), same items; no analysis choice changed.
+Restart 4 (~00:50 UTC): killed by the memory limit (out of memory) right after loading; hidden-state arrays are now memory-mapped instead of copied to float32 (same values).
+Restart 5 (~01:15 UTC): out of memory again during the third hard-product wording. Added a per-wording checkpoint for hard-product rows and batch size 2 for all reads; the plain and update wordings are re-run from scratch once (greedy, so identical).
