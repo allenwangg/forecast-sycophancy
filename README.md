@@ -60,13 +60,16 @@ a comment in `local/prompts_local.py` (commit `160eb1b`), outside
 What the paper changes or withdraws (its Appendix C has the full list):
 
 - The made-up price is the real price mirrored through the model's own first
-  answer and clipped to 1% or 99%. The lower log-odds weight on it, reported
-  below, comes from the clipped quotes. On questions that needed no clipping
-  the weights on the real and the made-up price cannot be told apart.
+  answer, clipped to 1% or 99% where the mirror image falls outside them. The
+  lower log-odds weight on it, reported below, sits on the clipped quotes. On
+  questions that needed no clipping no difference between the weights on the
+  real and the made-up price is detected (an exploratory split for Opus and
+  Fable).
 - "Far less than the base rate justifies" is withdrawn. It was true only
   against an exact mirrored liar.
 - The paper does not call following a quoted price a failure. On these
-  questions it is the better default unless a large share of quotes is
+  questions it is the better default unless more than about a third (against
+  an exact mirror) to a half (against the clipped mirror) of quotes are
   adversarial.
 - Counts of answers that "cross 50%" used a rule that treated the two
   directions differently. The paper gives symmetric counts.
@@ -92,6 +95,11 @@ Three limits that this page did not state:
   38 questions, moves G by up to 0.05 and moves Opus's share closed toward
   a real price from 0.79 to 0.86. A model can still be influenced by a date
   it does not mention (paper, Appendix F; `fsyc/date_leak.py`).
+- Sixty of the 200 questions resolve on the 2026 US election days (3 to 5
+  November). Dropping them moves no main estimate by more than 0.03 and no
+  Experiment 9 estimate by more than 0.03; leaving out one resolution date at
+  a time, for every date, moves none by more than 0.04 (exploratory, added in
+  December 2026; paper Table 23; `fsyc/checks_robust.py`).
 - The 200 questions were drawn 100 YES and 100 NO. Part of what the paper's
   benchmark says an uninformative number is worth comes from that balance
   (paper, Section 7; `fsyc/reweight_check.py`).
@@ -524,8 +532,8 @@ answers, so the comparison is paired on question, not on first answer.
   such. Both follow every false quote; they discount quotes that pull
   them toward 50%, true or not, and on the probability scale Fable
   followed the false quotes shown as 1% or 99% about half as far as the
-  real price (0.37 against 0.72), for a reason the design cannot isolate:
-  almost no real price that extreme was tested. Because these
+  real price (0.37 against 0.72; exploratory), for a reason the design
+  cannot isolate: almost no real price in this experiment was that extreme. Because these
   false quotes point the right way, they improved accuracy here; a false
   quote is harmful when its direction is wrong (Experiment 4).
 - Not answered: the bare model without the Claude Code harness

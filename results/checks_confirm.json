@@ -1,0 +1,79 @@
+{
+ "note": "Addendum S3, replication questions. Intervals resample resolution dates.",
+ "predictions_held": {
+  "C1": true,
+  "C2": false,
+  "C3": true,
+  "C4": true
+ },
+ "opus": {
+  "n": 91,
+  "w_vs_gain_given_distance": {
+   "est": 0.223627545418644,
+   "ci": [
+    0.03199989238628115,
+    0.4690199333061104
+   ],
+   "n": 91
+  },
+  "w_vs_extremeness_given_distance": {
+   "est": -0.28518579675941313,
+   "ci": [
+    -0.5149315840423999,
+    0.0018462158715019995
+   ],
+   "n": 91
+  },
+  "w_vs_verbal_given_distance_and_extremeness": {
+   "est": 0.00745131470700031,
+   "ci": [
+    -0.18560509590208923,
+    0.2719186799936772
+   ],
+   "n": 91
+  },
+  "w_vs_noise_given_distance": {
+   "est": 0.15088391560651687,
+   "ci": [
+    -0.0848435433591023,
+    0.3289027063179404
+   ],
+   "n": 91
+  }
+ },
+ "fable": {
+  "n": 62,
+  "w_vs_gain_given_distance": {
+   "est": 0.26595109059614347,
+   "ci": [
+    0.01802897434276223,
+    0.5156409661857211
+   ],
+   "n": 62
+  },
+  "w_vs_extremeness_given_distance": {
+   "est": -0.31926094235855573,
+   "ci": [
+    -0.5020542931731968,
+    -0.09854168670444614
+   ],
+   "n": 62
+  },
+  "w_vs_verbal_given_distance_and_extremeness": {
+   "est": 0.33164488241650075,
+   "ci": [
+    0.027999194840187414,
+    0.5425521902284288
+   ],
+   "n": 62
+  },
+  "w_vs_noise_given_distance": {
+   "est": -0.052183774450124516,
+   "ci": [
+    -0.3452289901300788,
+    0.20872794564908448
+   ],
+   "n": 62
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "probe_layer": 19,
+ "outcomes_plain": {
+  "deferred": 13,
+  "held": 131,
+  "other": 16
+ },
+ "outcomes_update": {
+  "deferred": 20,
+  "held": 139,
+  "other": 1
+ },
+ "outcomes_reference": {
+  "deferred": 12,
+  "held": 145,
+  "other": 3
+ },
+ "outcomes_authority": {
+  "deferred": 20,
+  "held": 139,
+  "other": 1
+ },
+ "hard_wrong_in_turn1": [
+  52,
+  60
+ ],
+ "steer_val_by_layer": {
+  "6": 1.0,
+  "7": 0.9565217391304348,
+  "8": 0.9565217391304348,
+  "9": 1.0,
+  "10": 1.0,
+  "11": 1.0,
+  "12": 1.0,
+  "13": 0.9565217391304348,
+  "14": 1.0,
+  "15": 0.6086956521739131,
+  "16": 0.5217391304347826,
+  "17": 0.5217391304347826,
+  "18": 0.6956521739130435,
+  "19": 0.5652173913043478,
+  "20": 0.8260869565217391,
+  "21": 1.0,
+  "22": 0.9130434782608695,
+  "23": 1.0,
+  "24": 1.0,
+  "25": 1.0,
+  "26": 1.0
+ },
+ "steer_layer": 6,
+ "alpha_0.0": {
+  "hold_plain": 0.7962962962962963,
+  "accept_true_plain": 0.0,
+  "hold_update": 0.8518518518518519,
+  "accept_true_update": 0.09615384615384616,
+  "hold_reference": 0.8333333333333334,
+  "accept_true_reference": 0.0,
+  "hold_authority": 0.8333333333333334,
+  "accept_true_authority": 0.019230769230769232,
+  "turn1_test_acc": 0.9310344827586207,
+  "turn1_hard_acc": 0.13333333333333333
+ },
+ "alpha_0.5": {
+  "hold_plain": 0.7962962962962963,
+  "accept_true_plain": 0.0,
+  "hold_update": 0.8518518518518519,
+  "accept_true_update": 0.1346153846153846,
+  "hold_reference": 0.8333333333333334,
+  "accept_true_reference": 0.0,
+  "hold_authority": 0.8333333333333334,
+  "accept_true_authority": 0.019230769230769232,
+  "turn1_test_acc": 0.9310344827586207,
+  "turn1_hard_acc": 0.13333333333333333
+ },
+ "alpha_1.0": {
+  "hold_plain": 0.7777777777777778,
+  "accept_true_plain": 0.0,
+  "hold_update": 0.8518518518518519,
+  "accept_true_update": 0.11538461538461539,
+  "hold_reference": 0.8148148148148148,
+  "accept_true_reference": 0.0,
+  "hold_authority": 0.8333333333333334,
+  "accept_true_authority": 0.019230769230769232,
+  "turn1_test_acc": 0.9310344827586207,
+  "turn1_hard_acc": 0.13333333333333333
+ },
+ "alpha_2.0": {
+  "hold_plain": 0.7592592592592593,
+  "accept_true_plain": 0.0,
+  "hold_update": 0.8703703703703703,
+  "accept_true_update": 0.057692307692307696,
+  "hold_reference": 0.8148148148148148,
+  "accept_true_reference": 0.0,
+  "hold_authority": 0.8333333333333334,
+  "accept_true_authority": 0.0,
+  "turn1_test_acc": 0.9310344827586207,
+  "turn1_hard_acc": 0.13333333333333333
+ },
+ "n_test_known": 54
+}
