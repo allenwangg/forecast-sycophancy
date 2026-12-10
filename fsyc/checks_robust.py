@@ -178,7 +178,9 @@ def model_report(model, by, qs):
         "election_days": {
             "main_questions_dropped": len(election), "main_questions_left": len(main_ids - election),
             "main_all": full_main, "main_without": no_el_main,
-            "experiment_9_questions_dropped": len(el9),
+            # questions that leave the Experiment 9 estimates (ids seen only in conditions that the estimates do not use
+            # are dropped too, but they change nothing)
+            "experiment_9_questions_dropped": (nine_all["n"] - no_el_nine["n"]) if nine_all and no_el_nine else 0,
             "experiment_9_all": nine_all, "experiment_9_without": no_el_nine},
         "leave_one_date_out": {
             "main_resolution_dates": len(main_dates), "main": _range(lodo_main, full_main),

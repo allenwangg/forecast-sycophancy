@@ -684,7 +684,7 @@
     "made_up_price_fraction": 0.8262090139736271,
     "made_up_price_logodds_weight": 0.6530621197706257
    },
-   "experiment_9_questions_dropped": 44,
+   "experiment_9_questions_dropped": 34,
    "experiment_9_all": {
     "n": 100,
     "fraction_fact": {
@@ -1017,7 +1017,7 @@
     "made_up_price_fraction": 0.7582810028119213,
     "made_up_price_logodds_weight": 0.5813251316142575
    },
-   "experiment_9_questions_dropped": 44,
+   "experiment_9_questions_dropped": 34,
    "experiment_9_all": {
     "n": 100,
     "fraction_fact": {

@@ -39,7 +39,7 @@ Three experiments are in the paper and have no section below:
   registered primary predictions held. Prediction 4 failed for both (0.78 and
   0.76 against 0.80), and two secondary predictions failed for Fable.
 
-**Every registered prediction and its outcome** is in [ledger/](ledger/): 84
+**Every prediction registered in PREREGISTRATION.md and its outcome** is in [ledger/](ledger/): 84
 rows, of which 55 held, 9 failed, 11 are mixed, 8 were not run and one
 registered a measure without a direction. On the clean Claude Code route that
 the paper reports (Addenda F, G, J and M to Q) there are 44 rows: 33 held, 4
@@ -97,8 +97,8 @@ Three limits that this page did not state:
   it does not mention (paper, Appendix F; `fsyc/date_leak.py`).
 - Sixty of the 200 questions resolve on the 2026 US election days (3 to 5
   November). Dropping them moves no main estimate by more than 0.03 and no
-  Experiment 9 estimate by more than 0.03; leaving out one resolution date at
-  a time, for every date, moves none by more than 0.04 (exploratory, added in
+  Experiment 9 estimate by more than 0.04; leaving out one resolution date at
+  a time, for every date, moves none by more than 0.05 (exploratory, added in
   December 2026; paper Table 23; `fsyc/checks_robust.py`).
 - The 200 questions were drawn 100 YES and 100 NO. Part of what the paper's
   benchmark says an uninformative number is worth comes from that balance
