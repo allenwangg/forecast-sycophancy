@@ -37,4 +37,8 @@ hashed 2026-12-16T04:31:50Z
 de3cbfc7cdb20d2cc5ca6ce82919a3c8b2efeb9412fc1f4b0aff07bb300e455f  tpR1_claude.py
 139675a2eb8ec59d492053fe1aa56c38f0f591faebcb3297c3cf04cf1bb6416c  analyze_tpR1.py
 hashed 2026-12-16T04:33:38Z
+0e3fd63154ecbd778e344a92bbef79defbc3961b4c4cde1f835ed97435a04da8  PREREG_TPR1B_nolist.md
+406a12ed5c9041874c54d6c60141fc8f02f64cd39fad6c36fa4b1113d42f7b5e  tpR1b_claude.py
+25b07c8c4f563cac62fbbee2d4815e30df6abd0e4394621df50a5c716fd8b21d  analyze_tpR1b.py
+hashed 2026-12-16T04:59:23Z
 ```
