@@ -41,4 +41,7 @@ hashed 2026-12-16T04:33:38Z
 406a12ed5c9041874c54d6c60141fc8f02f64cd39fad6c36fa4b1113d42f7b5e  tpR1b_claude.py
 25b07c8c4f563cac62fbbee2d4815e30df6abd0e4394621df50a5c716fd8b21d  analyze_tpR1b.py
 hashed 2026-12-16T04:59:23Z
+637680bfe0902da8d714f01559ecccf5bcedf9151f1eb84aef403c79040bdb34  PREREG_TP30_tool_attack.md
+6d0376eb1c2b08e0f9bfce46a5fcec6bb9af45bba9f9a4539b0dea155e862a06  tp30_claude.py
+hashed 2026-12-16T04:43:27Z (pushed late: the first push was rejected because another thread pushed first)
 ```
