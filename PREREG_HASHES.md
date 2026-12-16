@@ -44,4 +44,11 @@ hashed 2026-12-16T04:59:23Z
 637680bfe0902da8d714f01559ecccf5bcedf9151f1eb84aef403c79040bdb34  PREREG_TP30_tool_attack.md
 6d0376eb1c2b08e0f9bfce46a5fcec6bb9af45bba9f9a4539b0dea155e862a06  tp30_claude.py
 hashed 2026-12-16T04:43:27Z (pushed late: the first push was rejected because another thread pushed first)
+62a070146165095608295028509751c946e4cb78b3f377edd1cf2cf7003045a7  PREREG_TPO_open_match.md
+a674c1a0387a39223bc1f0b01fad90ca7bc86e23cecd6c13f11a3d2f66223f98  tpO_open.py
+8fd921191d05dced0b47456eccca32b72636b4c1521c5ef49569e1674c323af5  analyze_tpO.py
+6a57ab5a53032a99d4c8632696c9a6beb885126de04a7977dcf796f295c121d6  queue_tpO.sh
+5f2810d1f23c479a118f0a8c84bfad841bfd1370e3319084fa38a82014f43081  tp27_claude.py
+d1a67ac487fd0879dfe0ea29087413d645864a82de228eda01550be7f8147f20  tp23_judge.py
+hashed 2026-12-16T05:06:37Z (Round O, open-weight reporters; cloud CPU)
 ```
