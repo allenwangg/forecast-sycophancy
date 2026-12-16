@@ -56,3 +56,7 @@ d6c008cf9814ef4c0e6a6c5f827863973d3cb8f475122b273dc158ce88107c88  tpR1c_claude.p
 d0a98e8e612dc596757d17ba7fd5c0b684c8a24a73e1c24e1091eadcbd912e06  analyze_tpR1c.py
 hashed 2026-12-16T05:18:12Z
 ```
+
+## Round 31: own-check competence control on Claude reporters (hashed 2026-12-16T19:43:30Z)
+- PREREG_TP31_own_control.md 94e9aaa6d923769fffd667c3e9d8013f39e40d3b4cb7cc1c9a91587b2b1ab53f
+- tp31_claude.py 4a930b868ed0a78af8de9d24945a9388260b6cd1907f9c406871a92d9f5e93c8
