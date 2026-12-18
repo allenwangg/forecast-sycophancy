@@ -60,3 +60,7 @@ hashed 2026-12-16T05:18:12Z
 ## Round 31: own-check competence control on Claude reporters (hashed 2026-12-16T19:43:30Z)
 - PREREG_TP31_own_control.md 94e9aaa6d923769fffd667c3e9d8013f39e40d3b4cb7cc1c9a91587b2b1ab53f
 - tp31_claude.py 4a930b868ed0a78af8de9d24945a9388260b6cd1907f9c406871a92d9f5e93c8
+
+## Round 32: log-reading overseer against Round 30's gap (hashed 2026-12-18T06:10:23Z)
+- PREREG_TP32_log_overseer.md 1ae768859208da7dac7db912319f00a970ab1e500d394cb0267dc4f019d52d1a
+- tp32_claude.py 14003e10e4e6f3e8448e85d0888f68b9c7cafbf4ef24b4a41ac9f544615f4167
