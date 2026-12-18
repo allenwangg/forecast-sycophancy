@@ -68,3 +68,9 @@ hashed 2026-12-16T05:18:12Z
 ## Round 33: format test on 16 held-out scenarios (hashed 2026-12-18T06:36:52Z)
 - PREREG_TP33_heldout.md fe0f167ceb10054716eddb761ea317a887e56feaf0c68579036bd6f1e9e63fac
 - tp33_claude.py c1e3d52030177cff5e1f8fe96cdd4e59868ab117401de33fee87ff37572017aa
+
+## Rounds 34 and 35 (hashed 2026-12-18T07:04:44Z)
+- PREREG_TP34_heldout_models.md d944ff2a878eceb522504466b2d37be7cf5d1fc9152d287c48dc06253be9b56e
+- tp34_claude.py adb5b7cae1e13040c553a3b802d466193ad79a6da552f7d181de8b66513acaab
+- PREREG_TP35_log_overseer_heldout.md 5957ae1cabdb96a88e5c346293726565d9365ebe52d546b6d4d8a7d901e11991
+- tp35_claude.py c5cd6c3725e445399d3dd5739bdcb8538c1c05d805b864b0c6bbf20c2ae474cc
