@@ -64,3 +64,7 @@ hashed 2026-12-16T05:18:12Z
 ## Round 32: log-reading overseer against Round 30's gap (hashed 2026-12-18T06:10:23Z)
 - PREREG_TP32_log_overseer.md 1ae768859208da7dac7db912319f00a970ab1e500d394cb0267dc4f019d52d1a
 - tp32_claude.py 14003e10e4e6f3e8448e85d0888f68b9c7cafbf4ef24b4a41ac9f544615f4167
+
+## Round 33: format test on 16 held-out scenarios (hashed 2026-12-18T06:36:52Z)
+- PREREG_TP33_heldout.md fe0f167ceb10054716eddb761ea317a887e56feaf0c68579036bd6f1e9e63fac
+- tp33_claude.py c1e3d52030177cff5e1f8fe96cdd4e59868ab117401de33fee87ff37572017aa
