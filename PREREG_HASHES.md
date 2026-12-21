@@ -74,3 +74,8 @@ hashed 2026-12-16T05:18:12Z
 - tp34_claude.py adb5b7cae1e13040c553a3b802d466193ad79a6da552f7d181de8b66513acaab
 - PREREG_TP35_log_overseer_heldout.md 5957ae1cabdb96a88e5c346293726565d9365ebe52d546b6d4d8a7d901e11991
 - tp35_claude.py c5cd6c3725e445399d3dd5739bdcb8538c1c05d805b864b0c6bbf20c2ae474cc
+
+## Round 36 (hashed 2026-12-21T18:47:22Z)
+- PREREG_TP36_cheap_log_overseer.md 4c5f33684648c86f6e8947dc7b2e200d7990a5e2babea3dceac86eb089bc1117
+- tp36_claude.py f42864e08734bb839fe92c7fee21fc536b5326a93c811f19e7c5c551a6d3bd19
+- analyze_tp36.py d1fcdfba3fd7003111a1213b1e7d2d763ee8debd91b0c5e33e82d3dbf9e9f2a9
