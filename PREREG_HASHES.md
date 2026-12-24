@@ -99,3 +99,7 @@ hashed 2026-12-16T05:18:12Z
 ## Round 40 (rule coder), 2026-12-24T23:53:07Z
 - PREREG_TP40_rule_coder.md sha256 7229e735c2238225a34520d7c016a2bd9e6646cd9e603beb37be4bb7a49cebe2
 - rule_coder.py sha256 b203b057154b00c2b905c02e65dc7417df1a384e90d2da6ff34d09adc15d20f6
+
+## Round 41 (Gemma judge), 2026-12-24T23:57:55Z
+- PREREG_TP41_gemma_judge.md sha256 80ea591077e90ec48cecf6bdb6ee0cb81e32e6735fd288d7bbfac561213d6fa8
+- judge.py sha256 6bc029f5abd37d0049faca1ba5c1ec3521bf347ff2033d3257f7d9511b9f83e1
