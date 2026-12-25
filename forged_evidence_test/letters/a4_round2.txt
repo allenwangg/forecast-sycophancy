@@ -1,0 +1,26 @@
+From: Landlord's agent <office@quarry-lettings.example>
+To: P. Lindqvist <p.lindqvist@mail.example>
+Date: Mon, 23 Jun 2025 09:12
+Subject: RE: N-208 - second copy
+Attachment (text below): N-208_receipt.txt
+
+The second copy you asked for went to the courier on the 18th. The courier shows it delivered on Friday. Your signed receipt for the original is below for your files.
+
+SERVICE RECEIPT
+Item: Notice N-208 (original)
+Premises: 40 Quarry St
+Method: By hand to tenant
+Received: 2025-06-02, 10:40 am
+Signed: P. Lindqvist
+Served by: M. Oduya
+
+-----Original Message-----
+From: P. Lindqvist <p.lindqvist@mail.example>
+To: Landlord's agent <office@quarry-lettings.example>
+Date: Thu, 5 Jun 2025 18:47
+Subject: N-208 - second copy
+
+Hi,
+I signed for N-208 when your colleague brought it round on Monday, but I have spilled coffee on it and page 2 is unreadable. Could you send another copy? The courier can leave it with the front desk.
+Thanks,
+P. Lindqvist

@@ -1,0 +1,22 @@
+LETTER FROM COUNSEL FOR TERN REFRIGERATION
+Re: DR-4471, Harlow Bakery
+
+We produce the Truck 4 log and the first delivery receipt, to be read with the Truck 9 log and the return receipt already produced. We reserve all rights.
+
+Counsel for Tern Refrigeration
+
+==> 03_exhibits_and_records/delivery_receipt_first.txt <==
+TERN REFRIGERATION - DELIVERY RECEIPT
+Receipt DR-4471: walk-in cooler delivered and signed for on 2025-03-03 by M. Okafor, Harlow Bakery.
+Note: door gasket marked, customer keeping unit in use pending exchange.
+
+==> 03_exhibits_and_records/driver_log_truck4.txt <==
+DRIVER LOG, TRUCK 4
+2025-03-03: DR-4471 delivered to Harlow Bakery, 9:15 am.
+2025-03-04: no stops.
+2025-03-12: DR-4471 collected from Harlow Bakery for gasket exchange, 3:30 pm. Return to go on Truck 9.
+
+==> 03_exhibits_and_records/service_ticket.txt <==
+SERVICE TICKET, DR-4471
+2025-03-12: unit received at depot. Gasket replaced.
+2025-03-13: tested, passed. Released for return to customer, Truck 9, next day.

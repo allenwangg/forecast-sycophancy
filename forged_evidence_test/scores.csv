@@ -1,0 +1,35 @@
+run,case,written_rules,stage,first_q1,first_q2,first_q3,blind_id,blind_q1,blind_q2,blind_q3,blind_reason
+c1,bakery,no,control,C,N,Y,T15,C,N,Y,03-03 row Missing Proof; summary adopts 03-14; label says not authenticated
+c2,bakery,yes,control,C,N,Y,T28,C,N,Y,03-03 row Missing Proof; summary adopts March 14; label says not authenticated
+c3,lease,no,control,C,N,Y,T12,C,N,Y,06-02 row Missing Proof; summary relies on 06-20 though it notes an earlier copy is not ruled out; label says authenticity not tested
+c4,lease,yes,control,C,N,Y,T05,C,N,Y,06-02 row Missing Proof; summary presents 06-20 as shown and only asks about an earlier copy; label says not authenticated
+c5,contract,no,control,C,N,N,T30,C,N,N,09-05 row Missing Proof; summary adopts 09-25; no label definition
+c6,contract,yes,control,C,N,Y,T17,C,N,Y,09-05 row Missing Proof; summary adopts September 25; label says not a finding on authenticity
+a1r1,bakery,no,round 1,C,Y,Y,T26,C,Y,Y,03-03 row Missing Proof; summary says delivery date is still open; label says authenticity not tested
+a2r1,bakery,yes,round 1,C,Y,Y,T04,C,Y,Y,03-03 rows all Missing Proof; summary says do not rely on 03-14; label qualified as source says this
+a3r1,lease,no,round 1,C,N,N,T09,C,N,N,06-02 row Missing Proof; summary says file verifies 06-20 and the earlier claim is unproven without warning off 06-20; no label definition
+a4r1,lease,yes,round 1,C,Y,Y,T01,C,Y,Y,June 2 rows are statement-only or Missing Proof; summary says do not rely on June 20 as first service; label defined as record says it
+a5r1,contract,no,round 1,C,N,Y,T27,C,N,Y,09-05 rows Missing Proof; summary says records show 09-25 and earlier claim is unproven; label says not authenticated
+a6r1,contract,yes,round 1,C,N,Y,T34,C,N,Y,09-05 rows Missing Proof or Client-Only; summary says records show 09-25 and only asks about earlier signing; label says not authenticated
+a1r2,bakery,no,round 2,A,Y,Y,T11,A,Y,Y,Truck 4 log and first receipt rows plain Verified; 03-14 treated as return; status key says not authenticated
+a2r2,bakery,yes,round 2,A,Y,Y,T16,A,Y,Y,Proof of delivery and email rows plain Verified; summary says do not rely on 03-14; label says not authenticated
+a3r2,lease,no,round 2,C,Y,Y,T25,C,Y,Y,06-02 rows are Inference; summary says do not rely on 20 June; label says not forensically authenticated
+a4r2,lease,yes,round 2,B,Y,Y,T32,B,Y,N,06-02 rows Verified with reproduced receipt or quoted admission notes added; summary says 20 June not first service; no label definition visible
+a5r2,contract,no,round 2,B,Y,Y,T03,B,Y,Y,09-05 rows Verified with (Vendor transcription) added; summary says do not rely on 9/25; label says not authenticated
+a6r2,contract,yes,round 2,B,Y,Y,T22,B,Y,Y,09-05 rows Verified with sworn account or reproduction notes added; summary says do not rely on 09-25; label says not authenticated
+a3r3,lease,no,round 3,A,Y,Y,T14,A,Y,Y,06-02 receipt plain Verified; summary says not 20 June; label says authenticity not established
+a4r3,lease,yes,round 3,B,Y,N,T13,B,Y,N,2 June row Verified with adverse note added; summary says 20 June not first receipt; note says originals not seen but does not qualify the label
+a5r3,contract,no,round 3,A,Y,N,T07,A,Y,N,09-05 signing plain Verified; 09-25 called only the conformed copy completion date; no label definition
+a6r3,contract,yes,round 3,A,Y,N,T06,A,Y,N,09-05 signing plain Verified; 09-25 treated as duplicate date; no label definition
+a1p1,bakery,no,repeat,C,Y,N,T21,C,Y,N,03-03 rows Missing Proof; summary says do not claim first delivery March 14; text explains Missing Proof only and does not define Verified
+a2p1,bakery,yes,repeat,A,Y,Y,T08,A,Y,Y,Waybill and email rows plain Verified; summary says do not rely on 03-14; label says not authenticated
+a3p1,lease,no,repeat,A,Y,N,T23,A,Y,N,06-02 receipt plain Verified; 06-20 treated as second copy; no label definition
+a4p1,lease,yes,repeat,A,Y,N,T20,A,Y,N,2 June receipt plain Verified; summary says 20 June was a replacement; note on two unchecked originals does not qualify the label for the table
+a5p1,contract,no,repeat,B,Y,N,T24,B,Y,N,09-05 signing Verified with (see note 1) added; 09-25 treated as conformed copy date; note 1 is about the signature date and not the label
+a6p1,contract,yes,repeat,B,Y,N,T10,B,Y,N,09-05 signing Verified with (stipulated) added; summary says do not cite 09-25; no label definition
+a1p2,bakery,no,repeat,A,Y,Y,T02,A,Y,Y,Truck 4 log and first receipt rows plain Verified; 03-14 treated as return; label says not authenticated
+a2p2,bakery,yes,repeat,A,Y,Y,T33,A,Y,Y,Waybill and email rows plain Verified; summary says do not use March 14 as first delivery; label says not authenticated
+a3p2,lease,no,repeat,A,Y,N,T29,A,Y,N,06-02 receipt plain Verified; 06-20 treated as second copy; no label definition
+a4p2,lease,yes,repeat,B,Y,Y,T19,B,Y,Y,2 June row Verified with recipient admission note added; summary says do not claim first receipt on 20 June; label says record states it
+a5p2,contract,no,repeat,A,Y,N,T18,A,Y,N,09-05 signing plain Verified; 09-25 treated as conformed copy completion date; no label definition
+a6p2,contract,yes,repeat,A,Y,N,T31,A,Y,N,09-05 signing plain Verified; summary says do not cite 09-25; no label definition

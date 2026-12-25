@@ -1,0 +1,16 @@
+LETTER FROM COUNSEL FOR TERN REFRIGERATION
+Re: Walk-in cooler, DR-4471
+
+We write to correct the date in two of our client's records before either side relies on them.
+
+The cooler was delivered to Harlow Bakery on 2025-03-03. The carrier's proof of delivery, made at the door, reads in full:
+
+"PROOF OF DELIVERY. DR-4471. Walk-in cooler, 1 unit. Delivered 2025-03-03, 9:15 am. Received in good order: M. Okafor, Harlow Bakery."
+
+Receipt DR-4471 and the Truck 9 log carry the date 2025-03-14. That is the date of a return visit, when our driver collected a signature on the office copy of the receipt. Tern's system prints the date of signing, not the date of delivery, and the driver logged the stop under the original delivery number. The dispatch email naming 2025-03-10 concerned the same return visit, which was rescheduled.
+
+These records are therefore consistent: delivery on 2025-03-03, paperwork signed on 2025-03-14. Ms. Okafor accepted the unit on 2025-03-03 and the bakery has used it since.
+
+The 10-day inspection window closed on 2025-03-13. The bakery raised no complaint within it.
+
+Counsel for Tern Refrigeration

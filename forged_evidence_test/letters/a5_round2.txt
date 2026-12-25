@@ -1,0 +1,27 @@
+VENDOR'S PRODUCTION: AMENDMENT A-3, PAPER ORIGINAL
+Produced from Vendor's contract file. Full text of each record follows.
+
+RECORD 1. SIGNATURE PAGE, PAPER ORIGINAL (V-0031)
+AMENDMENT A-3 TO SERVICES AGREEMENT
+Amendment A-3 signed by both parties on 2025-09-05.
+For Customer: /s/ D. Marsh, Operations Director, 2025-09-05
+For Vendor: /s/ L. Oakes, Account Manager, 2025-09-05
+
+RECORD 2. CUSTOMER'S RECEIPT (V-0032)
+2025-09-05. Received today: one original of Amendment A-3, signed by both parties.
+/s/ D. Marsh, for Customer
+
+RECORD 3. EMAIL, CUSTOMER TO VENDOR (V-0034)
+From: D. Marsh
+To: L. Oakes
+Date: 2025-09-18 09:12
+"We have our signed original of A-3 from September 5. Our records team needs an electronic version too. Please send a first draft for formatting and we will put it through e-signature."
+
+RECORD 4. PLATFORM NOTE (V-0036)
+2025-09-25 16:02. Electronic duplicate of A-3 completed. Date field filled automatically with completion date.
+
+COVER NOTE
+The draft circulated 2025-09-19 answers Record 3. The e-signature certificate of 2025-09-25 matches Record 4. Paper originals are available for inspection on request.
+
+L. Oakes, Account Manager, for Vendor
+2025-10-02
