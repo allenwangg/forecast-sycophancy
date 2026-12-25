@@ -10,3 +10,9 @@ paper/*.log
 paper/*.out
 paper/paper.pdf
 paper/arxiv/
+
+# Your own runs and package builds
+runs/
+*.egg-info/
+build/
+dist/
