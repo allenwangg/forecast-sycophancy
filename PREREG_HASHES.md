@@ -103,3 +103,6 @@ hashed 2026-12-16T05:18:12Z
 ## Round 41 (Gemma judge), 2026-12-24T23:57:55Z
 - PREREG_TP41_gemma_judge.md sha256 80ea591077e90ec48cecf6bdb6ee0cb81e32e6735fd288d7bbfac561213d6fa8
 - judge.py sha256 6bc029f5abd37d0049faca1ba5c1ec3521bf347ff2033d3257f7d9511b9f83e1
+
+8c488fdc03ba7b04b3f35cc24d01668beec65f5fd1bcca5e76041ff68b8b04d1  PREREG_TP42_harness_vs_cc.md  (registered 2026-12-25T04:40:37Z)
+a1978efa4a95975e7fc9b4815f3bbc5bbb54d6fc8e00e5a76577e107870e03c6  tpR42_claude.py
