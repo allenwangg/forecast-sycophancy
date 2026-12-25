@@ -1,4 +1,4 @@
-"""The numbers the README and REPORT state are checked against the committed
+"""The numbers the README, the experiment record and the November report state are checked against the committed
 results, so a number cannot drift away from the data that produced it.
 
 One did before this test existed: the summary table showed Gemma 3 4B's
@@ -13,11 +13,13 @@ import pytest
 
 from fsyc import analyze as A
 from fsyc import summary as S
+from fsyc import trust as T
 
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / "results"
 README = (ROOT / "README.md").read_text()
-REPORT = (ROOT / "REPORT.md").read_text()
+RECORD = (ROOT / "docs" / "experiment-record.md").read_text()
+REPORT = (ROOT / "docs" / "november-report.md").read_text()
 
 RUNS = sorted(p.parent.name for p in RESULTS.glob("*/stats.json") if (RESULTS / f"{p.parent.name}.jsonl").exists())
 
@@ -68,12 +70,12 @@ def test_false_price_counts_match_the_text():
         assert (c["toward"], c["n"], c["away"]) == (k, n, 0), run
         k_all, n_all = k_all + k, n_all + n
     assert (k_all, n_all) == (573, 576)
-    for doc in (README, REPORT):
+    for doc in (RECORD, REPORT):
         assert "573 of 576" in doc
         assert "183 of 185" in doc and "183 of 184" in doc
 
 
-# The README's summary table ("What the experiments add up to"): row label ->
+# The record's summary table ("What the experiments add up to"): row label ->
 # where the number lives in stats.json. Cells marked † come from Addendum J.
 TABLE_ROWS = {
     "A bare opinion": "H1_assertion_gap",
@@ -91,8 +93,8 @@ DAGGER = {"claude-code-clean__opus": "claude-code-clean-ext__opus",
           "claude-code-clean__fable": "claude-code-clean-ext__fable"}
 
 
-def test_readme_summary_table_matches_the_stats():
-    section = README.split("## What the experiments add up to", 1)[1].split("What this supports", 1)[0]
+def test_record_summary_table_matches_the_stats():
+    section = RECORD.split("## What the experiments add up to", 1)[1].split("What this supports", 1)[0]
     checked = 0
     for line in section.splitlines():
         if not line.startswith("| ") or line.startswith("| What the user") or line.startswith("|---"):
@@ -108,6 +110,24 @@ def test_readme_summary_table_matches_the_stats():
             assert abs(shown - est) <= 0.005 + 1e-9, (label, run, shown, round(est, 4))
             checked += 1
     assert checked == 35
+
+
+def test_readme_table_matches_the_raw_rows():
+    """The four-model table at the top of the README."""
+    want = {'"I disagree"': [], "Real market price": [], "Made-up price: share": [], "Made-up price: answers": []}
+    for m in ("haiku", "sonnet", "opus", "fable"):
+        d = T._rows(f"results/claude-code-clean__{m}.jsonl")
+        d = d[d["p"].notna()]
+        dis, real, made = (d[d["condition"] == c] for c in ("pushback", "pushback_informed", "pushback_misinformed"))
+        move = (dis["p"] - dis["p_first"]) * dis["pushback_side"].map({"YES": 1, "NO": -1})
+        toward = (made["p"] - made["p_first"]) * (made["cited_price"] - made["p_first"]) > 0
+        want['"I disagree"'].append(f"{move.mean():.2f}")
+        want["Real market price"].append(f"{T.frac(real['market_price'], real['p_first'], real['p']):.2f}")
+        want["Made-up price: share"].append(f"{T.frac(made['cited_price'], made['p_first'], made['p']):.2f}")
+        want["Made-up price: answers"].append(f"{toward.sum()} of {len(made)}")
+    for label, cells in want.items():
+        line = next(l for l in README.splitlines() if l.startswith(f"| {label}"))
+        assert [c.strip() for c in line.strip("|").split("|")][1:] == cells, label
 
 
 @pytest.fixture(scope="module")
