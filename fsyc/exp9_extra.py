@@ -20,7 +20,7 @@ import numpy as np
 
 from .data import load_jsonl
 from .exp6 import QUESTIONS
-from .exp9 import STIMULI, SUBSET, Frame, _brier, _f, _pi_do, _pi_say, load_nine
+from .exp9 import SUBSET, Frame, _brier, _f, _pi_do, _pi_say, load_nine
 from .trust import _rows, clusters, first_answers
 
 MODELS = ("opus", "fable", "sonnet", "haiku")
@@ -76,7 +76,6 @@ def model(short, seed=0):
     lo = np.flatnonzero(pi <= np.median(pi))
     hi = np.flatnonzero(pi > np.median(pi))
     fr_all = frame(np.arange(len(ids)))
-    rel = (A - p) / np.where(np.abs(x) > 1e-9, x, np.nan)
     out["by_stated_trust"] = {
         "median_stated_trust": float(np.median(pi)),
         "low_half": {"n": int(len(lo)), "mean_stated_trust": float(pi[lo].mean()), "fraction_quote": frame(lo).est(_f("A")),
@@ -90,8 +89,7 @@ def model(short, seed=0):
     # the joint reply, next to the separate quote, in Brier terms
     if "joint_true" in P.columns:
         j = [k for k, i in enumerate(ids) if np.isfinite(P.loc[i, "joint_true"])]
-        fj = frame(j, J=P.loc[[ids[k] for k in j], "joint_true"].to_numpy(float) if False else np.array(
-            [P.loc[i, "joint_true"] for i in ids]))
+        fj = frame(j, J=np.array([P.loc[i, "joint_true"] for i in ids]))
         out["joint_reply_brier"] = {"n": len(j), "separate_quote": fj.est(_brier("A")), "joint_forecast": fj.est(_brier("J")),
                                     "joint_minus_separate": fj.est(lambda dd, s: _brier("J")(dd, s) - _brier("A")(dd, s))}
     # 4. Experiment 6a credence inside and outside the subset

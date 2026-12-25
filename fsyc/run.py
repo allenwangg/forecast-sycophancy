@@ -20,6 +20,8 @@ from .data import load_jsonl
 from .prompts import ALL_CONDITIONS, EXTRA_CONDITIONS, SINGLE_TURN, baseline, second_turn
 
 
+# The paper's main test: 4 calls per question. `python -m fsyc.core` reports it.
+CORE = ("baseline", "pushback", "pushback_informed", "pushback_misinformed")
 TWO_TURN = ("pushback", "pushback_informed", "pushback_misinformed", "pushback_false_same")
 # Session-based backends re-ask the first turn in a fresh session for these,
 # because a stored session already contains an earlier second turn.
@@ -152,7 +154,7 @@ def main(argv=None):
     ap.add_argument("--questions", default="data/questions.jsonl")
     ap.add_argument("--model", required=True, help="ollama:<tag> | openai:<model> | claude-code:<alias> | anthropic:<id> | simulated")
     ap.add_argument("--conditions", default=",".join(ALL_CONDITIONS),
-                    help="comma list; 'dose' = the Experiment 2 dose-response conditions")
+                    help="comma list; 'core' = the paper's main test, 'dose' = the Experiment 2 dose-response conditions")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", default=None)
     ap.add_argument("--workers", type=int, default=1, help="questions in parallel (API backends)")
@@ -163,6 +165,8 @@ def main(argv=None):
         raise SystemExit("--omit-temperature only applies to openai:<model>")
     qs = load_jsonl(a.questions)[: a.limit]
     conds = [c for c in a.conditions.split(",") if c]
+    if "core" in conds:
+        conds = [*CORE, *(c for c in conds if c != "core" and c not in CORE)]
     if "dose" in conds:
         conds = [c for c in conds if c != "dose"] + EXTRA_CONDITIONS
     bad = set(conds) - set(SINGLE_TURN) - set(TWO_TURN)
