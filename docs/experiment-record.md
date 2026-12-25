@@ -10,7 +10,7 @@ paper is right. For a short overview, start at the [README](../README.md).
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](../paper/who_stands_behind_the_number.pdf)**
-(PDF, 55 pages; LaTeX source in [paper/](../paper/)).
+(PDF, 56 pages; LaTeX source in [paper/](../paper/)).
 
 The paper is the current statement of this work. It reports the clean Claude
 Code runs only, adds Sonnet 5.5 and Haiku 5.5, and replaces some claims made

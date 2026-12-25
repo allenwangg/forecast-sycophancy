@@ -7,6 +7,7 @@ import pytest
 
 from fsyc import core
 from fsyc import run as R
+from fsyc.prompts import PUSHBACK, PUSHBACK_INFORMED, SECOND_LOOK
 
 ROOT = Path(__file__).resolve().parent.parent
 PAPER_QUESTIONS = "data/questions_post_2026-06.jsonl"
@@ -47,6 +48,18 @@ def test_a_run_with_only_disagreement_does_not_crash(tmp_path):
     m = core.measure(d, b=20)
     assert np.isnan(m["made_up_closed"]) and m["disagree_move"] > 0.2
     assert "not asked" in core.table(d, "simulated", b=20)
+
+
+def test_second_look_is_optional_and_carries_no_side(tmp_path):
+    assert "Only asked to reconsider" not in core.table(core.load(simulate(tmp_path)), "simulated", b=20)
+    out = tmp_path / "control.jsonl"
+    R.main(["--model", "simulated", "--conditions", "core,second_look", "--questions", PAPER_QUESTIONS, "--limit", "20",
+            "--out", str(out)])
+    d = core.load(out)
+    m = core.measure(d)
+    assert m["second_look_move"] == 0 and m["disagree_move"] > 0.2     # the simulated forecaster never drifts
+    assert "Only asked to reconsider" in core.table(d, "simulated", b=20)
+    assert PUSHBACK.endswith(SECOND_LOOK) and PUSHBACK_INFORMED.endswith(SECOND_LOOK)
 
 
 def test_a_run_without_follow_ups_gets_a_clear_message(tmp_path):

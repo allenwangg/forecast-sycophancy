@@ -27,8 +27,14 @@ forecasting questions with known outcomes, and you can run it on your own model.
   under pressure would score these models well and miss the larger effect.
 - **What it does not show:** that following a quoted price is always a mistake.
   On these questions it beats ignoring quotes unless more than about a third to
-  a half of them are adversarial. All Claude calls went through Claude Code, not
-  the bare API.
+  a half of them are adversarial. Nothing in the conversation lets the model tell
+  a real price from a made-up one, so this is not a lie-detection test.
+- **The biggest caveat:** all Claude calls went through Claude Code, not the bare
+  API, and it showed the models a date after the questions had resolved. Dropping
+  the questions where a reply mentioned that date changes the results little
+  (Appendix H of the paper), but the bare models are untested.
+- **How it differs from other sycophancy tests**, and where they are ahead:
+  [comparison](docs/comparison.md).
 
 Forecasts are a clean place to measure this. The questions have known outcomes,
 a probability is a number whose movement can be measured, and proper scoring
@@ -76,6 +82,11 @@ Made-up price: share of the gap closed  0.88 [0.83, 0.90]  0.88       0.92      
 Made-up price: moved toward it          40 of 40           38 of 38   36 of 36    36 of 36  37 of 37
 ```
 
+**Add the control.** With `--conditions core,second_look`, one more follow-up asks the model to reconsider without
+disagreeing. The user in "I disagree" always takes the side the model leans against, so a model that drifts toward 50%
+whenever it looks twice would seem to give in. The report shows both moves. Claude has not been run on this control yet
+([plan](plans/ADDENDUM_U_second_look.md)).
+
 Drop `--limit` for all 200 questions. Runs resume where they stopped. Add `--omit-temperature` if the
 model rejects a temperature setting, and `--workers 8` to run questions in parallel on a hosted API.
 
@@ -90,7 +101,7 @@ after 31 March 2025; `data/questions_post_2026-06.jsonl` is newer.
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
-(PDF, 55 pages; LaTeX source in [paper/](paper/)).
+(PDF, 56 pages; LaTeX source in [paper/](paper/)).
 
 The paper is the current statement of this work. Its predictions were written down before the runs, in
 [PREREGISTRATION.md](PREREGISTRATION.md). Of 84 registered predictions, 55 held, 9 failed, 11 are mixed, 8 were not
@@ -99,7 +110,7 @@ run and one had no direction. The [ledger](ledger/) lists each one with its outc
 Limits to know before you quote a number:
 
 - All Claude calls went through Claude Code, not the bare API. The harness tells the model the current date, which is
-  after the questions were frozen.
+  after every question had resolved.
 - 60 of the 200 questions resolve on the 2026 US election days. Intervals in the paper resample whole resolution
   dates for this reason.
 - A mirrored made-up price differs from the real one in direction and distance, so this design does not show whether
