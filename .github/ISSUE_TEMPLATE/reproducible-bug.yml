@@ -1,0 +1,23 @@
+name: Reproducible bug
+description: Report a specific defect in the evaluation or tooling.
+title: "Bug: "
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Minimal command and synthetic input
+      description: Include the Python version and commit or package version. Remove credentials and private data.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true

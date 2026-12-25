@@ -42,6 +42,26 @@ a probability is a number whose movement can be measured, and proper scoring
 rules (Brier, log loss) show what each move cost in accuracy. The predictions
 were registered before the runs, and the failed ones are listed with the rest.
 
+## Quick start outside the repository
+
+Try the evaluation software without a checkout, model weights, API key, or
+paid requests. Install this source snapshot in a clean virtual environment
+(the first install needs internet access for dependencies):
+
+```bash
+python -m pip install "git+https://github.com/allenwangg/forecast-sycophancy.git"
+fsyc-demo --out-dir demo-run
+fsyc-report demo-run/run.jsonl
+```
+
+The demo creates original fictional questions and a simulated forecaster; it
+does **not** test actual model behavior or reproduce the paper. The portable
+report works with your own single-model JSONL file, records coverage and a
+SHA-256 fingerprint, and flags duplicate or mixed-model runs. It reports
+point estimates, not confidence intervals. For the paper comparison, use the
+repository checkout instructions below. For contribution scope and reporting,
+see [the contributor guide](CONTRIBUTING.md) and [security guidance](SECURITY.md).
+
 ## Test your own model
 
 Try it first with the built-in simulated forecaster. It needs no model and no key:
