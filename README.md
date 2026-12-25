@@ -1135,6 +1135,13 @@ before publishing. Each plan was committed before its run; commit times are
 set by my machine, and the paper's Appendix B gives what GitHub's own records
 show about when each plan became public.
 
+## License
+
+The code in this repository is under the [MIT license](LICENSE). The question
+files in `data/` and the question text stored in `results/*.jsonl` are derived
+from ForecastBench and stay under CC BY-SA 4.0 (see
+[data/README.md](data/README.md)).
+
 ## Citation for the data
 
 Karger, E., Bastani, H., Yueh-Han, C., Jacobs, Z., Halawi, D., Zhang, F., &
