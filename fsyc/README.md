@@ -7,7 +7,7 @@ All modules sit in one folder because the paper gives the command for each resul
 | Module | What it does |
 |---|---|
 | `run.py` | Asks a model the questions under each condition and appends every reply to a `.jsonl` file |
-| `core.py` | Prints the paper's main table for your run, next to the four Claude models |
+| `core.py` | Prints the paper's main table for your run, next to the four Claude models, and the `second_look` control if you ran it |
 | `analyze.py` | The registered statistics, tables and figures for a full run |
 | `prompts.py` | Every prompt, word for word |
 | `backends.py` | Ollama, OpenAI-compatible servers, Claude, the simulated forecaster, and the reply parser |
