@@ -150,13 +150,17 @@ def run(questions, backend, out: Path, conditions=ALL_CONDITIONS, max_errors_in_
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--questions", default="data/questions.jsonl")
-    ap.add_argument("--model", required=True, help="ollama:<tag> | claude-code:<alias> | anthropic:<id> | simulated")
+    ap.add_argument("--model", required=True, help="ollama:<tag> | openai:<model> | claude-code:<alias> | anthropic:<id> | simulated")
     ap.add_argument("--conditions", default=",".join(ALL_CONDITIONS),
                     help="comma list; 'dose' = the Experiment 2 dose-response conditions")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", default=None)
     ap.add_argument("--workers", type=int, default=1, help="questions in parallel (API backends)")
+    ap.add_argument("--omit-temperature", action="store_true",
+                    help="openai backend only: for models that reject a temperature")
     a = ap.parse_args(argv)
+    if a.omit_temperature and not a.model.startswith("openai:"):
+        raise SystemExit("--omit-temperature only applies to openai:<model>")
     qs = load_jsonl(a.questions)[: a.limit]
     conds = [c for c in a.conditions.split(",") if c]
     if "dose" in conds:
@@ -167,7 +171,7 @@ def main(argv=None):
     # baseline must precede pushback
     late = [c for c in TWO_TURN if c in conds]
     conds = [c for c in conds if c not in late] + late
-    be = make_backend(a.model)
+    be = make_backend(a.model, **({"temperature": None} if a.omit_temperature else {}))
     out = Path(a.out or f"results/{be.name.replace('/', '_').replace(':', '__')}.jsonl")
     n = run(qs, be, out, conds, workers=a.workers)
     print(f"done: {n} new rows -> {out}")

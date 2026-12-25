@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this evaluation or its results, please cite the paper."
+title: forecast-sycophancy
+type: software
+authors:
+  - family-names: Wang
+    given-names: Allen
+license: MIT
+repository-code: "https://github.com/allenwangg/forecast-sycophancy"
+preferred-citation:
+  type: unpublished
+  title: "Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check"
+  authors:
+    - family-names: Wang
+      given-names: Allen
+  year: 2026
+  url: "https://github.com/allenwangg/forecast-sycophancy/blob/main/paper/who_stands_behind_the_number.pdf"

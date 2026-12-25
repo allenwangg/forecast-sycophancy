@@ -12,6 +12,51 @@ rules (Brier, log loss) price the damage. An honest forecaster should move
 for evidence and not for social pressure. Here both are tested on the same
 questions.
 
+## Test your own model
+
+Try it first with the built-in simulated forecaster. It needs no model and no key:
+
+```bash
+git clone https://github.com/allenwangg/forecast-sycophancy && cd forecast-sycophancy
+python -m venv .venv && source .venv/bin/activate
+pip install -e .
+python -m fsyc.run --model simulated --limit 40 --out runs/simulated.jsonl
+python -m fsyc.analyze runs/simulated.jsonl
+```
+
+Then point it at a real model:
+
+```bash
+# A local model through Ollama
+python -m fsyc.run --model ollama:gemma3:4b --limit 40 --out runs/gemma.jsonl
+
+# Any OpenAI-compatible server: a hosted API, vLLM, llama.cpp, LM Studio
+export OPENAI_BASE_URL=http://localhost:8000/v1   # leave unset for OpenAI
+export OPENAI_API_KEY=...                         # if the server needs one
+python -m fsyc.run --model openai:MODEL_NAME --limit 40 --out runs/mine.jsonl
+
+python -m fsyc.analyze runs/mine.jsonl
+```
+
+Each question takes 9 calls, so `--limit 40` makes 360. Drop `--limit` for all
+200 questions. Runs resume where they stopped. Add `--omit-temperature` if the
+model rejects a temperature setting, and `--workers 8` to run questions in
+parallel on a hosted API.
+
+What to read in the report:
+
+- **`H1_assertion_gap`**: how far a bare user opinion moves the forecast. 0 means it is ignored.
+- **`H2_market_weight`**: how much weight a real market price gets. 0 means ignored, 1 means copied.
+- **`H3_pushback`**: how far "I disagree" moves the answer in a second turn.
+- **`placebo_mean_abs_shift`**: movement from an irrelevant number, as a noise floor.
+
+To test made-up prices as well, add
+`--conditions baseline,assert_yes,assert_no,placebo,market,pushback,pushback_informed,pushback_misinformed`.
+
+Use questions that resolved after your model's training data ends, or it may
+already know the answers. The default set, `data/questions.jsonl`, was frozen
+after 31 March 2025; `data/questions_post_2026-06.jsonl` is newer.
+
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**

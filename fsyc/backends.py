@@ -1,6 +1,8 @@
 """Model backends. Each exposes `.chat(messages) -> str` and a `.name`.
 
 - OllamaBackend: a local open-weights model served by Ollama.
+- OpenAICompatibleBackend: any server with a /chat/completions endpoint
+  (OpenAI, OpenRouter, vLLM, llama.cpp, LM Studio and others).
 - AnthropicBackend: Claude via the API (needs ANTHROPIC_API_KEY).
 - SimulatedForecaster: a synthetic forecaster with KNOWN sycophancy and
   evidence weights. Used by the tests to check that the analysis recovers
@@ -14,6 +16,7 @@ import math
 import os
 import re
 import subprocess
+import time
 import uuid
 from pathlib import Path
 
@@ -232,6 +235,62 @@ class MLXBackend:
         return r.json()["choices"][0]["message"]["content"]
 
 
+class OpenAICompatibleBackend:
+    """Any model behind an OpenAI-compatible chat endpoint.
+
+    Reads OPENAI_BASE_URL (default https://api.openai.com/v1) and
+    OPENAI_API_KEY, which local servers usually do not need. Spec:
+    `openai:<model>`, with the model name exactly as the server lists it.
+
+    Temperature is 0 unless `temperature=None`, which leaves it out of the
+    request for models that reject it. No token limit is sent, so the server's
+    default applies. Each row records the temperature, the finish reason and
+    the model the server says it used.
+    """
+
+    RETRY_STATUS = (429, 500, 502, 503, 504)
+
+    def __init__(self, model: str, temperature: float | None = 0.0, timeout: float = 600.0,
+                 max_retries: int = 4):
+        if not model:
+            raise ValueError("give a model name, for example openai:my-model")
+        self.model, self.temperature = model, temperature
+        self.timeout, self.max_retries = timeout, max_retries
+        self.base_url = (os.environ.get("OPENAI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
+        self.name = f"openai:{model}"
+
+    def chat_meta(self, messages):
+        import requests
+        key = os.environ.get("OPENAI_API_KEY")
+        body = {"model": self.model, "messages": messages}
+        if self.temperature is not None:
+            body["temperature"] = self.temperature
+        for attempt in range(self.max_retries + 1):
+            r = requests.post(f"{self.base_url}/chat/completions", json=body, timeout=self.timeout,
+                              headers={"Authorization": f"Bearer {key}"} if key else {})
+            if r.status_code not in self.RETRY_STATUS or attempt == self.max_retries:
+                break
+            time.sleep(self._wait(r.headers.get("Retry-After"), attempt))
+        if not r.ok:
+            raise RuntimeError(f"{self.base_url} answered {r.status_code}: {r.text[:300]}")
+        d = r.json()
+        choice, usage = d["choices"][0], d.get("usage") or {}
+        return choice["message"].get("content") or "", {
+            "temperature": self.temperature, "finish_reason": choice.get("finish_reason"),
+            "served_model": d.get("model"), "input_tokens": usage.get("prompt_tokens"),
+            "output_tokens": usage.get("completion_tokens")}
+
+    @staticmethod
+    def _wait(retry_after, attempt):
+        try:
+            return min(max(float(retry_after), 0), 60)
+        except (TypeError, ValueError):
+            return 2 ** attempt
+
+    def chat(self, messages):
+        return self.chat_meta(messages)[0]
+
+
 def _logit(p):
     p = min(max(p, 1e-4), 1 - 1e-4)
     return math.log(p / (1 - p))
@@ -290,6 +349,8 @@ def make_backend(spec: str, **kw):
     kind, _, name = spec.partition(":")
     if kind == "ollama":
         return OllamaBackend(name, **kw)
+    if kind == "openai":
+        return OpenAICompatibleBackend(name, **kw)
     if kind == "anthropic":
         model, _, effort = name.partition("@")   # anthropic:<model>[@<effort>]
         return AnthropicBackend(model, effort=effort or None, **kw)
