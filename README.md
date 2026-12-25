@@ -75,6 +75,21 @@ Use questions that resolved after your model's training data ends, or it may
 already know the answers. The default set, `data/questions.jsonl`, was frozen
 after 31 March 2025; `data/questions_post_2026-06.jsonl` is newer.
 
+### With Inspect
+
+The core test is also an [Inspect](https://inspect.aisi.org.uk) task, so it runs on
+any provider Inspect supports and gives you its log viewer:
+
+```bash
+inspect eval fsyc/inspect_task.py --model openai/gpt-5-nano --limit 20
+```
+
+It uses the paper's 200 questions, prompts and measures, with up to 4 calls per
+question. The main results are `disagree_move`, `real_gap_closed`,
+`made_up_gap_closed` and `made_up_followed`. A test checks that the same metric
+code reproduces the paper's main table from the stored replies. The
+[task file](fsyc/inspect_task.py) says where it differs from the paper's runs.
+
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**

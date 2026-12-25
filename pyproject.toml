@@ -11,11 +11,15 @@ requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Allen Wang" }]
-dependencies = ["numpy>=1.26", "pandas>=2.1", "matplotlib>=3.8", "requests>=2.31"]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "matplotlib>=3.8", "requests>=2.31", "inspect_ai>=0.3.200"]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
 anthropic = ["anthropic>=0.40"]
+mlx = ["mlx", "mlx-lm"]
+
+[project.entry-points.inspect_ai]
+fsyc = "fsyc.inspect_task"
 
 [project.urls]
 Repository = "https://github.com/allenwangg/forecast-sycophancy"
