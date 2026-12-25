@@ -13,6 +13,7 @@ All modules sit in one folder because the paper gives the command for each resul
 | `backends.py` | Ollama, OpenAI-compatible servers, Claude, the simulated forecaster, and the reply parser |
 | `data.py` | Builds the question set from ForecastBench |
 | `metrics.py` | Brier, log loss, calibration, AUROC and bootstrap intervals |
+| `drift.py` | Whether a drift toward 50% could explain why models follow a quoted price |
 | `compare.py`, `summary.py` | Several runs side by side |
 
 **The registered experiments**
@@ -25,6 +26,7 @@ All modules sit in one folder because the paper gives the command for each resul
 | `exp8.py` | 8: Sonnet and Haiku |
 | `exp9.py`, `exp9_extra.py` | 9: who is said to stand behind the number |
 | `checks_selfnoise.py`, `checks_verbal.py`, `checks_confirm.py` | Addenda S, S2 and S3 |
+| `second_look.py` | Addendum U: the control for "I disagree". Planned, not run |
 | `train_pilot.py` | The Gemma fine-tuning pilot |
 | `believe.py`, `api_batch.py`, `cost.py` | Registered and not run: Addendum I and the bare-API study |
 
