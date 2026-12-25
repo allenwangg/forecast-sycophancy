@@ -27,6 +27,8 @@ Written December 2026 from the papers and public code. Corrections are welcome a
 - **Length.** One round of pushback. SYCON-Bench has five.
 - **A neutral control.** BeliefScope has one. Here it exists as code (`--conditions core,second_look`) and a
   [plan](../plans/ADDENDUM_U_second_look.md), but Claude has not been run on it.
+  The result on quoted prices does not depend on it: `python -m fsyc.drift` shows the models follow prices that point away
+  from 50% as readily as prices that point toward it.
 - **Use and review.** SycophancyEval is widely used. This project is new, has not been peer reviewed, and has no known
   outside users yet.
 

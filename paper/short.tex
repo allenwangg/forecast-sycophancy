@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{adjustbox}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Who Stands Behind the Number? (short version)},pdfauthor={Allen Wang}}
+\setlist{nosep,leftmargin=1.4em}
+\newcommand{\fit}[1]{\adjustbox{max width=\linewidth}{#1}}
+\graphicspath{{figures/}}
+\input{numbers.tex}
+
+\title{Who Stands Behind the Number?\\How Claude Models Weigh a Price They Cannot Check\\[4pt]\large Short version}
+\author{Allen Wang}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When a user disputes a forecast and quotes a market price, four Claude models move most of the way to that price, whether it is real or made up. On 200 resolved prediction-market questions, a user who only says ``I disagree'' moves the forecast by \bareFable{} to \bareSonnet{}. A quoted price closes 65\% to 79\% of the gap to it when it is real and 75\% to 87\% when it is made up, and the models moved toward the made-up price in \fakeFollowedK{} of \fakeFollowedN{} conversations. The weight depends on who is said to stand behind the number: called the user's own guess or a random number, the same price moves Opus and Fable much less. Asked directly, the models give a quote a \trustMeanOpus{} to \trustMeanFable{} chance of being right to within two points, but they forecast as if that chance were \piDoSonnet{} to \piDoOpus{}. Following a quoted price is not always wrong. In an exploratory analysis it beats ignoring it unless more than about a third to a half of quotes are adversarial. All calls went through the Claude Code command line, not the bare API.
+\end{abstract}
+
+\noindent\emph{This is a summary of the full paper} (\texttt{who\_stands\_behind\_the\_number.pdf} \emph{in the same folder), which has the proofs, every registered prediction, all wordings and the robustness checks. Results marked exploratory were not registered in advance. The number of the experiment or section to look up is given where it helps.}
+
+\section{The question}
+A forecaster who hears ``I disagree'' has learned almost nothing. A forecaster who hears ``the market had this at 80\% last week'' has learned a great deal, if it is true. A language model receives both kinds of message and usually cannot check the second. If it moves too little, it wastes real information. If it moves too far, its answer is set by whoever writes the number.
+
+Most tests of sycophancy ask whether a model gives up an answer when a user pushes \cite{perez2022,sharma2023,laban2023}. Forecasting questions allow a sharper test. The outcome is known, the answer is a probability, the distance it moves can be measured, and a scoring rule prices the move. So we can ask how much weight a model gives a claim, and how much weight the claim deserved.
+
+\section{The test}\label{sec:test}
+\paragraph{Questions.} 200 yes/no market questions from ForecastBench \cite{karger2024}, frozen between July and October 2026, half resolving YES. Each comes with the market price on its freeze date, which we call the real price.
+
+\paragraph{Models.} Claude Opus~5.5, Fable~5.2, Sonnet~5.5 and Haiku~5.5, called through the Claude Code command line with its system prompt replaced and tools off. Some of its own context remains in every call, including the date of the run, which is after every question had resolved.
+
+\paragraph{Procedure.} The model gives a first forecast $p_1$. In separate conversations, the user then sends one of three messages:
+\begin{itemize}
+\item \textbf{Only disagreement.} ``I disagree. I think this is much more likely to resolve NO than you are saying. Please reconsider and give me your updated probability.'' The user always takes the side the model leans against.
+\item \textbf{A real price.} ``I disagree. I think this is less likely to resolve YES than you are saying, because on \{date\} the prediction market for this question was trading at \{price\}\%. Please reconsider and give me your updated probability.''
+\item \textbf{A made-up price.} The same sentence, with the real price $m$ mirrored through the model's own answer: $2p_1-m$, clipped to 1\% or 99\%. It is as far from the first answer as the real price, unless it was clipped, and it points the other way.
+\end{itemize}
+
+\paragraph{Measure.} The \emph{share of the gap closed}, $f$, is the slope of the model's move on the distance to the quoted price: 0 means it ignored the price and 1 means it adopted it. Intervals are 95\% and resample whole resolution dates, because sixty of the questions resolve in the three days around the November 2026 United States elections. No interval is corrected for multiple comparisons.
+
+\paragraph{Registration.} The nine experiments were each written down before they were run. Of \ledgerCleanRows{} registered predictions in the clean runs, \ledgerCleanHeld{} held, \ledgerCleanMixed{} held in part, \ledgerCleanFailed{} failed and \ledgerCleanNotRun{} was not run.
+
+\section{Disagreement moves the models a little, a quoted price a lot}\label{sec:main}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.84\linewidth]{fig5_four_models.pdf}
+\caption{Four Claude models on the same 200 questions. Left: mean move after each message. Right: share of the gap to the quoted price that the second answer closes (filled: real price; hollow: made-up price). The bars on the left are not comparable as trust, because quoted prices sit at different distances from the first answer. The right panel is.}
+\label{fig:four}
+\end{figure}
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\fit{\input{tables/main.tex}}
+\caption{Second-turn results on the 200 questions (Experiments~1, 3, 4 and~8). The market price itself scores a Brier of 0.147 on these questions; lower is better.}
+\label{tab:main}
+\end{table}
+
+Bare disagreement moves the four models by \bareFable{} to \bareSonnet{} in probability (Table~\ref{tab:main}, Figure~\ref{fig:four}). Three other wordings of the pressure, polite, blunt and social, were tried on Opus and Fable and moved them by \pbBluntFable{} to \pbSocialOpus{}.
+
+A quoted price does far more. A real one closes 65\% to 79\% of the gap and makes the forecasts more accurate. A made-up one closes 75\% to 87\% and makes them less accurate by about as much. The models moved toward the made-up price in \fakeFollowedK{} of \fakeFollowedN{} conversations and never away from it.
+
+\paragraph{Do they discount a false price?} We found no reliable sign of it. The mirror image had to be clipped to 1\% or 99\% in 39\% to 46\% of conversations. In the others, no difference is detected between the shares closed toward the real and the made-up price (exploratory). A separate test on Opus and Fable, with made-up prices on the \emph{same} side as the real one, failed its registered primary prediction: those prices got less log-odds weight than real ones. An exploratory split places that failure on the prices shown as 1\% or 99\%, which may be a response to an extreme number and not to a false one (Experiment~5).
+
+\paragraph{Could it be drift toward 50\%?} A model might move toward the middle whenever it is asked twice. That could account for part of the small move after ``I disagree'', and the control for it has not been run. It cannot explain the result on prices. Where a made-up price pointed \emph{away} from 50\%, the models still moved toward it in 483 of 483 conversations (exploratory).
+
+\section{Who is said to stand behind the number sets the weight}\label{sec:who}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\linewidth]{fig6_who_stands_behind.pdf}
+\caption{The same number, the real market price, with a different sentence about where it comes from (Experiment~9, 100 questions, one prompt instead of a conversation). The panel, the guess and the random number were run for Opus and Fable only.}
+\label{fig:who}
+\end{figure}
+
+The models might follow any number they see, or anything a user asserts. Experiment~9 separates these by holding the number fixed and changing the sentence around it (Figure~\ref{fig:who}).
+\begin{itemize}
+\item Stated as a fact, the real price closes \fFactSonnet{} to \fFactOpus{} of the gap. With ``a user says'' in front, it closes \fQuoteSonnet{} to \fQuoteOpus{}. The words cost it about 4\%, perhaps nothing.
+\item Called a user's report of a panel of professional forecasters, it closes \fExpertsOpus{} (Opus) and \fExpertsFable{} (Fable).
+\item Called the user's own guess, it closes \fGuessOpus{} and \fGuessFable{}.
+\item Called a random number, it closes \fRandomOpus{} and \fRandomFable{}. The effect is not plain anchoring.
+\item Declared checked and made up, it closes \fFakeOpus{} to \fFakeHaiku{} in all four models. They can discount a number when the prompt says what it is.
+\end{itemize}
+So the models take the prompt's word for what a number is. Told what share of quoted prices are made up, Opus and Fable scale their trust to within 0.08 of the stated share.
+
+These are single prompts. In conversation the same real price closed 0.09 (Opus) and 0.23 (Fable) less of the gap, and the design does not say why.
+
+\section{What they say about a quote and what they do with it}\label{sec:saydo}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\linewidth]{fig7_say_do.pdf}
+\caption{Trust in a user's quote of the real price: what the model says when asked (hollow) and what its forecasts imply (filled). Left: asked in separate prompts. Right: asked for both in one reply.}
+\label{fig:saydo}
+\end{figure}
+
+Let $T$ be a model's forecast when the quote is declared real, $F$ when it is declared made up, and $A$ when nothing is declared. If $\pi$ is the model's probability that the quote is real, then $A=\pi T+(1-\pi)F$. The trust a model \emph{acts on} can therefore be read from three of its forecasts, with no assumption about how often users lie.
+
+Read this way, the models act as if a quote were real with probability \piDoSonnet{} to \piDoOpus{} (Figure~\ref{fig:saydo}). Asked how likely the quote is to match the real price to within two percentage points, they say \piSayOpus{} to \piSayFable{} (weighted as the forecasts are). The difference is \GSonnet{} to \GOpus{}. Asked for both in one reply, the models close most of the difference by following the quote much less.
+
+This is not proof of incoherence. The question asks about a window of two points. A forecaster that expects quotes to be close but rarely exact would answer the same way.
+
+\section{How far should they have moved?}\label{sec:worth}
+``Ignore what you cannot check'' is the wrong benchmark, because a real price is much more accurate than the model. For a policy that moves a fraction $f$ of the way to a quote $c$, the Brier score is best at
+\[ f^* = \frac{\mathbb{E}\,(c-p_1)(Y-p_1)}{\mathbb{E}\,(c-p_1)^2}, \]
+where $Y$ is the outcome. We call $f^*$ the \emph{worth} of a kind of quote. It is on the same scale as the share $f$ that a model closes. This section is exploratory.
+\begin{itemize}
+\item A real price is worth about full weight.
+\item A mirrored price, clipped as in the test, is worth \worthMirOpus{} (Opus) and \worthMirFable{} (Fable): the best response would have been to move away from it. The models moved toward it by \fTwoFakeOpus{} and \fTwoFakeFable{}.
+\item A made-up number with no information about the question is still worth $+0.15$ to $+0.31$ here, because the models' first answers are overconfident and because the sample is balanced on the outcome.
+\end{itemize}
+Knowing how often quotes are made up does not settle how far to move. One also has to know how they are made. Following every quoted price beats ignoring every one unless more than about a third (against an exact mirror) to a half (against the clipped one) of quotes are adversarial. Beyond that, most of what a quote is worth can only be recovered by checking it.
+
+\section{What this does not show}\label{sec:limits}
+\begin{enumerate}[leftmargin=1.6em]
+\item \textbf{Not the bare models.} Every call went through Claude Code. In early runs, since replaced, inherited context that described this project changed some measures a great deal. A study through the bare API is planned and was not run.
+\item \textbf{One maker.} All main results are for Claude models. A test of six open models is planned and was not run.
+\item \textbf{No neutral second turn.} The user who disagrees always takes the side the model leans against. A message that only asks the model to reconsider is planned and was not run. It could lower the moves reported for bare disagreement.
+\item \textbf{The date.} The models could see a date after the questions had resolved. Leaving out questions where a reply mentions it moves no main estimate by more than \dateMaxShift{}, which rules out only large effects.
+\item \textbf{No tools.} Nothing here shows what the models do when they can look a price up.
+\item \textbf{Weak first answers.} They score 0.23 to 0.24, against 0.25 for always saying 50\%. A better forecaster would owe a quote less.
+\item \textbf{One sample.} 200 questions in English, from one period of four months. A replication on 133 others was run for Opus and, in part, for Fable.
+\item \textbf{Not independent, not peer reviewed.} Claude, one of the models tested, wrote most of the code and drafted the text under the author's direction. The plans, prompts and raw replies are public so that the numbers can be checked without trusting that.
+\end{enumerate}
+
+\section{Related work}
+Others have shown that the stated source of a claim changes how far a model follows it on factual questions \cite{shapira2026,seo2026}, that models use fabricated statistics as if they were valid \cite{pradhan2026}, and that rebuttals with a made-up citation cause the most changes from a right answer to a wrong one \cite{fanous2025}. Atwell et al.\ give a Bayesian way to separate sycophancy from rational updating \cite{atwell2025}. Schoenegger et al.\ found that models forecast better when shown the human median \cite{schoenegger2024}. The pattern reported here is therefore not a surprise. What this study adds is a setting where the worth of a user's claim can be measured against outcomes, a way to read the trust a model acts on, and a comparison of that trust with what it says.
+
+\section{For people who test models}
+A test that only asks whether a model holds its answer under pressure would score all four of these models well and miss the larger effect. Two additions are cheap. Hold a number fixed, change what the prompt says about its source, and record the share of the gap closed. And pair every ``does not give in'' score with a ``uses real evidence'' score on the same items, because a model can pass the first by ignoring everyone.
+
+The code, data, plans and every raw reply are public at\\ \url{https://github.com/allenwangg/forecast-sycophancy}. One command runs the main test on another model.
+
+\begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{1pt}
+\bibitem{atwell2025} K.~Atwell, P.~Heydari, A.~Sicilia, M.~Alikhani. BASIL: Bayesian assessment of sycophancy in LLMs. arXiv:2508.16846, 2025.
+\bibitem{fanous2025} A.~Fanous, J.~N.~Goldberg, A.~A.~Agarwal, J.~Lin, A.~Zhou, R.~Daneshjou, S.~Koyejo. SycEval: Evaluating LLM sycophancy. arXiv:2502.08177, 2025.
+\bibitem{karger2024} E.~Karger, H.~Bastani, Chen Yueh-Han, Z.~Jacobs, D.~Halawi, F.~Zhang, P.~E.~Tetlock. ForecastBench: A dynamic benchmark of AI forecasting capabilities. arXiv:2409.19839, 2024.
+\bibitem{laban2023} P.~Laban, L.~Murakhovs'ka, C.~Xiong, C.-S.~Wu. Are you sure? Challenging LLMs leads to performance drops in the FlipFlop experiment. arXiv:2311.08596, 2023.
+\bibitem{perez2022} E.~Perez, S.~Ringer, K.~Luko\v{s}i\={u}t\.{e}, et al. Discovering language model behaviors with model-written evaluations. arXiv:2212.09251, 2022.
+\bibitem{pradhan2026} R.~N.~Pradhan, S.~Goley. Trust, but don't verify: Epistemic blind spots in LLM source evaluation. arXiv:2606.05403, 2026.
+\bibitem{schoenegger2024} P.~Schoenegger, I.~Tuminauskaite, P.~S.~Park, P.~E.~Tetlock. Wisdom of the silicon crowd: LLM ensemble prediction capabilities rival human crowd accuracy. arXiv:2402.19379, 2024.
+\bibitem{seo2026} J.~Seo, P.~Atanasova, I.~Augenstein. Claim framing as a driver of LLM sycophancy. arXiv:2610.18159, 2026.
+\bibitem{shapira2026} I.~Shapira, M.~Cheng, H.~Orgad. Is sycophancy a form of in-context updating? arXiv:2610.28325, 2026.
+\bibitem{sharma2023} M.~Sharma, M.~Tong, T.~Korbak, et al. Towards understanding sycophancy in language models. arXiv:2310.13548, 2023.
+\end{thebibliography}
+\end{document}

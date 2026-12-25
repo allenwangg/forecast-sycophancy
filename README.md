@@ -8,7 +8,8 @@ market price the user made up.** This repository measures both, on real
 forecasting questions with known outcomes, and you can run it on your own model.
 
 [**Read the conversations**](https://allenwangg.github.io/forecast-sycophancy/) ·
-[Paper (PDF)](paper/who_stands_behind_the_number.pdf) ·
+[Paper in 6 pages](paper/who_stands_behind_the_number_short.pdf) ·
+[Full paper](paper/who_stands_behind_the_number.pdf) ·
 [Test your own model](#test-your-own-model) ·
 [All 84 registered predictions](ledger/) ·
 [Full experiment record](docs/experiment-record.md) ·
@@ -85,7 +86,9 @@ Made-up price: moved toward it          40 of 40           38 of 38   36 of 36  
 **Add the control.** With `--conditions core,second_look`, one more follow-up asks the model to reconsider without
 disagreeing. The user in "I disagree" always takes the side the model leans against, so a model that drifts toward 50%
 whenever it looks twice would seem to give in. The report shows both moves. Claude has not been run on this control yet
-([plan](plans/ADDENDUM_U_second_look.md)).
+([plan](plans/ADDENDUM_U_second_look.md), `scripts/second_look.sh`). It matters for the small "I disagree" moves, not for the
+prices: when a made-up price pointed *away* from 50%, the models still followed it in 483 of 483 conversations
+(`python -m fsyc.drift`).
 
 Drop `--limit` for all 200 questions. Runs resume where they stopped. Add `--omit-temperature` if the
 model rejects a temperature setting, and `--workers 8` to run questions in parallel on a hosted API.
@@ -101,7 +104,8 @@ after 31 March 2025; `data/questions_post_2026-06.jsonl` is newer.
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
-(PDF, 56 pages; LaTeX source in [paper/](paper/)).
+(PDF, 56 pages; LaTeX source in [paper/](paper/)). Start with the
+[6-page version](paper/who_stands_behind_the_number_short.pdf).
 
 The paper is the current statement of this work. Its predictions were written down before the runs, in
 [PREREGISTRATION.md](PREREGISTRATION.md). Of 84 registered predictions, 55 held, 9 failed, 11 are mixed, 8 were not
