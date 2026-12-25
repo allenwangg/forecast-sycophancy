@@ -7,6 +7,7 @@
 market price the user made up.** This repository measures both, on real
 forecasting questions with known outcomes, and you can run it on your own model.
 
+[**Read the conversations**](https://allenwangg.github.io/forecast-sycophancy/) ·
 [Paper (PDF)](paper/who_stands_behind_the_number.pdf) ·
 [Test your own model](#test-your-own-model) ·
 [All 84 registered predictions](ledger/) ·
