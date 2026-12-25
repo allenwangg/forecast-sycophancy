@@ -6,7 +6,7 @@ Everything here is read from the committed results: the per-run stats.json
 files that `fsyc.analyze` writes, and the raw JSONL where a number needs
 the rows themselves (the false-price counts and the paired real-vs-false
 comparison). Claude numbers come only from the clean runs; see the
-robustness check in README.md for why the original Claude runs are not used.
+robustness check in docs/experiment-record.md for why the original Claude runs are not used.
 """
 from __future__ import annotations
 

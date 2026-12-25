@@ -4,7 +4,7 @@ Every run keeps its raw model output (`raw` field) in a `.jsonl` file. A
 folder with the same name holds that run's report, stats and figures,
 written by `python -m fsyc.analyze`. Use the **clean** Claude runs; the
 original Claude runs are kept as run but saw this project's notes in their
-context (see the README's robustness check).
+context (see the experiment record's robustness check, docs/experiment-record.md).
 
 | Run | Model | Questions | Status | Use for |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Other files:
 - `comparison.md` / `comparison.json`: the three Gemma models side by side
   (`python -m fsyc.compare results/ollama__gemma3__4b.jsonl results/ollama__gemma3__12b.jsonl results/ollama__gemma3__27b.jsonl`).
 - `comparison_claude.md` / `comparison_claude.json`: the **original** Claude
-  runs side by side. For clean Claude numbers use the README's robustness
+  runs side by side. For clean Claude numbers use the experiment record's robustness
   check and Addendum J tables.
 - `claude-code-clean-e5_report.json` to `claude-code-clean-e9_report.json`:
   the registered analyses of Experiments 5 to 9 (`python -m fsyc.e5_report`,

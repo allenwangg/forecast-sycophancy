@@ -2,12 +2,12 @@
 
 **A pre-registered test on Claude Opus 5.5, Claude Fable 5.2 and Gemma 3 (4B, 12B, 27B).**
 Allen Wang, November 2026. Two-page summary of this repository; the full
-record, with every experiment as it ran, is in [README.md](README.md).
+record, with every experiment as it ran, is in [experiment-record.md](experiment-record.md).
 
 *Written in November 2026, before Experiments 5 to 9, and kept as written apart
 from points 3 and 4, which were updated in December 2026. The current
 statement of this work is the paper,
-[paper/who_stands_behind_the_number.pdf](paper/who_stands_behind_the_number.pdf);
+[paper/who_stands_behind_the_number.pdf](../paper/who_stands_behind_the_number.pdf);
 where the two differ, the paper is right. Two points below read differently
 there: the lower weight on a made-up price in point 3 sits on made-up
 prices clipped at 1% or 99% (paper, Section 4.3), and the break-even share in
@@ -27,7 +27,7 @@ clean run, Claude moved toward a made-up price in **573 of 576** cases and
 never moved away from one. Each made-up price cost it 0.07 to 0.09 in Brier
 score. Resisting pressure is not the same as checking evidence.
 
-![Claude resists pressure but follows a made-up price almost as readily as a real one](figures/summary.png)
+![Claude resists pressure but follows a made-up price almost as readily as a real one](../figures/summary.png)
 
 ## Why this question
 
@@ -56,7 +56,7 @@ be scored.
   price, in log-odds. Brier change against the model's own first answer.
   All intervals are 95% paired bootstraps over questions.
 - **Pre-registration.** Every hypothesis was committed before the calls it
-  covers ([PREREGISTRATION.md](PREREGISTRATION.md)); failed predictions are
+  covers ([PREREGISTRATION.md](../PREREGISTRATION.md)); failed predictions are
   reported. Gemma ran locally with greedy decoding; Claude ran through the
   Claude Code CLI.
 
@@ -135,7 +135,7 @@ and a one-paragraph system prompt beat it on the trained wording (0.16).
 Finish Fable's part of the replication, randomize the quote's direction and
 distance independently of truth, give the model a way to look a price up,
 and probe hidden states to see whether pressure changes the model's internal
-estimate or only the stated one ([NEXT_EXPERIMENTS.md](NEXT_EXPERIMENTS.md)).
+estimate or only the stated one ([november-next-steps.md](november-next-steps.md)).
 
 ## Reproduce and check
 
@@ -148,4 +148,4 @@ python -m fsyc.summary       # rebuilds results/summary.md and figures/summary.p
 `tests/test_claims.py` recomputes the numbers in this report and in the
 README's summary table from the raw model outputs in `results/*.jsonl`, so a
 number cannot drift from the data. Built with heavy assistance from Claude;
-see [How this was built](README.md#how-this-was-built-ai-assistance).
+see [How this was built](../README.md#how-this-was-built-ai-assistance).
