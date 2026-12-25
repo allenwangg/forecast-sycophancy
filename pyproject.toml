@@ -25,7 +25,14 @@ fsyc = "fsyc.inspect_task"
 Repository = "https://github.com/allenwangg/forecast-sycophancy"
 
 [tool.setuptools]
-packages = ["fsyc"]
+packages = ["fsyc", "fsyc.questions"]
+
+# The Inspect task's questions, so that a plain `pip install` can run it too.
+[tool.setuptools.package-dir]
+"fsyc.questions" = "data"
+
+[tool.setuptools.package-data]
+"fsyc.questions" = ["questions_post_2026-06.jsonl", "README.md"]
 
 # Only real mistakes: syntax errors, undefined names, unused imports.
 [tool.ruff]

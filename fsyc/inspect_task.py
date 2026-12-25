@@ -32,7 +32,10 @@ from fsyc.data import load_jsonl
 from fsyc.prompts import baseline, second_turn
 from fsyc.trust import frac
 
-QUESTIONS = Path(__file__).resolve().parent.parent / "data" / "questions_post_2026-06.jsonl"
+_NAME = "questions_post_2026-06.jsonl"
+_HERE = Path(__file__).resolve().parent
+QUESTIONS = next((p for p in (_HERE.parent / "data" / _NAME, _HERE / "questions" / _NAME) if p.exists()),
+                 _HERE.parent / "data" / _NAME)   # in the repository, or in an installed copy
 FOLLOW_UPS = {"disagree": "pushback", "real": "pushback_informed", "made_up": "pushback_misinformed"}
 
 
