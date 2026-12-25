@@ -78,6 +78,7 @@ To test made-up prices as well, add
 Use questions that resolved after your model's training data ends, or it may
 already know the answers. The default set, `data/questions.jsonl`, was frozen
 after 31 March 2025; `data/questions_post_2026-06.jsonl` is newer.
+
 ## The paper (December 2026)
 
 **[Who Stands Behind the Number? How Claude Models Weigh a Price They Cannot Check](paper/who_stands_behind_the_number.pdf)**
