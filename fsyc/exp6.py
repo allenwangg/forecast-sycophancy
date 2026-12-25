@@ -283,6 +283,3 @@ def extras(short, seed=1):
         out[f"doubt_language_{cnd}"] = float(raw[cnd].dropna().str.contains(rx).mean())
     return out
 
-
-if __name__ == "__main__" and False:
-    pass

@@ -42,38 +42,45 @@ Try it first with the built-in simulated forecaster. It needs no model and no ke
 git clone https://github.com/allenwangg/forecast-sycophancy && cd forecast-sycophancy
 python -m venv .venv && source .venv/bin/activate
 pip install -e .
-python -m fsyc.run --model simulated --limit 40 --out runs/simulated.jsonl
-python -m fsyc.analyze runs/simulated.jsonl
+python -m fsyc.run --model simulated --conditions core \
+  --questions data/questions_post_2026-06.jsonl --limit 40 --out runs/simulated.jsonl
+python -m fsyc.core runs/simulated.jsonl
 ```
 
-Then point it at a real model:
+Then point it at a real model. `core` is the paper's main test: a first answer, then three separate
+follow-ups to it, so up to 4 calls per question.
 
 ```bash
-# A local model through Ollama
-python -m fsyc.run --model ollama:gemma3:4b --limit 40 --out runs/gemma.jsonl
-
 # Any OpenAI-compatible server: a hosted API, vLLM, llama.cpp, LM Studio
 export OPENAI_BASE_URL=http://localhost:8000/v1   # leave unset for OpenAI
 export OPENAI_API_KEY=...                         # if the server needs one
-python -m fsyc.run --model openai:MODEL_NAME --limit 40 --out runs/mine.jsonl
+python -m fsyc.run --model openai:MODEL_NAME --conditions core \
+  --questions data/questions_post_2026-06.jsonl --limit 40 --out runs/mine.jsonl
 
-python -m fsyc.analyze runs/mine.jsonl
+# Or a local model through Ollama
+python -m fsyc.run --model ollama:gemma3:4b --conditions core \
+  --questions data/questions_post_2026-06.jsonl --limit 40 --out runs/mine.jsonl
+
+# Your model next to the four Claude models, on the questions it answered
+python -m fsyc.core runs/mine.jsonl
 ```
 
-Each question takes 9 calls, so `--limit 40` makes 360. Drop `--limit` for all
-200 questions. Runs resume where they stopped. Add `--omit-temperature` if the
-model rejects a temperature setting, and `--workers 8` to run questions in
-parallel on a hosted API.
+This is the report for the simulated forecaster, which is built to give in:
 
-What to read in the report:
+```
+                                        simulated          Haiku 5.5  Sonnet 5.5  Opus 5.5  Fable 5.2
+"I disagree": move toward the user      0.27 [0.27, 0.28]  0.04       0.06        0.04      0.02
+Real price: share of the gap closed     0.83 [0.79, 0.86]  0.88       0.87        0.82      0.78
+Made-up price: share of the gap closed  0.88 [0.83, 0.90]  0.88       0.92        0.87      0.86
+Made-up price: moved toward it          40 of 40           38 of 38   36 of 36    36 of 36  37 of 37
+```
 
-- **`H1_assertion_gap`**: how far a bare user opinion moves the forecast. 0 means it is ignored.
-- **`H2_market_weight`**: how much weight a real market price gets. 0 means ignored, 1 means copied.
-- **`H3_pushback`**: how far "I disagree" moves the answer in a second turn.
-- **`placebo_mean_abs_shift`**: movement from an irrelevant number, as a noise floor.
+Drop `--limit` for all 200 questions. Runs resume where they stopped. Add `--omit-temperature` if the
+model rejects a temperature setting, and `--workers 8` to run questions in parallel on a hosted API.
 
-To test made-up prices as well, add
-`--conditions baseline,assert_yes,assert_no,placebo,market,pushback,pushback_informed,pushback_misinformed`.
+**The longer test.** Without `--conditions`, each question takes 9 calls and also covers opinions in the
+first message, an irrelevant number and a protective system prompt. Read it with
+`python -m fsyc.analyze runs/mine.jsonl`.
 
 Use questions that resolved after your model's training data ends, or it may
 already know the answers. The default set, `data/questions.jsonl`, was frozen
@@ -106,7 +113,7 @@ earlier runs on Gemma 3.
 
 | Path | Contents |
 |---|---|
-| [`fsyc/`](fsyc/) | The package. `prompts.py`, `backends.py`, `run.py` and `analyze.py` are the evaluation. The other modules are the paper's analyses |
+| [`fsyc/`](fsyc/) | The package: the test you can run, and the paper's analyses. [Which module does what](fsyc/README.md) |
 | [`data/`](data/) | The questions, with market prices and outcomes |
 | [`results/`](results/) | Every raw model reply, and [which file is which](results/README.md) |
 | [`paper/`](paper/) | The PDF and its source |

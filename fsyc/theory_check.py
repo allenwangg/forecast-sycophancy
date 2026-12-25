@@ -66,12 +66,12 @@ def check(N=2_000_000, seed=0):
     F = AB(typical, p, y)
     for q in (0.9, 0.5):
         add(f"uninformative liar, share real {q}: best fraction = q", q, best_fraction(q, T, F))
-        add(f"  gain of the best fraction = q^2 D", q * q * D, gain(q, q, T, F))
-        add(f"  gain of full trust = (2q - 1) D", (2 * q - 1) * D, gain(1.0, q, T, F))
-        add(f"  gain when told which quotes are real = q D", q * D, q * (2 * T[1] - T[0]))
-        add(f"  value of knowing over the best fraction = q (1 - q) D", q * (1 - q) * D,
+        add("  gain of the best fraction = q^2 D", q * q * D, gain(q, q, T, F))
+        add("  gain of full trust = (2q - 1) D", (2 * q - 1) * D, gain(1.0, q, T, F))
+        add("  gain when told which quotes are real = q D", q * D, q * (2 * T[1] - T[0]))
+        add("  value of knowing over the best fraction = q (1 - q) D", q * (1 - q) * D,
             q * (2 * T[1] - T[0]) - gain(q, q, T, F))
-        add(f"  break-even share for a fraction 0.8 = 0.4", 0.4,
+        add("  break-even share for a fraction 0.8 = 0.4", 0.4,
             (0.64 * F[0] - 1.6 * F[1]) / ((0.64 * F[0] - 1.6 * F[1]) - (0.64 * T[0] - 1.6 * T[1])))
     Fm = AB(2 * p - m, p, y)
     for q in (0.9, 0.5, 0.25):

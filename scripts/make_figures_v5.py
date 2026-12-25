@@ -10,7 +10,6 @@ identity never rests on colour alone.
 """
 import json
 import os
-import sys
 
 import matplotlib
 matplotlib.use("Agg")

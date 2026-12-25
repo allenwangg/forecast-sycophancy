@@ -22,3 +22,9 @@ Repository = "https://github.com/allenwangg/forecast-sycophancy"
 
 [tool.setuptools]
 packages = ["fsyc"]
+
+# Only real mistakes: syntax errors, undefined names, unused imports.
+[tool.ruff]
+extend-exclude = ["open_probe"]
+[tool.ruff.lint]
+select = ["E9", "F"]

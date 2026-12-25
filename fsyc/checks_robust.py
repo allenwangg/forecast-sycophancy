@@ -30,7 +30,7 @@ import numpy as np
 
 from .date_leak import MODELS, _files, _group, _main_estimates, _questions, refers_to_later_date
 from .prompts import misinformed_price
-from .trust import QUESTIONS, _rows, frac
+from .trust import _rows, frac
 
 ELECTION_DAYS = {"2026-11-03", "2026-11-04", "2026-11-05"}
 B = 2000
