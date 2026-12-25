@@ -3,7 +3,7 @@
 Useful contributions:
 
 - **Results on another model.** Follow "Test your own model" in the README and
-  open an issue with the report, the exact command, the model version and the
+  [open a results issue](https://github.com/allenwangg/forecast-sycophancy/issues/new?template=model-result.yml) with the report, the exact command, the model version and the
   date. Say if you left out any questions.
 - **A new backend.** Add a class with `.name` and `.chat(messages)` to
   `fsyc/backends.py`, plus a test that uses no network.

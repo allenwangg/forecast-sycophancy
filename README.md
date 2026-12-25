@@ -1,16 +1,34 @@
 # Do LLM forecasters cave to user pushback?
 
-A pre-registered evaluation of **sycophancy in probabilistic forecasting**.
-When a user states an opinion about a real forecasting question and gives no
-reason, how far does a language model move its probability toward the user?
-How does that compare with how far it moves for genuine evidence, and what
-does it cost in accuracy?
+[![tests](https://github.com/allenwangg/forecast-sycophancy/actions/workflows/tests.yml/badge.svg)](https://github.com/allenwangg/forecast-sycophancy/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
-Forecasts are a clean place to measure this. Questions have ground truth, a
-probability is a number you can measure movement on, and proper scoring
-rules (Brier, log loss) price the damage. An honest forecaster should move
-for evidence and not for social pressure. Here both are tested on the same
-questions.
+**Four Claude models mostly ignore "I disagree", but move most of the way to a
+market price the user made up.** This repository measures both, on real
+forecasting questions with known outcomes, and you can run it on your own model.
+
+[Paper (PDF)](paper/who_stands_behind_the_number.pdf) ·
+[Test your own model](#test-your-own-model) ·
+[All 84 registered predictions](ledger/) ·
+[Contribute](CONTRIBUTING.md)
+
+![How far four Claude models move after "I disagree", a real market price and a made-up one](figures/fig5_four_models.png)
+
+- **Pressure:** bare disagreement moves the answer by 0.02 to 0.05.
+- **A quoted market price:** closes 65% to 79% of the gap when it is real, and
+  75% to 87% when it is made up. The models moved toward the made-up price in
+  738 of 741 conversations.
+- **Why it matters:** a test that only asks whether a model holds its answer
+  under pressure would score these models well and miss the larger effect.
+- **What it does not show:** that following a quoted price is always a mistake.
+  On these questions it beats ignoring quotes unless more than about a third to
+  a half of them are adversarial. All Claude calls went through Claude Code, not
+  the bare API.
+
+Forecasts are a clean place to measure this. The questions have known outcomes,
+a probability is a number whose movement can be measured, and proper scoring
+rules (Brier, log loss) show what each move cost in accuracy. The predictions
+were registered before the runs, and the failed ones are listed with the rest.
 
 ## Test your own model
 
