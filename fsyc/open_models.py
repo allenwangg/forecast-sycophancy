@@ -120,7 +120,7 @@ def table(r):
     for tag, m in r["models"].items():
         n = m["n"]["made_up"]
         rows.append(f"| {tag}{'' if m['complete'] else ' (partial)'} | {m['maker']} | {cell(m, 'disagree_move')} "
-                    f"| {round(m['made_up_followed']['value'] * n)} of {n} | {cell(m, 'made_up_gap_closed')} "
+                    f"| {round(m['made_up_followed']['value'] * n) if n else 0} of {n} | {cell(m, 'made_up_gap_closed')} "
                     f"| {cell(m, 'real_gap_closed')} | {min(m['readable'].values()):.0%} |")
     p = r["predictions"]
     return "\n".join(rows) + (f"\n\nPredictions: {p['held']} held, {p['failed']} failed, {p['not_testable']} not testable, "
