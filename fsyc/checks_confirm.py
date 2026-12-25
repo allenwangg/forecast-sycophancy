@@ -11,7 +11,6 @@ import numpy as np
 
 from .checks_selfnoise import BASE, _boot, _logit, _rank, col, partial
 from .checks_verbal import PAT
-from .prompts import misinformed_price
 
 QFILE = "data/questions_post_2026-06_ext.jsonl"
 

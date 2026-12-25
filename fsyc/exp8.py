@@ -17,7 +17,7 @@ import os
 import numpy as np
 
 from . import analyze as A
-from .deeper import L, wilson
+from .deeper import wilson
 from .trust import boot, clusters, frac, wlog
 
 MODELS = ("haiku", "sonnet", "opus", "fable")

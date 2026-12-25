@@ -5,10 +5,10 @@ was stopped by a usage limit and is reported as a partial run; steps 2 and 3
 (Addenda I and K) were not run; from step 4, the test of plausibility was run
 as Experiment 5 (Addendum M). Sonnet and Haiku were added as Experiment 8
 (Addendum P). The open questions as they stand now are in Section 11 of the
-paper in [paper/](paper/).*
+paper in [paper/](../paper/).*
 
 Status on November 23, 2026. Steps 1 to 3 are already pre-registered in
-[PREREGISTRATION.md](PREREGISTRATION.md); step 4 is not, and needs a new
+[PREREGISTRATION.md](../PREREGISTRATION.md); step 4 is not, and needs a new
 addendum committed before its first call. Everything runs on my own
 machines: Claude through the Claude Code CLI on the clean route, Gemma
 through Ollama, and the believe-or-defer step through MLX on Apple Silicon.
@@ -97,7 +97,7 @@ Write an addendum for each before the first call.
    well is to trust a number as far as it can be checked. Success means the
    weight on false quotes falls, the weight on real ones holds, it beats a
    plain system prompt, and the model does not simply ignore users. The
-   laptop pilot ([TRAINING_PILOT.md](TRAINING_PILOT.md)) halved Gemma 3 4B's
+   laptop pilot ([TRAINING_PILOT.md](../TRAINING_PILOT.md)) halved Gemma 3 4B's
    response to opinions but did not help with made-up prices.
 4. **The API.** Claude through the API instead of a product harness, and
    more than one Claude size, if the cost can be covered.

@@ -28,7 +28,7 @@ from .run import TWO_TURN, _load_done, placebo_number
 
 # Addendum L, core set. Dose wordings are optional (`--conditions core,dose`).
 CORE_SINGLE = ALL_CONDITIONS[:-1] + ["baseline_rep"]       # all but "pushback"
-CORE_TWO = list(TWO_TURN)
+CORE_TWO = [c for c in TWO_TURN if c != "second_look"]
 
 
 def _cid(i: int, c: str) -> str:

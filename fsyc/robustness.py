@@ -23,7 +23,7 @@ import numpy as np
 import pandas as pd
 
 from . import analyze as A
-from .deeper import L, S, WEIGHTS, _quotes
+from .deeper import L, S, _quotes
 
 rng = np.random.default_rng(0)
 B = 2000

@@ -19,8 +19,8 @@ body:
   - type: textarea
     id: report
     attributes:
-      label: Output of fsyc.analyze
-      description: Paste report.txt.
+      label: Report
+      description: Paste the output of `python -m fsyc.core`, or report.txt from `python -m fsyc.analyze`.
       render: text
     validations:
       required: true

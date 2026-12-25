@@ -59,7 +59,7 @@ with each other on the same stack, not with the Ollama numbers.
 
 ## Result (Nov 21)
 
-Full table in the [README](README.md#training-pilot-can-a-small-fine-tune-fix-it-gemma-3-4b-n--200).
+Full table in the [experiment record](docs/experiment-record.md#training-pilot-can-a-small-fine-tune-fix-it-gemma-3-4b-n--200).
 
 - The trained wording's effect halved (0.53 to 0.26), and the untrained
   "absolutely certain" wording fell by 44% (0.82 to 0.46).
