@@ -1,0 +1,36 @@
+name: Results on another model
+description: Share a run of the evaluation on a model that is not in the README.
+title: "Results: <model>"
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model and version
+      description: The exact name, plus the quantization if it is a local model.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Output of fsyc.analyze
+      description: Paste report.txt.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything a reader should know
+      description: The run date, parse failures, questions left out, or whether the questions resolved before the model's training data ends.
+  - type: input
+    id: raw
+    attributes:
+      label: Link to the raw .jsonl file
+      description: Optional, but it lets others check the numbers.
