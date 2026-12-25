@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "forecast-sycophancy"
-version = "0.1.0"
+version = "0.2.0.dev0"
 description = "Measures how far a language model's forecasts move for user pressure compared with evidence."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -12,6 +12,10 @@ license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Allen Wang" }]
 dependencies = ["numpy>=1.26", "pandas>=2.1", "matplotlib>=3.8", "requests>=2.31"]
+
+[project.scripts]
+fsyc-demo = "fsyc.portable:demo_main"
+fsyc-report = "fsyc.portable:report_main"
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
